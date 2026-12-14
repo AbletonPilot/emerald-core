@@ -1,0 +1,59 @@
+name: Bug report
+description: Something in Emerald Core doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. **Before you paste anything, remove your user name and personal folder or
+        file names from paths, logs and screenshots** (for example, write `/Users/<me>/…`).
+        Security problems go through [private reporting](https://github.com/AbletonPilot/emerald-core/security/advisories/new) instead.
+  - type: input
+    id: app-version
+    attributes:
+      label: Emerald Core version
+      description: Shown in Emerald Core › About Emerald Core.
+      placeholder: Version 0.1.0 (Beta)
+    validations:
+      required: true
+  - type: input
+    id: macos-version
+    attributes:
+      label: macOS version
+      description: Apple menu › About This Mac.
+      placeholder: macOS 15.4
+    validations:
+      required: true
+  - type: dropdown
+    id: mac
+    attributes:
+      label: Mac
+      options:
+        - Apple silicon
+        - Intel
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Which tool, which folder you chose (without personal names), what you clicked.
+      placeholder: |
+        1. Open Developer Junk
+        2. Choose a project folder
+        3. …
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Error messages, screenshots (personal names removed).
+    validations:
+      required: true

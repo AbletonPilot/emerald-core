@@ -1,0 +1,4 @@
+module emerald_coreFFI {
+    header "emerald_coreFFI.h"
+    export *
+}

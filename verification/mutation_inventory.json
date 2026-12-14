@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-08-21",
+  "patterns": [
+    "remove_file",
+    "remove_dir_all",
+    "trash::delete",
+    "fs::rename",
+    "std::fs::rename",
+    "renameatx_np",
+    "renameat2"
+  ],
+  "policy": "Only the exact destructive primitive patterns reviewed per executor are permitted. A new file or a new primitive in an approved file fails the inventory contract.",
+  "entries": [
+    { "path": "src/cleaner/mutation/object_stage.rs", "owner": "central_authority", "status": "approved_executor", "operations": ["object_bound_stage", "rollback"], "allowed_patterns": ["renameat2", "renameatx_np"] },
+    { "path": "src/cleaner/mutation.rs", "owner": "central_authority", "status": "approved_executor", "operations": ["move"], "allowed_patterns": ["renameat2", "renameatx_np", "std::fs::rename"] },
+    { "path": "src/cleaner/recovery_ledger.rs", "owner": "recovery_ledger", "status": "approved_executor", "operations": ["atomic_replace_own_ledger", "remove_own_temporary"], "allowed_patterns": ["remove_file", "std::fs::rename"] },
+    { "path": "src/cleaner/safe_deleter.rs", "owner": "central_authority", "status": "approved_executor", "operations": ["trash", "delete"], "allowed_patterns": ["remove_file", "trash::delete"] },
+    { "path": "src/cleaner/shredder.rs", "owner": "central_authority", "status": "approved_executor", "operations": ["overwrite", "delete"], "allowed_patterns": ["remove_file"] },
+    { "path": "src/ffi/storage_exclusions.rs", "owner": "storage_exclusion_store", "status": "approved_executor", "operations": ["descriptor_bound_atomic_replace"], "allowed_patterns": ["renameat2", "renameatx_np"] },
+    { "path": "src/protection/quarantine.rs", "owner": "protection_quarantine", "status": "approved_executor", "operations": ["rename_no_replace"], "allowed_patterns": ["renameat2", "renameatx_np"] }
+  ]
+}

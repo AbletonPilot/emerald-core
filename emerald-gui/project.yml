@@ -1,0 +1,247 @@
+name: EmeraldCore
+configs:
+  Debug: debug
+  Release: release
+  LocalRelease: release
+settingGroups:
+  releaseRuntime:
+    CODE_SIGN_INJECT_BASE_ENTITLEMENTS: NO
+    DEAD_CODE_STRIPPING: YES
+    LD_EXPORT_SYMBOLS: NO
+    SWIFT_OPTIMIZATION_LEVEL: "-O"
+    SWIFT_COMPILATION_MODE: wholemodule
+    ONLY_ACTIVE_ARCH: NO
+options:
+  bundleIdPrefix: com.emeraldcore
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "15.0"
+  createIntermediateGroups: true
+  generateEmptyDirectories: true
+  minimumXcodeGenVersion: "2.38"
+  developmentLanguage: en
+  knownRegions: [en, ko, ja, zh-Hans, fr, de, es, Base]
+
+# Standalone scheme that builds and runs ONLY EmeraldCoreUITests. UI automation
+# requires a host prepared with Accessibility permission, so the default
+# EmeraldCore scheme remains a deterministic unit-test gate while this scheme
+# preserves the explicit UI coverage gate.
+schemes:
+  EmeraldCoreLocalRelease:
+    build:
+      targets:
+        EmeraldCore: [run, profile, analyze]
+    run:
+      config: LocalRelease
+    profile:
+      config: LocalRelease
+    # Never let the local opt-in profile become an Archive by scheme default.
+    archive:
+      config: Release
+  EmeraldCore:
+    build:
+      targets:
+        EmeraldCore: all
+    test:
+      gatherCoverageData: true
+      targets:
+        - EmeraldCoreTests
+      # Hosted unit tests start with an empty in-memory folder registry, never the real grants.
+      # They also run in English whatever language the user set for the real app (same bundle id).
+      # Test-only arguments deliberately do not propagate to Run/Profile/Archive.
+      commandLineArguments:
+        "-hasCompletedOnboarding YES": true
+        "-uiTestFixtureFolders": true
+        "-uiTestFixtureFoldersEmpty": true
+        "-AppleLanguages (en)": true
+        "-AppleLocale en_US": true
+  EmeraldCoreUITests:
+    build:
+      targets:
+        EmeraldCore: [run, archive]
+        EmeraldCoreUITests: [test]
+    test:
+      gatherCoverageData: true
+      targets:
+        - EmeraldCoreUITests
+
+packages:
+  EmeraldRustFFI:
+    path: Packages/EmeraldRustFFI
+
+targets:
+  EmeraldCore:
+    type: application
+    platform: macOS
+    info:
+      path: EmeraldCore/Resources/AppInfo.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        EmeraldBuildProfile: $(EMERALD_BUILD_PROFILE)
+        # Finder ▸ Services: opens Applications on the app (ExternalRequests.swift).
+        NSServices:
+          - NSMenuItem:
+              default: Review App in Emerald Core
+            NSMessage: reviewAppInEmeraldCore
+            NSPortName: Emerald Core
+            NSSendFileTypes: [com.apple.application-bundle]
+    sources:
+      - path: EmeraldCore
+        excludes:
+          - "**/.DS_Store"
+          - "Features/Applications/AppResetSheet.swift"
+          - "Features/Applications/AppResetViewModel.swift"
+          - "Features/Applications/SystemExtensionsView.swift"
+          - "Features/Applications/SystemExtensionsViewModel.swift"
+          - "Features/Applications/UninstallerView.swift"
+          - "Features/Applications/UninstallerViewModel.swift"
+          - "Features/Applications/UpdaterAppRow.swift"
+          - "Features/Applications/UpdaterTypes.swift"
+          - "Features/Applications/UpdaterView.swift"
+          - "Features/Cleanup/UniversalBinariesView.swift"
+          - "Features/Cleanup/UniversalBinariesViewModel.swift"
+          - "Features/Files/ShredFileRow.swift"
+          - "Features/Files/ShredderView.swift"
+          - "Features/Files/ShredderViewModel.swift"
+          - "Features/Protection/RealtimeProtectionView.swift"
+          - "Features/Protection/RealtimeProtectionViewModel.swift"
+          - "Features/Speed/MaintenanceComponents.swift"
+          - "Features/Speed/MaintenanceView.swift"
+          - "Features/Speed/MaintenanceViewModel.swift"
+          - "Features/Speed/RecommendationRow.swift"
+          - "Features/Speed/SpeedCompletedView.swift"
+          - "Features/Speed/SpeedScoreHelpers.swift"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.emeraldcore.app
+        PRODUCT_NAME: Emerald Core
+        PRODUCT_MODULE_NAME: EmeraldCore
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: 1
+        SWIFT_VERSION: "5.9"
+        # macOS 14 (Sonoma) is the lower bound — Apple supports Sonoma /
+        # Sequoia / Tahoe concurrently, covering both LTS-style fleets and
+        # the latest releases. Keep 14.0 unless a deliberate uplift is
+        # decided in a roadmap section.
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        # Universal binary: Apple Silicon (arm64) + Intel (x86_64). Must
+        # match `Scripts/build_rust.sh --universal` which lipo-merges the
+        # two Rust static libs into a single fat archive.
+        ARCHS: "arm64 x86_64"
+        VALID_ARCHS: "arm64 x86_64"
+        CODE_SIGN_ENTITLEMENTS: EmeraldCore/Resources/EmeraldCore.entitlements
+        CODE_SIGN_STYLE: Automatic
+        ENABLE_HARDENED_RUNTIME: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Emerald Core"
+        INFOPLIST_KEY_NSHumanReadableCopyright: "Copyright © 2024 Emerald Core Team. All rights reserved."
+        INFOPLIST_KEY_LSApplicationCategoryType: "public.app-category.utilities"
+        INFOPLIST_KEY_NSDocumentsFolderUsageDescription: "Emerald Core scans your Documents folder to find large, old, or duplicate files."
+        INFOPLIST_KEY_NSDownloadsFolderUsageDescription: "Emerald Core scans your Downloads folder to find old or unused files."
+        INFOPLIST_KEY_NSDesktopFolderUsageDescription: "Emerald Core scans your Desktop folder to find large or duplicate files."
+        INFOPLIST_KEY_NSRemovableVolumesUsageDescription: "Emerald Core scans removable volumes to analyze disk usage."
+        GENERATE_INFOPLIST_FILE: YES
+        # Rust static library linking
+        LIBRARY_SEARCH_PATHS:
+          - "$(PROJECT_DIR)/Packages/EmeraldRustFFI"
+        OTHER_LDFLAGS:
+          - "-lresolv"
+          - "-liconv"
+        INFOPLIST_KEY_LSMinimumSystemVersion: "14.0"
+        SWIFT_STRICT_CONCURRENCY: complete
+        SWIFT_EMIT_LOC_STRINGS: YES
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+      configs:
+        Debug:
+          EMERALD_BUILD_PROFILE: development
+          CODE_SIGN_IDENTITY: "-"
+          SWIFT_OPTIMIZATION_LEVEL: "-Onone"
+          SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+          # Iteration speed: only build the active host arch in Debug —
+          # Release still builds the full Universal slice below.
+          ONLY_ACTIVE_ARCH: YES
+          # Hardened Runtime is incompatible with the XCUITest
+          # accessibility helper IPC pathway during local Debug runs.
+          # Release keeps it on for App Store distribution.
+          ENABLE_HARDENED_RUNTIME: NO
+        Release:
+          groups: [releaseRuntime]
+          base:
+            EMERALD_BUILD_PROFILE: shipping
+            CODE_SIGN_IDENTITY: "Apple Distribution"
+            CODE_SIGNING_REQUIRED: YES
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS: ""
+        LocalRelease:
+          groups: [releaseRuntime]
+          base:
+            EMERALD_BUILD_PROFILE: local-release-candidate
+            CODE_SIGN_IDENTITY: "-"
+            CODE_SIGNING_REQUIRED: YES
+            SWIFT_ACTIVE_COMPILATION_CONDITIONS: EMERALD_LOCAL_RELEASE_CANDIDATE
+    dependencies:
+      - package: EmeraldRustFFI
+    preBuildScripts:
+      - name: "Verify Rust Engine"
+        script: |
+          "${PROJECT_DIR}/Scripts/verify_macos_deployment_target.sh" \
+            "${PROJECT_DIR}/Packages/EmeraldRustFFI/libemerald_core.a" \
+            "${MACOSX_DEPLOYMENT_TARGET}"
+        basedOnDependencyAnalysis: false
+    entitlements:
+      path: EmeraldCore/Resources/EmeraldCore.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.files.bookmarks.app-scope: true
+        com.apple.security.files.user-selected.read-write: true
+
+  EmeraldCoreTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: EmeraldCoreTests
+        excludes:
+          - "Tests/Unit/Maintenance"
+          - "Tests/Unit/Shredder"
+          - "Tests/Unit/Uninstaller"
+          - "Tests/Unit/Updater"
+          - "Tests/Unit/AppShell/UpdateCheckerTests.swift"
+          - "Tests/Unit/ViewModels/AppResetViewModelTests.swift"
+          - "Tests/Unit/ViewModels/MaintenanceViewModelTests.swift"
+          - "Tests/Unit/ViewModels/RealtimeProtectionViewModelTests.swift"
+          - "Tests/Unit/ViewModels/ShredderViewModelTests.swift"
+          - "Tests/Unit/ViewModels/SystemExtensionsViewModelTests.swift"
+          - "Tests/Unit/ViewModels/UninstallerViewModelTests.swift"
+          - "Tests/Unit/ViewModels/UniversalBinariesViewModelTests.swift"
+      - path: ../verification/app_store_v1_scope.json
+        buildPhase: resources
+      - path: EmeraldCore
+        type: folder
+        buildPhase: resources
+      - path: project.yml
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.emeraldcore.app.tests
+        SWIFT_VERSION: "5.9"
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/Emerald Core.app/Contents/MacOS/Emerald Core"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+    dependencies:
+      - target: EmeraldCore
+
+  EmeraldCoreUITests:
+    type: bundle.ui-testing
+    platform: macOS
+    sources:
+      - path: EmeraldCoreUITests
+      - path: EmeraldCoreTests/Support/StorageFixtureLayoutStrategy.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.emeraldcore.app.uitests
+        SWIFT_VERSION: "5.9"
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: EmeraldCore
+    dependencies:
+      - target: EmeraldCore

@@ -1,0 +1,50 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  rust:
+    name: Rust tests
+    # Xcode 26 (Icon Composer app icon) and the toolchain pinned in rust-toolchain.toml.
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+      - name: Format
+        run: cargo fmt --all -- --check
+      - name: Engine as shipped (sandboxed build)
+        run: cargo test --lib --no-default-features --features app-store --locked
+      - name: Engine with all features
+        run: cargo test --workspace --locked
+
+  swift:
+    name: Swift build and unit tests
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
+      - run: xcodebuild -version
+      - name: Rust engine and Swift bindings
+        run: emerald-gui/Scripts/build_rust.sh --debug --arm64 --app-store
+      - name: Bindings match the committed copies
+        run: git diff --exit-code -- bindings emerald-gui/Packages/EmeraldRustFFI/Sources
+      # UI tests need macOS Automation Mode and a logged-in session, so they run locally only.
+      - name: Unit tests
+        run: >-
+          xcodebuild test -project emerald-gui/EmeraldCore.xcodeproj -scheme EmeraldCore
+          -destination 'platform=macOS,arch=arm64' -derivedDataPath "$RUNNER_TEMP/dd"

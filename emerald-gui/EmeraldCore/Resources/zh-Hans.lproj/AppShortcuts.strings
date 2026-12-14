@@ -1,0 +1,6 @@
+/* Siri and Spotlight phrases for EmeraldAppShortcuts (ExternalRequests.swift). */
+"Scan for junk with ${applicationName}" = "用${applicationName}扫描垃圾文件";
+"Free up space with ${applicationName}" = "用${applicationName}释放空间";
+"Check my storage with ${applicationName}" = "用${applicationName}检查存储空间";
+"Review an app with ${applicationName}" = "用${applicationName}检查 App";
+"Uninstall an app with ${applicationName}" = "用${applicationName}卸载 App";

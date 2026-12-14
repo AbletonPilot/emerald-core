@@ -1,0 +1,15 @@
+/target
+.public-export
+
+# Built by emerald-gui/Scripts/build_rust.sh
+emerald-gui/Packages/EmeraldRustFFI/libemerald_core.a
+emerald-gui/Packages/EmeraldRustFFI/.build/
+
+# Xcode user data
+emerald-gui/EmeraldCore.xcodeproj/xcuserdata/
+emerald-gui/EmeraldCore.xcodeproj/project.xcworkspace/xcuserdata/
+emerald-gui/Packages/EmeraldRustFFI/.swiftpm/xcode/xcuserdata/
+
+.DS_Store
+.env
+.env.*

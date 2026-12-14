@@ -1,0 +1,19 @@
+# cargo-audit advisory policy.
+#
+# These reviewed advisories are transitive through pinned YARA-X or UniFFI
+# versions and have no fixed compatible parent release. Re-evaluate whenever
+# either parent moves. Removed Wasmtime exceptions must not be reintroduced:
+# the current 36.0.14 line contains the required security fixes.
+[advisories]
+ignore = [
+    # rsa 0.9.x (Marvin timing side-channel) — transitive via yara-x. No fixed
+    # release exists upstream; YARA-X constructs only RsaPublicKey values and
+    # verifies Authenticode signatures, so no affected private-key operation is
+    # reachable from Emerald.
+    "RUSTSEC-2023-0071",
+    # No fixed bincode release exists. These are serialization internals of
+    # YARA-X and UniFFI, not Emerald trust-boundary deserializers.
+    "RUSTSEC-2025-0141",
+    # paste is a compile-time UniFFI proc macro with no runtime component.
+    "RUSTSEC-2024-0436",
+]

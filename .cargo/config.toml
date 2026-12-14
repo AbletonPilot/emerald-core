@@ -1,0 +1,5 @@
+[env]
+# Keep Rust, C, and assembly objects compatible with the macOS deployment
+# target declared by the Xcode project. `force` also protects direct Cargo
+# invocations that would otherwise inherit the host SDK version as `minos`.
+MACOSX_DEPLOYMENT_TARGET = { value = "14.0", force = true }

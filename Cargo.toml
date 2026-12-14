@@ -1,0 +1,173 @@
+[package]
+name = "emerald-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.95.0"
+authors = ["Emerald Core Team"]
+description = "A blazing-fast, memory-safe system optimization engine for macOS"
+license = "MIT"
+repository = "https://github.com/AbletonPilot/emerald-core"
+publish = false
+
+[workspace]
+resolver = "2"
+
+[lib]
+crate-type = ["lib", "cdylib", "staticlib"]
+name = "emerald_core"
+
+[[bin]]
+name = "emerald-core"
+path = "src/main.rs"
+# The preserved CLI includes Pro-only commands; App Store ships the library.
+required-features = ["direct-distribution"]
+
+[features]
+# Normal Rust tests and the preserved Pro source keep the historical surface.
+# The Mac App Store package is built explicitly with
+# `--no-default-features --features app-store` so direct-distribution metadata
+# cannot leak into the sandboxed artifact.
+default = ["direct-distribution"]
+direct-distribution = []
+app-store = ["yara-x/pulley"]
+
+[dependencies]
+# Async runtime
+tokio = { version = "1.35", features = ["full"] }
+
+# Parallel processing
+rayon = "1.8"
+
+# File system operations
+walkdir = "2.4"
+notify = "6.1"
+trash = "3.3"
+
+# System information
+sysinfo = "0.30"
+
+# Serialization
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# CLI
+clap = { version = "4.4", features = ["derive"] }
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# Error handling
+thiserror = "1.0"
+anyhow = "1.0.104"
+
+# Caching
+lru = "0.18.2"
+
+# Date/Time
+chrono = { version = "0.4", features = ["serde"] }
+
+# Hashing (for duplicate detection)
+sha2 = "0.10"
+hex = "0.4"
+
+# Memory-mapped I/O (large file hashing)
+memmap2 = "0.9.11"
+
+# Image processing (for similar images detection)
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "gif", "bmp", "tiff", "webp"] }
+
+# Human-readable sizes
+bytesize = "1.3"
+
+# Directory paths
+dirs = "5.0"
+
+# Random (for secure shredding)
+rand = "0.9.2"
+
+# Base64 decoding (MIME headers, signatures)
+base64 = "0.22"
+
+# EdDSA (Ed25519) signature verification (malware rule feed, Sparkle updates)
+ed25519-dalek = { version = "2.1", features = ["std", "rand_core"] }
+
+# HTTP client (lightweight, blocking — for Sparkle appcast fetch)
+ureq = "2.9"
+url = "2.5"
+# zip 9's `deflate` adds the zlib-rs flate2 backend; keep the existing miniz_oxide + zopfli set.
+zip = { version = "9.0.4", default-features = false, features = ["deflate-flate2", "deflate-zopfli"] }
+
+# XML parsing (Sparkle appcast)
+quick-xml = "0.41"
+
+# Property list parsing (XProtect, Info.plist, LaunchAgents)
+plist = { version = "1.7", features = ["enable_unstable_features_that_may_break_with_minor_version_bumps"] }
+
+# App Store executes rule conditions with upstream's Pulley interpreter, not
+# unsigned JIT pages. Use the maintained Wasmtime line with security patches.
+# Keep generated companion crates lockstep in Cargo.lock.
+yara-x = { version = "=1.22.0", default-features = false, features = ["macho-module", "elf-module", "pe-module", "hash-module"] }
+
+# Project Security Check (read-only): Gitleaks rules, lockfiles, Git index,
+# code patterns. Grammars are linked statically; no dynamic grammar loading.
+aho-corasick = "1.1"
+regex = "1.13"
+toml = "1.1"
+cargo-lock = { version = "11.1", default-features = false }
+yaml-rust2 = "0.10"
+gix-index = { version = "0.59", features = ["sha1"] }
+ast-grep-core = "=0.51.1"
+tree-sitter = "0.27"
+tree-sitter-javascript = "0.25"
+tree-sitter-typescript = "0.23.2"
+tree-sitter-python = "0.25"
+tree-sitter-bash = "0.25"
+
+# FFI bindings (Swift / Kotlin)
+uniffi = { version = "0.28", features = ["cli"] }
+
+# Scratch directories for Sparkle install pipeline (download + mount + staging).
+# Also re-used by dev tests; the dev-dependency declaration is now redundant but
+# harmless — cargo resolves to a single version.
+tempfile = "3.10"
+
+# Unix low-level (O_NOFOLLOW for safe deletion)
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+# macOS specific
+[target.'cfg(target_os = "macos")'.dependencies]
+block = "0.1.6"
+cocoa = "0.25"
+objc = "0.2"
+security-framework = { version = "2.11", features = ["OSX_10_15"] }
+security-framework-sys = { version = "2.11", features = ["OSX_10_15"] }
+core-foundation = "0.9"
+
+[dev-dependencies]
+tempfile = "3.10"
+filetime = "0.2"
+proptest = "1.4"
+criterion = { version = "0.5", features = ["html_reports"] }
+proc-macro2 = "1.0"
+syn = { version = "2.0", features = ["full", "visit"] }
+
+[[bench]]
+name = "scanner"
+harness = false
+
+[[bench]]
+name = "duplicate"
+harness = false
+
+[[bench]]
+name = "protection"
+harness = false
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = "debuginfo"
+panic = "abort"  # Prevent Rust panics from unwinding into Swift — UB at FFI boundary

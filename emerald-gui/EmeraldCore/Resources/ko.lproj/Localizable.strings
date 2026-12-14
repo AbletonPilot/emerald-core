@@ -1,0 +1,3910 @@
+/* ==========================================================================
+   Emerald Core — 한국어 로컬라이제이션
+   Localizable.strings — ko
+   
+   Copyright © 2026 Emerald Core. All rights reserved.
+   ========================================================================== */
+
+/* ===========================
+   MARK: — 앱 아이덴티티
+   =========================== */
+
+"app.name" = "Emerald Core";
+"app.description" = "기기 내 정리 검토, 악성 파일 검사, 저장 공간 분석, 중복 파일과 읽기 전용 성능 정보를 제공합니다.";
+"app.description.about" = "UniFFI 브리지로 Rust 엔진을 연결한 샌드박스형 Mac 유틸리티입니다.";
+"app.copyright" = "© 2026 Emerald Core. All rights reserved.";
+
+/* ===========================
+   MARK: — 온보딩
+   =========================== */
+
+/* 환영 화면 */
+"Welcome to Emerald Core" = "Emerald Core에 오신 것을 환영합니다";
+"Get Started" = "시작하기";
+
+/* 기능 카드 */
+"Clean" = "정리";
+"Remove junk files & free space" = "정크 파일 제거 및 공간 확보";
+"Protect" = "보호";
+"Detect malware & privacy threats" = "악성코드 및 개인정보 위협 탐지";
+"Speed" = "속도";
+
+/* 완료 화면 */
+"You're All Set!" = "모든 준비가 완료되었습니다!";
+"Start Using Emerald Core" = "Emerald Core 사용 시작";
+
+/* 권한 요약 */
+"Granted" = "허용됨";
+"Skipped" = "건너뜀";
+
+/* 단계 이름 */
+"onboarding.step.welcome" = "환영";
+"onboarding.step.ready" = "준비 완료";
+
+/* ===========================
+   MARK: — 권한
+   =========================== */
+
+"Permission Granted" = "권한 허용됨";
+"Permission Required" = "권한 필요";
+"Skip for Now" = "나중에 하기";
+"Continue" = "계속";
+"Open System Settings" = "시스템 설정 열기";
+"Grant Access" = "접근 허용";
+"Refresh Permissions" = "권한 새로고침";
+
+/* ===========================
+   MARK: — 사이드바 내비게이션
+   =========================== */
+
+/* 그룹 헤더 */
+"sidebar.cluster.leftovers" = "잔여물 정리";
+"sidebar.cluster.clutter" = "잡동사니";
+"sidebar.cluster.malware" = "멀웨어";
+"sidebar.cluster.privacySuite" = "프라이버시";
+"sidebar.cluster.extensionsSuite" = "확장 프로그램";
+"sidebar.cluster.bigFiles" = "대용량 파일";
+"sidebar.group.cleanup" = "정리";
+"sidebar.group.protection" = "보호";
+"sidebar.group.speed" = "속도";
+"sidebar.group.monitor" = "모니터";
+"sidebar.group.activity" = "활동";
+"sidebar.group.applications" = "응용 프로그램";
+"sidebar.group.files" = "파일";
+"sidebar.section.clean" = "정리";
+"sidebar.section.review" = "검토";
+"sidebar.section.protect" = "보호";
+"sidebar.section.tools" = "도구";
+
+/* 섹션 항목 */
+"sidebar.item.tips" = "팁";
+"sidebar.item.systemJunk" = "시스템 정크";
+"sidebar.item.devJunk" = "개발자 정크";
+"sidebar.item.mailAttachments" = "메일 첨부파일";
+"sidebar.item.trashBins" = "휴지통";
+"sidebar.item.brokenLoginItems" = "손상된 로그인 항목";
+"sidebar.item.brokenPreferences" = "손상된 환경설정";
+"sidebar.item.malwareRemoval" = "악성코드 제거";
+"sidebar.item.privacy" = "브라우저 개인정보";
+"sidebar.item.privacyTraces" = "개인정보 흔적";
+"sidebar.item.malwareFeed" = "멀웨어 피드";
+"sidebar.item.optimization" = "최적화";
+"sidebar.item.maintenance" = "유지보수";
+"sidebar.item.startupItems" = "시작 프로그램";
+"sidebar.item.batteryHealth" = "배터리 건강";
+"sidebar.item.networkMonitor" = "네트워크 모니터";
+"sidebar.item.activityLog" = "활동 기록";
+"sidebar.item.uninstaller" = "앱 제거";
+"sidebar.item.updater" = "업데이트";
+"sidebar.item.extensions" = "앱 확장";
+"sidebar.item.systemExtensions" = "시스템 확장";
+"sidebar.item.spaceLens" = "Space Lens";
+"sidebar.item.largeOldFiles" = "대용량 및 오래된 파일";
+"sidebar.item.shredder" = "파일 분쇄기";
+"sidebar.item.cloudCleanup" = "클라우드 정리";
+"sidebar.item.duplicates" = "중복 파일";
+"sidebar.item.similarImages" = "유사 이미지";
+"sidebar.item.downloadsCleanup" = "다운로드 정리";
+"sidebar.item.iosBackups" = "iOS 백업";
+"sidebar.item.realtimeProtection" = "실시간 보호";
+"sidebar.item.screenshots" = "스크린샷";
+"sidebar.item.installers" = "설치 파일";
+"sidebar.item.universalBinaries" = "유니버설 바이너리";
+
+/* 설치 파일 화면 */
+"installers.title" = "설치 파일";
+"installers.status.idle" = "이미 설치한 앱의 설치 파일을 정리합니다.";
+"installers.status.scanning" = "다운로드에서 설치 파일 검사 중…";
+"installers.status.found" = "설치된 앱의 설치 파일 %1$d개 · %2$@ 확보 가능";
+"installers.status.cleaning" = "영구 삭제 중…";
+"installers.status.completed" = "%@을(를) 영구 삭제함";
+"installers.scan" = "설치 파일 검사";
+"installers.scanAgain" = "다시 검사";
+"installers.clean" = "영구 삭제";
+"installers.selectInstalled" = "설치된 것 선택";
+"installers.deselectAll" = "전체 해제";
+"installers.selected" = "%@ 선택됨";
+"installers.badge.installed" = "%@ 설치됨";
+"installers.badge.notFound" = "앱 미발견 — 필요하면 보관";
+"installers.empty.title" = "설치 파일 없음";
+"installers.empty.message" = "다운로드에 .dmg / .pkg 설치 파일이 없습니다.";
+"installers.completed.title" = "설치 파일 정리 완료";
+"installers.completed.failed" = "%d개 항목을 영구 삭제하지 못해 디스크에 남아 있습니다.";
+"installers.tryAgain" = "다시 시도";
+"installers.confirm.title" = "설치 파일을 영구 삭제할까요?";
+"installers.confirm.message" = "설치 파일 %1$d개(%2$@)를 휴지통을 거치지 않고 영구 삭제합니다. 일치하는 설치 앱이 있는 설치 파일만 대상입니다.";
+"installers.confirm.notInstalledWarning" = "선택한 일부 설치 파일은 일치하는 설치 앱이 없어 유지됩니다.";
+"installers.confirm.clean" = "영구 삭제";
+
+/* 유니버설 바이너리 화면 */
+"universalBinaries.title" = "유니버설 바이너리";
+"universalBinaries.status.idle" = "유니버설 앱에서 사용하지 않는 아키텍처 슬라이스를 제거해 공간을 확보합니다.";
+"universalBinaries.status.scanning" = "설치된 앱에서 유니버설 바이너리 검사 중…";
+"universalBinaries.status.found" = "유니버설 바이너리 %1$d개 · %2$@ 확보 가능";
+"universalBinaries.status.thinning" = "바이너리 슬림화 중…";
+"universalBinaries.status.completed" = "앱 %1$d개 슬림화 · %2$@ 확보 완료";
+"universalBinaries.scan" = "유니버설 바이너리 검사";
+"universalBinaries.scanAgain" = "다시 검사";
+"universalBinaries.thin" = "바이너리 슬림화";
+"universalBinaries.selectAll" = "전체 선택";
+"universalBinaries.deselectAll" = "전체 해제";
+"universalBinaries.selected" = "%@ 선택됨";
+"universalBinaries.badge.removes" = "%@ 제거";
+"universalBinaries.empty.title" = "슬림화할 항목 없음";
+"universalBinaries.empty.message" = "제거 가능한 아키텍처 슬라이스를 가진 유니버설 앱이 없습니다.";
+"universalBinaries.empty.allHardened" = "유니버설 앱 %d개를 찾았지만 모두 하드런타임을 사용해 안전하게 슬림화할 수 없습니다.";
+"universalBinaries.skipped" = "앱 %d개는 하드런타임을 사용해 슬림화할 수 없습니다.";
+"universalBinaries.completed.title" = "바이너리 슬림화 완료";
+"universalBinaries.completed.skipped" = "앱 %d개를 건너뛰었습니다(예: 재서명할 수 없는 하드런타임 앱).";
+"universalBinaries.tryAgain" = "다시 시도";
+"universalBinaries.confirm.title" = "선택한 바이너리를 슬림화할까요?";
+"universalBinaries.confirm.message" = "앱 %1$d개(%2$@)를 슬림화하고 재서명합니다. 검증이 끝난 뒤 원본을 교체하는 되돌릴 수 없는 작업이며, 원본은 휴지통으로 이동하지 않습니다. 하드런타임 앱은 자동으로 건너뜁니다.";
+"universalBinaries.confirm.thin" = "바이너리 슬림화";
+
+/* 시스템 확장 화면 */
+"systemExtensions.title" = "시스템 확장";
+"systemExtensions.status.idle" = "Mac에 설치된 DriverKit·네트워크·Endpoint Security 확장을 확인합니다.";
+"systemExtensions.status.scanning" = "시스템 확장 검사 중…";
+"systemExtensions.status.found" = "확장 %1$d개 · %2$d개 비활성화 가능";
+"systemExtensions.scan" = "시스템 확장 검사";
+"systemExtensions.scanAgain" = "다시 검사";
+"systemExtensions.deactivate" = "비활성화";
+"systemExtensions.vendorManaged" = "제조사 관리 — 해당 앱에서 제거";
+"systemExtensions.noTeam" = "팀 ID 없음";
+"systemExtensions.badge.active" = "활성";
+"systemExtensions.badge.inactive" = "비활성";
+"systemExtensions.badge.protected" = "보호됨";
+"systemExtensions.category.endpointSecurity" = "Endpoint Security";
+"systemExtensions.category.networkExtension" = "네트워크 확장";
+"systemExtensions.category.driverExtension" = "드라이버 확장";
+"systemExtensions.category.other" = "기타";
+"systemExtensions.empty.title" = "시스템 확장 없음";
+"systemExtensions.empty.message" = "설치된 서드파티 시스템 확장이 없습니다.";
+"systemExtensions.tryAgain" = "다시 시도";
+"systemExtensions.confirm.title" = "이 시스템 확장을 비활성화할까요?";
+"systemExtensions.confirm.message" = "\"%@\"을(를) 비활성화하면 이 확장이 제공하는 VPN·콘텐츠 필터·드라이버가 중단될 수 있습니다. 관리자 암호를 입력해야 합니다. 해당 앱을 재설치하면 다시 활성화됩니다.";
+"systemExtensions.confirm.deactivate" = "비활성화";
+"systemExtensions.error.title" = "비활성화 실패";
+
+/* 스크린샷 화면 */
+"screenshots.title" = "스크린샷";
+"screenshots.review.detail" = "선택한 폴더에서 캡처 이름 패턴과 일치하는 파일을 검토합니다. 개인 콘텐츠일 수 있으며 자동 선택하지 않습니다. 이름만으로 안전한 삭제를 판단하지 않습니다.";
+"screenshots.review.category" = "캡처 파일명 일치";
+"screenshots.status.idle" = "데스크탑과 캡처 폴더에 쌓인 스크린샷을 정리합니다.";
+"screenshots.status.scanning" = "스크린샷 검사 중…";
+"screenshots.status.found" = "스크린샷 %1$d개 · %2$@";
+"screenshots.status.cleaning" = "휴지통으로 이동 중…";
+"screenshots.status.completed" = "%@을(를) 휴지통으로 이동함";
+"screenshots.scan" = "스크린샷 검사";
+"screenshots.scanAgain" = "다시 검사";
+"screenshots.clean" = "휴지통으로 이동";
+"screenshots.selectAll" = "전체 선택";
+"screenshots.deselectAll" = "전체 해제";
+"screenshots.selected" = "%@ 선택됨";
+"screenshots.empty.title" = "스크린샷 없음";
+"screenshots.empty.message" = "데스크탑과 캡처 폴더에 스크린샷이 없습니다.";
+"screenshots.completed.title" = "스크린샷 정리 완료";
+"screenshots.completed.failed" = "%d개 항목을 옮기지 못해 디스크에 남아 있습니다.";
+"screenshots.tryAgain" = "다시 시도";
+"screenshots.confirm.title" = "스크린샷을 휴지통으로 이동할까요?";
+"screenshots.confirm.message" = "스크린샷 %1$d개(%2$@)를 휴지통으로 이동합니다. 휴지통을 비우기 전까지 복원할 수 있습니다.";
+"screenshots.confirm.clean" = "휴지통으로 이동";
+"screenshots.age.today" = "오늘";
+"screenshots.age.days" = "%llu일 전";
+
+/* Dev Junk screen */
+"devjunk.title" = "개발자 정크";
+"devjunk.chooseAndScan" = "폴더 선택 및 검사";
+"devjunk.scope.manage" = "폴더 관리";
+"devjunk.selectedSafety" = "정리하기 전에 개발 도구를 종료하세요. 캐시는 바로 삭제되며 다시 만들거나 내려받는 데 시간이 걸립니다. '먼저 확인' 항목은 휴지통으로 이동합니다.";
+"devjunk.scope.libraryMissing" = "Library가 선택되지 않았습니다. 검사할 Library 폴더를 선택하세요.";
+"devjunk.scope.unscanned" = "선택한 폴더만 검사합니다. 권한이 없는 추가 캐시 폴더는 검사하지 않습니다.";
+"devjunk.scope.notScanned" = "검사 안 됨 — 캐시 폴더를 선택하세요";
+"devjunk.scope.viaHome" = "홈 폴더 허용으로 검사합니다";
+"devjunk.scope.remove" = "제외";
+"devjunk.category.xcode-derived-data" = "Xcode Derived Data 캐시";
+"devjunk.category.xcode-device-support" = "Xcode Device Support 캐시";
+"devjunk.category.core-simulator-cache" = "CoreSimulator 캐시";
+"devjunk.category.cocoapods" = "CocoaPods 캐시";
+"devjunk.category.swift-pm" = "Swift Package Manager 캐시";
+"devjunk.category.npm-cache" = "npm 캐시";
+"devjunk.category.yarn-cache" = "Yarn 캐시";
+"devjunk.category.pnpm-store" = "pnpm 캐시";
+"devjunk.category.bun-cache" = "Bun 캐시";
+"devjunk.category.cargo-registry" = "Cargo 레지스트리 캐시";
+"devjunk.category.go-build-cache" = "Go build 캐시";
+"devjunk.category.go-mod-cache" = "Go modules 캐시";
+"devjunk.category.gradle-cache" = "Gradle 캐시";
+"devjunk.category.jetbrains-cache" = "JetBrains 캐시";
+"devjunk.status.idle" = "선택한 폴더의 개발 도구 캐시를 검토합니다.";
+"devjunk.status.scanning" = "개발자 캐시 검사 중…";
+"devjunk.scanAgain" = "다시 검사";
+"devjunk.selectAll" = "전체 선택";
+"devjunk.deselectAll" = "전체 해제";
+"devjunk.selected" = "%@ 선택됨";
+
+/* 손상된 로그인 항목 화면 (감지 전용 — 제거는 시스템 설정에서 직접) */
+"brokenlogin.title" = "손상된 로그인 항목";
+"brokenlogin.status.idle" = "삭제된 앱이 남긴 로그인 항목과 백그라운드 서비스를 찾습니다.";
+"brokenlogin.status.scanning" = "로그인 항목 검사 중…";
+"brokenlogin.status.found" = "손상 %1$d개 · 로그인 항목 %2$d개 검사함";
+"brokenlogin.scan" = "로그인 항목 검사";
+"brokenlogin.scanAgain" = "다시 검사";
+"brokenlogin.empty.title" = "손상된 로그인 항목 없음";
+"brokenlogin.empty.message" = "로그인 항목 %d개 모두 존재하는 앱을 가리킵니다.";
+"brokenlogin.tryAgain" = "다시 시도";
+"brokenlogin.banner" = "이 항목들은 더 이상 존재하지 않는 앱을 가리킵니다. 시스템 설정 → 일반 → 로그인 항목에서 제거하세요.";
+"brokenlogin.openSettings" = "로그인 항목 설정 열기";
+"brokenlogin.enabled" = "사용";
+"brokenlogin.disabled" = "사용 안 함";
+"brokenlogin.missing" = "없는 경로: %@";
+
+/* 손상된 환경설정 화면 */
+"brokenprefs.title" = "손상된 환경설정";
+"brokenprefs.status.idle" = "손상된 환경설정 파일을 찾습니다. 삭제하면 앱이 새 파일을 다시 만듭니다.";
+"brokenprefs.status.scanning" = "환경설정 파일 검사 중…";
+"brokenprefs.status.cleaning" = "영구 삭제 중…";
+"brokenprefs.status.completed" = "%@ 회수 완료";
+"brokenprefs.scan" = "환경설정 검사";
+"brokenprefs.scanAgain" = "다시 검사";
+"brokenprefs.clean" = "영구 삭제";
+"brokenprefs.selectAll" = "전체 선택";
+"brokenprefs.deselectAll" = "전체 해제";
+"brokenprefs.selected" = "%@ 선택됨";
+"brokenprefs.empty.title" = "손상된 환경설정 없음";
+"brokenprefs.empty.message" = "모든 환경설정 파일이 정상입니다.";
+"brokenprefs.completed.title" = "환경설정 복구 완료";
+"brokenprefs.tryAgain" = "다시 시도";
+"brokenprefs.confirm.title" = "선택한 환경설정을 영구 삭제할까요?";
+"brokenprefs.confirm.message" = "파일 %1$d개(%2$@)가 휴지통을 거치지 않고 영구 삭제됩니다. 각 앱은 다음 실행 시 기본값으로 새 파일을 다시 만듭니다.";
+"brokenprefs.confirm.delete" = "영구 삭제";
+
+/* iOS 백업 화면 */
+"iosbackups.title" = "iOS 백업";
+"iosbackups.status.idle" = "로컬 iPhone·iPad 백업을 찾습니다. 수십 GB에 달할 수 있고 자동으로 정리되지 않습니다.";
+"iosbackups.status.scanning" = "기기 백업 검사 중…";
+"iosbackups.status.found" = "백업 %1$d개 · %2$@ 정리 가능";
+"iosbackups.status.cleaning" = "휴지통으로 이동 중…";
+"iosbackups.status.completed" = "%@ 확보";
+"iosbackups.scan" = "백업 검사";
+"iosbackups.scanAgain" = "다시 검사";
+"iosbackups.clean" = "선택 항목 제거";
+"iosbackups.selectStale" = "이전 백업 선택";
+"iosbackups.deselectAll" = "전체 해제";
+"iosbackups.selected" = "%@ 선택됨";
+"iosbackups.protectionNote" = "각 기기의 최신 백업은 복원 지점으로 보존되며 ‘이전 백업 선택’에서 제외됩니다.";
+"iosbackups.unknownDevice" = "알 수 없는 기기";
+"iosbackups.iosVersion" = "iOS %@";
+"iosbackups.date.unknown" = "백업 (날짜 불명)";
+"iosbackups.badge.latest" = "최신";
+"iosbackups.empty.title" = "기기 백업 없음";
+"iosbackups.empty.message" = "로컬 iPhone·iPad 백업을 찾지 못했습니다.";
+"iosbackups.completed.title" = "백업 제거 완료";
+"iosbackups.tryAgain" = "다시 시도";
+"iosbackups.confirm.title" = "선택한 백업을 휴지통으로 옮길까요?";
+"iosbackups.confirm.message" = "백업 %1$d개 (%2$@)를 휴지통으로 옮깁니다. 백업은 대체 불가하므로 휴지통을 비우기 전까지 복구할 수 있습니다.";
+"iosbackups.confirm.latestWarning" = "선택 항목에 기기의 가장 최근 백업(최신 복원 지점)이 포함되어 있습니다.";
+"iosbackups.confirm.delete" = "휴지통으로 이동";
+
+/* ===========================
+   MARK: — 설정
+   =========================== */
+
+/* 탭 레이블 */
+"General" = "일반";
+"Permissions" = "권한";
+"Schedule" = "예약";
+"About" = "정보";
+
+/* 일반 탭 */
+"Appearance" = "외관";
+"Theme" = "테마";
+"Launch at login" = "로그인 시 자동 실행";
+"Show menu bar icon" = "메뉴 막대 아이콘 표시";
+"Enable notifications" = "알림 활성화";
+"Global Shortcut" = "전역 단축키";
+
+/* 외관 모드 */
+"appearance.system" = "시스템";
+"appearance.light" = "라이트";
+"appearance.dark" = "다크";
+
+/* 예약 탭 */
+"Enable Automatic Cleanup" = "자동 정리 활성화";
+"Scheduled Cleanup" = "예약 정리";
+"Frequency" = "빈도";
+"Run at" = "실행 시간";
+"Apply Schedule" = "예약 적용";
+"Automatically clean system junk on a regular schedule using macOS launchd." = "macOS launchd를 사용하여 정기적으로 시스템 정크를 자동 정리합니다.";
+"Schedule Error" = "예약 오류";
+"schedule.status.nextRun" = "다음 실행: %1$@ %2$@";
+"schedule.status.scheduled" = "예약 완료: %1$@ %2$@";
+"schedule.status.disabled" = "자동 정리 비활성화됨";
+"schedule.error.disable" = "스케줄러 비활성화 실패: %@";
+"schedule.error.apply" = "예약 적용 실패: %@";
+
+/* 예약 빈도 */
+"schedule.daily" = "매일";
+"schedule.weekly" = "매주";
+"schedule.monthly" = "매월";
+
+/* 정보 탭 */
+"Emerald Core" = "Emerald Core";
+"Engine" = "엔진";
+"Rust (UniFFI)" = "Rust (UniFFI)";
+"Architecture" = "아키텍처";
+"macOS" = "macOS";
+
+/* 앱 메뉴 */
+"Check for Updates..." = "업데이트 확인...";
+"Toggle Menu Bar Popover" = "메뉴 막대 팝오버 전환";
+
+/* ===========================
+   MARK: — Common actions
+   =========================== */
+
+"Analyzing your system..." = "시스템 분석 중...";
+"Cancel" = "취소";
+"Cancel scan" = "검사 취소";
+"Scan Again" = "다시 검사";
+"Copy" = "복사";
+
+/* 축 이름 */
+
+/* ===========================
+   MARK: — 시스템 정크
+   =========================== */
+
+"System Junk" = "시스템 정크";
+"Select All" = "모두 선택";
+"Select all files" = "모든 파일 선택";
+"Deselect all files" = "모든 파일 선택 해제";
+
+/* ===========================
+   MARK: — 메일 첨부파일
+   =========================== */
+
+"Mail Attachments" = "메일 첨부파일";
+"Subject:" = "제목:";
+"Date:" = "날짜:";
+"Mail" = "메일";
+
+/* ===========================
+   MARK: — 휴지통
+   =========================== */
+
+"Trash Bins" = "휴지통";
+"Scan your system to find trash bins across all volumes" = "모든 볼륨에서 휴지통 검색";
+"Scanning for trash bins..." = "휴지통 검색 중...";
+"Scanning all volumes for trash bins..." = "모든 볼륨의 휴지통 검색 중...";
+"Scan Trash" = "휴지통 검사";
+"All Clean!" = "모두 깨끗합니다!";
+"No files found in any trash bins." = "휴지통에 파일이 없습니다.";
+"All bins will be emptied" = "모든 휴지통이 비워집니다";
+"Empty All Trash" = "모든 휴지통 비우기";
+"Empty Trash" = "휴지통 비우기";
+"Trash" = "휴지통";
+"Emptying trash bins..." = "휴지통 비우는 중...";
+"Trash Emptied" = "휴지통 비움 완료";
+"User Trash" = "사용자 휴지통";
+
+/* ===========================
+   MARK: — 악성코드 제거
+   =========================== */
+
+"Malware Removal" = "악성코드 제거";
+"Choose a folder to scan for threats" = "위협을 검사할 폴더를 선택하세요";
+"Only the selected folder will be scanned" = "선택한 폴더만 검사합니다";
+"Scanning selected folder for threats..." = "선택한 폴더에서 위협 검사 중...";
+"Scanning the selected folder for threats..." = "선택한 폴더에서 위협 검사 중...";
+"The selected folder could not be scanned" = "선택한 폴더를 검사할 수 없습니다";
+"No threats were detected in the selected folder" = "선택한 폴더에서 위협이 발견되지 않았습니다";
+"Quarantining selected threats..." = "선택한 위협을 격리하는 중...";
+"Your Mac is clean — no threats detected" = "Mac이 안전합니다 — 위협이 감지되지 않았습니다";
+"Removing selected threats..." = "선택한 위협 제거 중...";
+"Review detected threats" = "탐지된 위협 검토";
+"Scan for Threats" = "위협 검사";
+"Initializing scan..." = "검사 초기화 중...";
+"No Threats Found" = "위협 없음";
+"Quarantine" = "격리";
+"Delete" = "삭제";
+"Threats" = "위협";
+"Watching" = "감시 중";
+"Files Scanned" = "검사한 파일";
+"Duration" = "소요 시간";
+
+/* 검사 깊이 옵션 */
+"Quick Scan" = "빠른 검사";
+"Checks Downloads and LaunchAgents — fastest option for routine checks" = "다운로드 및 LaunchAgent 확인 — 일상적인 검사에 가장 빠른 옵션";
+"Normal Scan" = "일반 검사";
+"Adds Applications and user directories — recommended for regular use" = "응용 프로그램 및 사용자 디렉토리 추가 — 일반적인 사용에 권장";
+"Deep Scan" = "정밀 검사";
+"Thorough scan of all system paths including caches, extensions, and binaries" = "캐시, 확장 프로그램, 바이너리를 포함한 모든 시스템 경로 정밀 검사";
+
+/* ===========================
+   MARK: — 개인정보 보호
+   =========================== */
+
+"Privacy" = "개인정보 보호";
+"Scan your browsers for history, cookies, cache, and other privacy-sensitive data" = "브라우저의 방문 기록, 쿠키, 캐시 및 기타 개인정보 관련 데이터를 검사합니다";
+"Checking installed browsers for privacy data..." = "설치된 브라우저의 개인정보 데이터 확인 중...";
+"Scan Browsers" = "브라우저 검사";
+"Scanning browsers..." = "브라우저 검사 중...";
+"No Browser Data Found" = "브라우저 데이터 없음";
+"No installed browsers with privacy-sensitive data were detected." = "개인정보 관련 데이터가 있는 브라우저가 감지되지 않았습니다.";
+"Browsers" = "브라우저";
+"Total Data" = "전체 데이터";
+"Data Paths" = "데이터 경로";
+"Privacy Data Cleaned" = "개인정보 데이터 정리 완료";
+"Cleanup Partially Complete" = "정리 부분 완료";
+"Cleaned" = "정리됨";
+"Freed" = "확보됨";
+"Failed" = "실패";
+
+/* 개인정보 보호 정보 */
+"What gets cleaned" = "정리 대상";
+"Browsing history and session data" = "방문 기록 및 세션 데이터";
+"Cookies and local storage" = "쿠키 및 로컬 저장소";
+"Browser cache and code cache" = "브라우저 캐시 및 코드 캐시";
+"Multi-profile support (Chrome, Edge, Brave, Arc, Opera)" = "다중 프로필 지원 (Chrome, Edge, Brave, Arc, Opera)";
+
+/* ===========================
+   MARK: — 위협 행
+   =========================== */
+
+"Reveal in Finder" = "Finder에서 보기";
+"Full Path" = "전체 경로";
+"Description" = "설명";
+"Category" = "카테고리";
+"Severity" = "심각도";
+"Move to Trash" = "휴지통으로 이동";
+"Delete Permanently" = "영구 삭제";
+"Copy Path" = "경로 복사";
+"Deselect" = "선택 해제";
+"Select" = "선택";
+
+/* ===========================
+   MARK: — 속도 최적화
+   =========================== */
+
+"Speed Optimization" = "속도 최적화";
+"Diagnose your Mac's performance and get optimization recommendations" = "Mac의 성능을 진단하고 최적화 권장 사항을 확인하세요";
+"Analyzing system performance..." = "시스템 성능 분석 중...";
+"Your Mac is running at peak performance" = "Mac이 최고 성능으로 실행 중입니다";
+"Applying optimizations..." = "최적화 적용 중...";
+"Review optimization recommendations" = "최적화 권장사항 검토";
+"Diagnose Performance" = "성능 진단";
+"Diagnose Again" = "다시 진단";
+"No Optimizations Needed" = "최적화 불필요";
+"Optimizations Complete" = "최적화 완료";
+"Optimization Partially Complete" = "최적화 부분 완료";
+"Completed" = "완료됨";
+
+/* 속도 정보 */
+"What gets checked" = "진단 항목";
+"Memory usage and available RAM" = "메모리 사용량 및 가용 RAM";
+"Disk space and storage health" = "디스크 공간 및 저장소 상태";
+"DNS cache and network resolution" = "DNS 캐시 및 네트워크 해석";
+"System maintenance schedule" = "시스템 유지보수 일정";
+"Time Machine snapshot management" = "Time Machine 스냅샷 관리";
+
+/* ===========================
+   MARK: — 유지보수
+   =========================== */
+
+"Maintenance" = "유지보수";
+"Keep your Mac in top shape with routine maintenance tasks" = "정기 유지보수 작업으로 Mac을 최상의 상태로 유지하세요";
+"Running maintenance tasks..." = "유지보수 작업 실행 중...";
+"System Maintenance" = "시스템 유지보수";
+"Regular maintenance keeps your Mac running smoothly by cleaning logs, rebuilding indexes, and verifying system integrity. Some tasks require administrator privileges." = "정기 유지보수는 로그 정리, 인덱스 재구성, 시스템 무결성 확인을 통해 Mac을 원활하게 유지합니다. 일부 작업에는 관리자 권한이 필요합니다.";
+"Preparing maintenance tasks..." = "유지보수 작업 준비 중...";
+"Maintenance Complete" = "유지보수 완료";
+"Maintenance Partially Complete" = "유지보수 부분 완료";
+"Done" = "완료";
+"Run Again" = "다시 실행";
+
+/* ===========================
+   MARK: — 시작 프로그램
+   =========================== */
+
+"Startup Items" = "시작 프로그램";
+"Manage apps and services that launch when you log in" = "로그인 시 실행되는 앱 및 서비스를 관리하세요";
+"Scanning startup items..." = "시작 프로그램 검사 중...";
+"No startup items found" = "시작 프로그램 없음";
+"Scan Startup Items" = "시작 프로그램 검사";
+
+/* 시작 프로그램 정보 */
+"About Startup Items" = "시작 프로그램 정보";
+"Startup items are apps and services that automatically launch when you log in. Disabling unnecessary items can speed up your boot time and reduce background resource usage." = "시작 프로그램은 로그인 시 자동으로 실행되는 앱과 서비스입니다. 불필요한 항목을 비활성화하면 부팅 시간이 단축되고 백그라운드 리소스 사용이 줄어듭니다.";
+"Login Items" = "로그인 항목";
+"Apps from System Settings" = "시스템 설정의 앱";
+"Launch Agents" = "Launch Agent";
+"Per-user background services" = "사용자별 백그라운드 서비스";
+"Launch Daemons" = "Launch Daemon";
+"System-wide services" = "시스템 전체 서비스";
+"Scanning launch agents, daemons, and login items..." = "Launch Agent, Daemon, 로그인 항목 검사 중...";
+
+/* 시작 프로그램 통계 */
+"Enabled" = "활성화";
+"Disabled" = "비활성화";
+"Agents" = "Agent";
+"Daemons" = "Daemon";
+"Login" = "로그인";
+"Search by name or path..." = "이름 또는 경로로 검색...";
+"All" = "전체";
+"No items match your filter" = "필터와 일치하는 항목 없음";
+"Clear Search" = "검색 지우기";
+
+/* 카테고리 필터 */
+"Safari" = "Safari";
+"Spotlight" = "Spotlight";
+"QuickLook" = "QuickLook";
+"Internet" = "인터넷";
+"Pref Panes" = "환경설정 패널";
+"Chrome" = "Chrome";
+"Firefox" = "Firefox";
+
+/* ===========================
+   MARK: — 권장 사항 행
+   =========================== */
+
+"Collapse details" = "세부 정보 접기";
+"Expand details" = "세부 정보 펼치기";
+"Copy Details" = "세부 정보 복사";
+"Priority" = "우선순위";
+"Expected Improvement" = "예상 개선 효과";
+"Action" = "작업";
+
+/* 작업 설명 */
+"Free system memory (requires admin)" = "시스템 메모리 확보 (관리자 권한 필요)";
+"Clear DNS resolver cache" = "DNS 리졸버 캐시 초기화";
+"Run daily maintenance scripts (requires admin)" = "일일 유지보수 스크립트 실행 (관리자 권한 필요)";
+"Run weekly maintenance scripts (requires admin)" = "주간 유지보수 스크립트 실행 (관리자 권한 필요)";
+"Run monthly maintenance scripts (requires admin)" = "월간 유지보수 스크립트 실행 (관리자 권한 필요)";
+"Rebuild Spotlight search index (requires admin)" = "Spotlight 검색 인덱스 재구성 (관리자 권한 필요)";
+"Rebuild Mail.app envelope index" = "Mail.app 봉투 인덱스 재구성";
+"Verify and repair disk volume" = "디스크 볼륨 확인 및 복구";
+"Remove old local Time Machine snapshots (requires admin)" = "오래된 로컬 Time Machine 스냅샷 제거 (관리자 권한 필요)";
+"Rebuild application Launch Services database" = "Launch Services 데이터베이스 재구성";
+
+/* ===========================
+   MARK: — 앱 제거
+   =========================== */
+
+"Uninstaller" = "앱 제거";
+"Completely remove apps and their leftover files" = "앱과 잔여 파일을 완전히 제거합니다";
+"Scanning installed applications…" = "설치된 앱 검사 중…";
+"No applications found" = "앱을 찾을 수 없음";
+"Scan Applications" = "앱 검사";
+
+/* 앱 제거 정보 */
+"About Uninstaller" = "앱 제거 정보";
+"macOS apps leave behind caches, preferences, and support files when dragged to Trash. Uninstaller finds and removes everything cleanly." = "macOS 앱은 휴지통으로 드래그해도 캐시, 환경설정, 지원 파일이 남습니다. 앱 제거 기능이 모든 잔여 파일을 깨끗하게 정리합니다.";
+"Complete Removal" = "완전 제거";
+"App + all leftover files" = "앱 + 모든 잔여 파일";
+"Safe Delete" = "안전 삭제";
+"Moves to Trash first" = "먼저 휴지통으로 이동";
+"Scanning /Applications and ~/Applications…" = "/Applications 및 ~/Applications 검사 중…";
+"Total" = "전체";
+"Size" = "크기";
+"> 500 MB" = "> 500 MB";
+"100–500 MB" = "100–500 MB";
+"< 100 MB" = "< 100 MB";
+"Search by name or bundle ID…" = "이름 또는 번들 ID로 검색…";
+"Uninstall" = "제거";
+"Clear search" = "검색 지우기";
+"Rescan" = "다시 검사";
+"Uninstall App Only" = "앱만 제거";
+"Uninstall and Remove Leftovers" = "앱 및 잔여 파일 제거";
+"Dismiss result" = "결과 닫기";
+
+/* ===========================
+   MARK: — 업데이트
+   =========================== */
+
+"Updater" = "업데이트";
+"Check for available app updates across all sources" = "모든 소스에서 사용 가능한 앱 업데이트를 확인합니다";
+"Checking Homebrew, Mac App Store, and Sparkle feeds…" = "Homebrew, Mac App Store, Sparkle 피드 확인 중…";
+"All apps are up to date" = "모든 앱이 최신 상태입니다";
+"Check for Updates" = "업데이트 확인";
+
+/* 업데이트 정보 */
+"About Updater" = "업데이트 정보";
+"Keep your apps current with the latest versions. Emerald checks Homebrew Cask, the Mac App Store, and Sparkle-powered in-app updaters." = "앱을 최신 버전으로 유지하세요. Homebrew Cask, Mac App Store, Sparkle 기반 앱 내 업데이터를 확인합니다.";
+"Homebrew Cask" = "Homebrew Cask";
+"CLI-installed apps" = "CLI 설치 앱";
+"Mac App Store" = "Mac App Store";
+"Official store apps" = "공식 스토어 앱";
+"Sparkle" = "Sparkle";
+"Self-updating apps" = "자체 업데이트 앱";
+"Checking Homebrew, Mac App Store, and Sparkle…" = "Homebrew, Mac App Store, Sparkle 확인 중…";
+"Updates" = "업데이트";
+"Homebrew" = "Homebrew";
+"App Store" = "App Store";
+"Scan Time" = "검사 시간";
+"Search by app name…" = "앱 이름으로 검색…";
+"No updates match your filter" = "필터와 일치하는 업데이트 없음";
+"Recheck" = "다시 확인";
+"Update All" = "모두 업데이트";
+"Updating…" = "업데이트 중…";
+"Update Complete" = "업데이트 완료";
+
+/* ===========================
+   MARK: — 확장 프로그램
+   =========================== */
+
+"Extensions" = "확장 프로그램";
+"Discover and manage macOS extensions" = "macOS 확장 프로그램을 검색하고 관리합니다";
+"Scanning for extensions…" = "확장 프로그램 검사 중…";
+"Scan failed" = "검사 실패";
+"Scan Extensions" = "확장 프로그램 검사";
+
+/* 확장 프로그램 정보 */
+"What are Extensions?" = "확장 프로그램이란?";
+"Safari & Browser Extensions" = "Safari 및 브라우저 확장 프로그램";
+"Web extensions for Safari, Chrome, Brave, Edge, Opera, Arc, and Firefox" = "Safari, Chrome, Brave, Edge, Opera, Arc, Firefox용 웹 확장 프로그램";
+"Spotlight & QuickLook Plugins" = "Spotlight 및 QuickLook 플러그인";
+"File indexing importers and preview generators for Finder" = "파일 인덱싱 임포터 및 Finder 미리보기 생성기";
+"System Plugins & Preference Panes" = "시스템 플러그인 및 환경설정 패널";
+"Internet plugins, preference pane panels, and legacy add-ons" = "인터넷 플러그인, 환경설정 패널 및 레거시 애드온";
+"Checking Safari, Spotlight, QuickLook, Internet Plugins, Preference Panes, Chrome, and Firefox" = "Safari, Spotlight, QuickLook, 인터넷 플러그인, 환경설정 패널, Chrome, Firefox 확인 중";
+"Remove" = "제거";
+
+/* ===========================
+   MARK: — Space Lens
+   =========================== */
+
+"Space Lens" = "Space Lens";
+"Visualize disk usage and find what's taking up space" = "디스크 사용량을 시각화하고 공간을 차지하는 항목을 찾습니다";
+"Analyze Home Folder" = "홈 폴더 분석";
+"Analyzing disk usage…" = "디스크 사용량 분석 중…";
+"This may take a moment for large directories" = "대용량 디렉토리의 경우 시간이 걸릴 수 있습니다";
+
+/* Space Lens 정보 */
+"Interactive Treemap" = "인터랙티브 트리맵";
+"See folder sizes as proportional colored blocks" = "폴더 크기를 비례 컬러 블록으로 확인";
+"Drill-Down Navigation" = "드릴다운 내비게이션";
+"Click any folder to explore its contents" = "폴더를 클릭하여 내용 탐색";
+"Quick Cleanup" = "빠른 정리";
+"Delete space-hogging folders directly" = "용량이 큰 폴더를 바로 삭제";
+
+/* Space Lens 보기 옵션 */
+"View" = "보기";
+"Treemap" = "트리맵";
+"List" = "목록";
+"Search folders…" = "폴더 검색…";
+"Total Size" = "전체 크기";
+"Items" = "항목";
+"Files" = "파일";
+"Folders" = "폴더";
+"Back" = "뒤로";
+"No items found" = "항목 없음";
+"Try adjusting your search" = "검색어를 수정해 보세요";
+"Analysis Failed" = "분석 실패";
+
+/* ===========================
+   MARK: — 대용량 및 오래된 파일
+   =========================== */
+
+"Large & Old Files" = "대용량 및 오래된 파일";
+"Find files wasting space — large, unused, or both" = "공간을 낭비하는 파일 찾기 — 대용량, 미사용 또는 둘 다";
+
+/* 필터 모드 */
+"Large Files" = "대용량 파일";
+"Detect files exceeding your size threshold" = "설정한 크기 임계값을 초과하는 파일 탐지";
+"Old Files" = "오래된 파일";
+"Find files you haven't accessed in months or years" = "수개월 또는 수년간 접근하지 않은 파일 검색";
+"Large & Old" = "대용량 및 오래된";
+"Pinpoint space hogs that are also gathering dust" = "공간을 차지하면서 사용되지 않는 파일 정확히 찾기";
+"Min Size" = "최소 크기";
+"Min Age" = "최소 경과일";
+"Minimum Size" = "최소 크기";
+"Minimum Age" = "최소 경과일";
+"Checking Documents, Downloads, Desktop, Movies, Music, Pictures" = "문서, 다운로드, 데스크톱, 동영상, 음악, 사진 확인 중";
+"Filter" = "필터";
+"Sort" = "정렬";
+"Search files…" = "파일 검색…";
+"Update failed" = "업데이트 실패";
+
+/* ===========================
+   MARK: — 파일 분쇄기
+   =========================== */
+
+"Shredder" = "파일 분쇄기";
+"Drop files here to shred" = "분쇄할 파일을 여기에 놓으세요";
+"or" = "또는";
+"Browse Files…" = "파일 찾아보기…";
+"Drop more files to add" = "추가할 파일을 더 놓으세요";
+
+/* 분쇄기 정보 */
+"Multi-Pass Overwrite" = "다중 패스 덮어쓰기";
+"Overwrites data with random patterns, zeros, and ones" = "랜덤 패턴, 0, 1로 데이터를 덮어씁니다";
+
+/* 보안 수준 */
+"Quick" = "빠름";
+"1 pass — Fast, basic overwrite" = "1패스 — 빠른 기본 덮어쓰기";
+"Standard" = "표준";
+"3 passes — Random + zeros + ones (recommended)" = "3패스 — 랜덤 + 0 + 1 (권장)";
+"Military" = "군사급";
+"Paranoid" = "편집증";
+
+/* 분쇄기 경고 */
+"APFS/SSD Limitation" = "APFS/SSD 제한 사항";
+"Security Level" = "보안 수준";
+
+/* ===========================
+   MARK: — 클라우드 정리
+   =========================== */
+
+"Cloud Cleanup" = "클라우드 정리";
+"Scan cloud storage to find large and old files consuming local disk space" = "로컬 디스크 공간을 사용하는 클라우드 저장소의 대용량 및 오래된 파일을 검색합니다";
+"Scan Cloud Storage" = "클라우드 저장소 검사";
+"Scanning Cloud Storage…" = "클라우드 저장소 검사 중…";
+"Detecting providers and analyzing files" = "제공자 감지 및 파일 분석 중";
+
+/* 클라우드 제공자 */
+"iCloud Drive" = "iCloud Drive";
+"Google Drive" = "Google Drive";
+"OneDrive" = "OneDrive";
+"Dropbox" = "Dropbox";
+"Eviction supported" = "제거 지원";
+"Scan only" = "검사만 가능";
+
+/* 클라우드 정보 */
+"Multi-Provider Scan" = "다중 제공자 검사";
+"Detects iCloud, Google Drive, OneDrive, and Dropbox" = "iCloud, Google Drive, OneDrive, Dropbox 감지";
+"iCloud Eviction" = "iCloud 제거";
+"Free local space — files stay safely in the cloud" = "로컬 공간 확보 — 파일은 클라우드에 안전하게 보관";
+"Non-iCloud Providers" = "비 iCloud 제공자";
+"Scan results only — manage via their native apps" = "검사 결과만 제공 — 해당 앱에서 직접 관리";
+
+/* ===========================
+   MARK: — 중복 파일
+   =========================== */
+
+"Duplicates" = "중복 파일";
+"Find and remove duplicate files to free up space" = "중복 파일을 찾아 제거하여 공간을 확보합니다";
+"Find Duplicate Files" = "중복 파일 찾기";
+"Scans your home directory for files with identical content\nusing SHA-256 hashing for accuracy." = "SHA-256 해싱을 사용하여 홈 디렉토리에서\n동일한 내용의 파일을 검사합니다.";
+"Scan for Duplicates" = "중복 검사";
+"Scanning for duplicates…" = "중복 파일 검사 중…";
+"Comparing file sizes and computing SHA-256 hashes" = "파일 크기 비교 및 SHA-256 해시 계산 중";
+"No Duplicates Found" = "중복 파일 없음";
+"Your files are well organized — no duplicate content detected." = "파일이 잘 정리되어 있습니다 — 중복 내용이 감지되지 않았습니다.";
+
+/* 중복 파일 정보 */
+"SHA-256 Hashing" = "SHA-256 해싱";
+"Cryptographic accuracy" = "암호학적 정확성";
+"Two-Phase Scan" = "2단계 검사";
+"Size → hash pipeline" = "크기 → 해시 파이프라인";
+"Auto-Recommend" = "자동 추천";
+"Best file per group" = "그룹별 최적 파일";
+"Minimum file size:" = "최소 파일 크기:";
+
+/* 중복 파일 통계 */
+"Groups" = "그룹";
+"Wasted" = "낭비";
+"Selected" = "선택됨";
+"File Count" = "파일 수";
+"Name" = "이름";
+"Select All Duplicates" = "모든 중복 파일 선택";
+"Deselect All" = "전체 선택 해제";
+"Delete Duplicate Files" = "중복 파일 삭제";
+
+/* ===========================
+   MARK: — 메뉴 막대
+   =========================== */
+
+"Settings" = "설정";
+"Scan" = "검사";
+"Free Memory" = "메모리 확보";
+"Storage" = "저장소";
+"Free Up" = "정리";
+"Memory" = "메모리";
+"Battery" = "배터리";
+"CPU" = "CPU";
+"Wi-Fi" = "Wi-Fi";
+"Test" = "테스트";
+"Devices" = "기기";
+"System is clean" = "시스템이 깨끗합니다";
+"Open" = "열기";
+"No devices" = "기기 없음";
+"connected" = "연결됨";
+"Disconnected" = "연결 끊김";
+"Connected" = "연결됨";
+"Not Scanned" = "검사 안 됨";
+"Protected" = "보호됨";
+"Files will remain safely in iCloud and can be re-downloaded anytime." = "파일은 iCloud에 안전하게 보관되며 언제든 다시 다운로드할 수 있습니다.";
+"The file will remain safely in iCloud and can be re-downloaded anytime." = "파일은 iCloud에 안전하게 보관되며 언제든 다시 다운로드할 수 있습니다.";
+
+/* ===========================
+   MARK: — 공통 컴포넌트
+   =========================== */
+
+/* EmeraldButton 상태 */
+"Clean Selected" = "선택 항목 정리";
+"View Details" = "상세 보기";
+
+/* ScanCleanFlowView */
+"Scan your system to find items for cleanup" = "정리할 항목을 찾기 위해 시스템을 검사합니다";
+"Scanning..." = "검사 중...";
+"Review the results and select items to clean" = "결과를 검토하고 정리할 항목을 선택하세요";
+"Cleaning selected items..." = "선택한 항목 정리 중...";
+"This will permanently remove the selected files. This action cannot be undone." = "선택한 파일이 영구적으로 삭제됩니다. 이 작업은 되돌릴 수 없습니다.";
+"Cleaning up..." = "정리 중...";
+"Try Again" = "다시 시도";
+
+/* CleanupResultView */
+"Cleanup Complete" = "정리 완료";
+"Files Removed" = "삭제된 파일";
+"Space Freed" = "확보된 공간";
+"Space Reclaimed" = "회수된 공간";
+
+/* 기타 */
+"OK" = "확인";
+"common.revealInFinder" = "Finder에서 보기";
+"common.copyPath" = "경로 복사";
+"common.scanAgain" = "다시 검사";
+"resultBar.sameSettings" = "같은 설정으로";
+"resultBar.changeSettings" = "설정 바꾸기";
+"resultBar.noneSelected" = "선택한 항목 없음";
+"resultBar.action.delete" = "바로 삭제 (%d)";
+"resultBar.action.trash" = "휴지통으로 이동 (%d)";
+"resultBar.action.clean" = "정리 (%d)";
+"common.tryAgain" = "다시 시도";
+"common.errorOccurred" = "오류가 발생했습니다";
+"common.rescan" = "다시 검사";
+"common.selectAll" = "전체 선택";
+"common.deselectAll" = "전체 해제";
+"common.freed" = "확보";
+"common.errors.title" = "오류 (%d):";
+"common.errors.more" = "… 외 %d개 더";
+"common.completed.title" = "정리 완료";
+"common.completed.titlePartial" = "정리 일부 완료";
+"common.a11y.expand" = "세부사항 펼치기";
+"common.a11y.collapse" = "세부사항 접기";
+"common.clearSearch" = "검색 지우기";
+"common.dismissResult" = "결과 닫기";
+"common.copyBundleId" = "번들 ID 복사";
+"common.appStore" = "App Store";
+"common.uninstall" = "제거";
+"common.shownCount" = "전체 %2$d개 중 %1$d개 표시";
+"Coming soon" = "곧 제공 예정";
+"privacy" = "개인정보 보호";
+"category" = "카테고리";
+
+/* ===========================
+   MARK: — 보간 포맷 문자열
+   =========================== */
+
+/* 공통 패턴 */
+"%lld of %lld selected" = "%1$lld / %2$lld 선택됨";
+"%lld of %lld shown" = "%1$lld / %2$lld 표시됨";
+"%lld selected" = "%lld개 선택됨";
+"%lld files" = "%lld개 파일";
+
+/* 시스템 정크 */
+"%lld files in %lld categories" = "%2$lld개 카테고리에 %1$lld개 파일";
+
+/* 메일 첨부파일 */
+"%lld attachments found" = "%lld개 첨부파일 발견";
+
+/* 휴지통 */
+"trashbins.status.found" = "%1$lld개 휴지통에 %2$llu개 파일 발견";
+"trashbins.status.freed" = "%2$llu개 항목을 제거하여 %1$@ 확보";
+"This will permanently delete %llu files (%@) from %lld trash bins. This action cannot be undone." = "%3$lld개 휴지통에서 %1$llu개 파일(%2$@)을 영구 삭제합니다. 이 작업은 되돌릴 수 없습니다.";
+"%llu files in %lld trash bins" = "%2$lld개 휴지통에 %1$llu개 파일";
+"%llu files" = "%llu개 파일";
+
+/* 메뉴 바 */
+"Clean up to %@" = "최대 %@ 정리 가능";
+
+/* 개인정보 보호 */
+"%lld of %lld selected (%@)" = "%1$lld / %2$lld 선택됨 (%3$@)";
+"privacy.clean.button" = "%lld개 브라우저 정리";
+"privacy.clean.button.singular" = "%lld개 브라우저 정리";
+
+/* 확장 프로그램 */
+"Are you sure you want to remove \"%@\"? It will be moved to Trash." = "\"%@\"을(를) 제거하시겠습니까? 휴지통으로 이동됩니다.";
+
+/* 앱 삭제 */
+"No apps match \"%@\"" = "\"%@\"와(과) 일치하는 앱이 없습니다";
+"%@ removed" = "%@ 제거됨";
+"uninstaller.result.removed" = "%@ 제거됨";
+"uninstaller.result.freed" = "%1$@ 확보, %2$llu개 잔여 파일 정리됨";
+"uninstaller.result.freed.singular" = "%1$@ 확보, %2$llu개 잔여 파일 정리됨";
+"uninstaller.confirm.message" = "\"%1$@\"(%2$@)과 선택한 관련 파일을 영구 삭제합니다. 이 작업은 취소하거나 휴지통에서 복구할 수 없습니다.";
+
+/* 앱 삭제 — 필터 */
+"uninstaller.filter.all" = "전체";
+"uninstaller.filter.vendor" = "제조사";
+"uninstaller.filter.unused" = "미사용";
+"uninstaller.filter.unsigned" = "미서명";
+"uninstaller.filter.appstore" = "App Store";
+"uninstaller.filter.classifying" = "분류 중…";
+"uninstaller.vendor.unknown" = "제조사 알 수 없음";
+"uninstaller.empty.search" = "\"%@\"와(과) 일치하는 앱이 없습니다";
+"uninstaller.empty.filter" = "이 필터와 일치하는 앱이 없습니다";
+
+/* 업데이터 */
+"updater.result.summary" = "%1$llu개 성공, %2$llu개 건너뜀, %3$llu개 실패";
+"uninstaller.title" = "앱 제거";
+"uninstaller.about.title" = "앱 제거 정보";
+"uninstaller.about.desc" = "macOS 앱을 휴지통으로 드래그하면 캐시·환경설정·지원 파일이 남습니다. 앱 제거가 이 모든 것을 깔끔하게 찾아 제거합니다.";
+"uninstaller.scanning" = "/Applications 및 ~/Applications 검사 중…";
+"uninstaller.confirm.appFallback" = "앱";
+"uninstaller.status.idle" = "앱과 관련 잔여 파일을 완전히 제거합니다";
+"uninstaller.status.scanning" = "설치된 앱 검사 중…";
+"uninstaller.status.empty" = "앱을 찾을 수 없습니다";
+"uninstaller.status.loaded" = "앱 %1$d개 발견 — 총 %2$@";
+"uninstaller.status.loaded.singular" = "앱 %1$d개 발견 — 총 %2$@";
+"uninstaller.scanButton" = "앱 검사";
+"uninstaller.feature.completeRemoval.title" = "완전 제거";
+"uninstaller.feature.completeRemoval.desc" = "앱 + 모든 잔여 파일";
+"uninstaller.feature.deepScan.title" = "정밀 검사";
+"uninstaller.feature.deepScan.desc" = "12곳 이상의 잔여 파일 위치";
+"uninstaller.feature.safeDelete.title" = "확인 후 삭제";
+"uninstaller.feature.safeDelete.desc" = "확인 후 영구 삭제";
+"uninstaller.stat.total" = "전체";
+"uninstaller.stat.size" = "크기";
+"uninstaller.rescan" = "다시 검사";
+"uninstaller.error.scanFailed" = "앱을 검사하지 못했습니다";
+"uninstaller.error.uninstallFailed" = "%1$@ 제거 실패: %2$@";
+"uninstaller.search.placeholder" = "이름 또는 번들 ID로 검색…";
+"uninstaller.sort.a11y" = "%@ 기준 정렬";
+"uninstaller.result.a11y" = "제거 완료: %1$@ 제거됨, %2$@ 확보";
+"uninstaller.action.withLeftovers" = "앱 및 잔여 파일 제거";
+"uninstaller.action.appOnly" = "앱만 제거";
+"uninstaller.sort.sizeDescending" = "큰 순서";
+"uninstaller.sort.sizeAscending" = "작은 순서";
+"uninstaller.sort.nameAscending" = "이름 A→Z";
+"uninstaller.sort.nameDescending" = "이름 Z→A";
+"updater.title" = "업데이트";
+"updater.about.title" = "업데이트 정보";
+"updater.about.desc" = "앱을 최신 버전으로 유지하세요. Emerald가 Homebrew Cask·Mac App Store·Sparkle 기반 인앱 업데이트를 확인합니다.";
+"updater.checking" = "Homebrew·Mac App Store·Sparkle 확인 중…";
+"updater.status.idle" = "모든 소스에서 사용 가능한 앱 업데이트를 확인합니다";
+"updater.status.scanning" = "Homebrew·Mac App Store·Sparkle 피드 확인 중…";
+"updater.status.loaded" = "업데이트 %d개 사용 가능";
+"updater.status.loaded.singular" = "업데이트 %d개 사용 가능";
+"updater.checkButton" = "업데이트 확인";
+"updater.source.homebrew.desc" = "CLI로 설치된 앱";
+"updater.source.appStore.desc" = "공식 스토어 앱";
+"updater.source.sparkle.desc" = "자체 업데이트 앱";
+"updater.stat.updates" = "업데이트";
+"updater.stat.scanTime" = "검사 시간";
+"updater.recheck" = "다시 확인";
+"updater.updateAll" = "모두 업데이트";
+"updater.error.checkFailed" = "업데이트 확인에 실패했습니다";
+"updater.version.unknown" = "알 수 없음";
+"updater.version.available" = "사용 가능";
+"updater.search.placeholder" = "앱 이름으로 검색…";
+"updater.empty.upToDate" = "모든 앱이 최신 상태입니다";
+"updater.empty.filter" = "필터에 맞는 업데이트가 없습니다";
+"updater.completed.title" = "업데이트 완료";
+"updater.detectionAvailable" = "업데이트 감지 가능";
+"updater.filter.all" = "전체";
+"updater.filter.a11y" = "%1$@ 필터, %2$d개 항목";
+"extensions.filter.a11y" = "%1$@ 필터, 확장 %2$d개";
+"updater.update" = "업데이트";
+"updater.updateApp" = "%@ 업데이트";
+"updater.updating" = "업데이트 중…";
+"updater.updated" = "업데이트됨";
+"updater.skipped" = "건너뜀";
+"updater.failed" = "실패";
+"updater.officialHandoff" = "App Store에서 관리";
+"updater.openAppStore" = "App Store 열기";
+"updater.status.officialHandoffs" = "공식 업데이트 옵션을 사용할 수 있습니다";
+"updater.stat.officialHandoffs" = "스토어 관리";
+"updater.osUpdate.available" = "macOS 업데이트 사용 가능";
+"updater.osUpdate.openSettings" = "소프트웨어 업데이트 열기";
+"updater.osUpdate.restartRequired" = "재시동 필요";
+"updater.osUpdate.restartUnknown" = "재시동 정보 없음";
+"applications.title" = "응용 프로그램";
+"applications.scanning" = "앱 검사 중…";
+"applications.leftovers.more" = "… 외 %d개 더";
+"applications.search.placeholder" = "앱 검색…";
+"applications.sort" = "정렬";
+"applications.sort.sizeDescending" = "크기 ↓";
+"applications.sort.sizeAscending" = "크기 ↑";
+"applications.sort.nameAscending" = "이름 A–Z";
+"applications.sort.nameDescending" = "이름 Z–A";
+"applications.appRow.a11yHint" = "두 번 눌러 상세 펼치기. Option-클릭으로 제거.";
+"applications.appStore.a11y" = "App Store에서 다운로드됨";
+"applications.scanningLeftovers" = "잔여 파일 검사 중…";
+"applications.noLeftovers" = "잔여 파일 없음";
+"applications.uninstallApp" = "%@ 제거";
+
+/* 중복 파일 */
+"This will move %lld duplicate files (%@) to Trash. The recommended \"best\" file in each group will be preserved." = "%1$lld개 중복 파일(%2$@)을 휴지통으로 이동합니다. 각 그룹에서 추천된 \"최적\" 파일은 보존됩니다.";
+"%lld files selected (%@)" = "%1$lld개 파일 선택됨 (%2$@)";
+"duplicates.deleted" = "%lld개 파일 삭제됨";
+"duplicates.freed" = "%@ 확보됨";
+"duplicates.title" = "중복 파일";
+"duplicates.subtitle" = "중복 파일을 찾아 제거해 공간을 확보합니다";
+"duplicates.scan" = "중복 파일 찾기";
+"duplicates.idle.detail" = "홈 디렉터리를 스캔해 SHA-256 해싱으로\n내용이 동일한 파일을 정확하게 찾습니다.";
+"duplicates.minSize" = "최소 파일 크기:";
+"duplicates.workspace.scope.minimum.all" = "빈 파일을 뺀 모든 크기의 파일을 비교합니다.";
+"duplicates.minSize.all" = "모든 크기";
+"duplicates.criterion.all" = "모든 크기의 파일을 비교했습니다";
+"duplicates.scan.stopped" = "검사를 멈췄습니다. 바뀐 것은 없습니다.";
+"duplicates.criterion" = "%@ 이상인 파일을 비교했습니다";
+"duplicates.workspace.subtitle" = "선택한 폴더에서 내용이 같은 파일을 찾고 한 사본을 보존한 채 모든 제거 항목을 검토합니다.";
+"duplicates.workspace.scope.title" = "검사 범위";
+"duplicates.workspace.scope.selectedFolder.title" = "선택한 폴더";
+"duplicates.workspace.scope.selectedFolder.none" = "선택한 폴더 없음";
+"duplicates.workspace.scope.staged.title" = "단계별 콘텐츠 비교";
+"duplicates.workspace.scope.staged.detail" = "먼저 크기와 빠른 지문을 비교하고, 일치 가능성이 있는 파일에만 SHA-256을 계산합니다.";
+"duplicates.workspace.scope.minimum.title" = "최소 파일 크기";
+"duplicates.workspace.scope.minimum.detail" = "%@보다 작은 파일은 건너뜁니다.";
+"duplicates.workspace.safety.title" = "계속하기 전에";
+"duplicates.workspace.safety.keeper.title" = "사본 하나는 항상 남음";
+"duplicates.workspace.safety.keeper.detail" = "묶음마다 사본 하나는 보이되 선택할 수 없습니다.";
+"duplicates.workspace.safety.selection.title" = "제거할 사본 직접 선택";
+"duplicates.workspace.safety.selection.detail" = "결과는 선택 항목 0개로 시작하며 직접 선택한 사본만 검토 대상이 됩니다.";
+"duplicates.workspace.safety.trash.title" = "되돌릴 수 있습니다";
+"duplicates.workspace.safety.trash.detail" = "확인한 사본은 복구할 수 있도록 휴지통으로 이동합니다.";
+"duplicates.workspace.workflow.title" = "폴더 선택부터 정리까지";
+"duplicates.workspace.workflow.choose.title" = "폴더 선택";
+"duplicates.workspace.workflow.choose.detail" = "표준 macOS 폴더 선택기로 언제든 철회할 수 있는 접근 권한을 부여합니다.";
+"duplicates.workspace.workflow.compare.title" = "동일 파일 비교";
+"duplicates.workspace.workflow.compare.detail" = "같은 파일 묶음을 확인하세요. 묶음마다 사본 하나는 항상 남습니다.";
+"duplicates.workspace.workflow.review.title" = "검토 후 휴지통 이동";
+"duplicates.workspace.workflow.review.detail" = "사본을 선택하고 정확한 목록을 검토한 다음 휴지통 이동을 확인합니다.";
+"duplicates.workspace.status.ready" = "검사 준비 완료";
+"duplicates.workspace.status.chooseFolder" = "폴더 선택";
+"duplicates.workspace.status.stale" = "폴더를 다시 선택하세요";
+"duplicates.workspace.status.stale.detail" = "이 폴더의 허용이 만료되었습니다. 다시 고르세요.";
+"duplicates.workspace.status.denied" = "폴더 접근 권한 필요";
+"duplicates.workspace.status.denied.detail" = "폴더 접근 권한이 부여되지 않았습니다.";
+"duplicates.workspace.status.unavailable" = "폴더 접근 불가";
+"duplicates.workspace.status.unavailable.detail" = "Emerald Core가 폴더 접근 권한을 복원하지 못했습니다.";
+"duplicates.workspace.settings.title" = "검사 설정";
+"duplicates.workspace.settings.detail" = "허용한 폴더와 비교할 가장 작은 파일 크기를 고르세요.";
+"duplicates.scanButton" = "중복 파일 검사";
+"duplicates.scanning.title" = "중복 파일 검사 중…";
+"duplicates.scanning.detail" = "파일 크기 비교 및 SHA-256 해시 계산 중";
+"duplicates.empty.title" = "중복 파일 없음";
+"duplicates.empty.message" = "%@ 이상인 동일한 파일을 찾지 못했습니다. 더 작은 파일은 비교하지 않았습니다.";
+"duplicates.summary.groups" = "그룹";
+"duplicates.summary.files" = "파일";
+"duplicates.summary.wasted" = "낭비";
+"duplicates.summary.selected" = "선택됨";
+"duplicates.summary.scanTime" = "검사 시간";
+"duplicates.results.heading" = "중복 사본 검토";
+"duplicates.results.detail" = "각 그룹은 사본 하나를 유지합니다. 유지할 사본을 고른 뒤 옮길 사본만 선택하세요.";
+"duplicates.summary.logical" = "남는 사본이 차지하는 공간";
+"duplicates.summary.capacityAfterCleanup" = "정리 후 물리적 용량 측정";
+"duplicates.results.selectedLogical" = "%1$lld개 선택 · %2$@";
+"duplicates.results.noneSelected" = "선택된 항목 없음 — 계속하려면 사본을 선택하세요.";
+"duplicates.results.reviewTrash" = "휴지통 이동 검토 (%lld)";
+"duplicates.cleaning.detail" = "휴지통으로 옮기기 전에 선택한 각 파일을 다시 확인하고 있습니다";
+"duplicates.group.logicalSize" = "남는 사본: %@";
+"duplicates.capacity.measured" = "디스크에서 측정: %@ 확보 예정.";
+"duplicates.capacity.upTo" = "디스크에서 측정: 최대 %@ 확보 가능";
+"duplicates.capacity.afterCleanup" = "물리적 용량은 휴지통 이동 후 측정됩니다. APFS 복제본은 저장 공간을 공유할 수 있습니다.";
+"duplicates.selected" = "파일 %1$lld개 선택됨 (%2$@)";
+"duplicates.reviewDelete" = "검토 후 삭제 %lld";
+"duplicates.deleting.title" = "중복 파일 삭제 중…";
+"duplicates.deleting.detail" = "선택한 파일 제거 중 — 앱을 닫지 마세요";
+"duplicates.sort.size" = "크기";
+"duplicates.sort.count" = "파일 수";
+"duplicates.sort.name" = "이름";
+"duplicates.group.copies" = "사본 %1$lld개 · 각 %2$@";
+"duplicates.group.a11y" = "%1$@, 사본 %2$lld개, %3$@ 낭비";
+"duplicates.preview.title" = "휴지통 이동 전 사본 검토";
+"duplicates.preview.subtitle" = "파일 %1$lld개 · %2$@가 휴지통으로 이동합니다";
+"duplicates.preview.footer" = "파일은 휴지통으로 이동하며 거기서 복원할 수 있습니다.";
+"duplicates.preview.confirm" = "%lld개 휴지통으로 이동";
+"Errors (%lld):" = "오류 (%lld개):";
+"… and %lld more" = "… 외 %lld개";
+
+/* 오류 패턴 */
+"errors.occurred" = "%lld건의 오류 발생";
+"errors.occurred.singular" = "%lld건의 오류 발생";
+
+/* 앱 잔여 파일 */
+"approw.leftovers" = "%1$lld개 잔여 파일 (%2$@)";
+"approw.leftovers.singular" = "%1$lld개 잔여 파일 (%2$@)";
+"approw.leftover.files" = "%1$lld개 잔여 파일 — %2$@";
+"approw.leftover.files.singular" = "%1$lld개 잔여 파일 — %2$@";
+
+/* 앱 잔여 파일 — 분류 배지 및 상세 */
+"approw.badge.unsigned" = "미서명";
+"approw.badge.adhoc" = "임시 서명";
+"approw.badge.unused" = "미사용";
+"approw.detail.vendor" = "제조사";
+"approw.detail.bundleId" = "번들 ID";
+"approw.detail.location" = "위치";
+"approw.detail.version" = "버전";
+"approw.detail.size" = "크기";
+"approw.detail.source" = "소스";
+"approw.source.direct" = "직접 다운로드";
+"approw.a11y.leftovers" = "잔여 파일 %1$d개, %2$@";
+"approw.feedback.copied" = "번들 ID를 클립보드에 복사했습니다";
+"approw.feedback.copyFailed" = "번들 ID를 클립보드에 복사하지 못했습니다";
+"approw.feedback.missing" = "%@ 경로에 앱이 더 이상 존재하지 않습니다";
+"approw.leftover.scanFailed" = "잔여 파일 검사 실패: %@";
+"approw.detail.signature" = "서명";
+"approw.detail.lastUsed" = "마지막 사용";
+"approw.signature.trusted" = "Apple / 개발자 ID";
+"approw.signature.adhoc" = "임시 / 자체 서명";
+"approw.signature.unsigned" = "미서명";
+"approw.signature.unknown" = "알 수 없음";
+"approw.lastUsed.never" = "사용한 적 없음";
+"approw.lastUsed.today" = "오늘";
+"approw.lastUsed.days" = "%llu일 전";
+
+/* 유지보수 */
+"maintenance.confirm.title" = "%lld개 유지보수 작업을 실행하시겠습니까?";
+"maintenance.confirm.title.singular" = "%lld개 유지보수 작업을 실행하시겠습니까?";
+"maintenance.confirm.single" = "%@을(를) 실행하시겠습니까?";
+
+/* 속도 */
+"Optimize %lld" = "%lld개 최적화";
+"Delete %lld Files" = "%lld개 파일 삭제";
+"Delete %lld Duplicates" = "%lld개 중복 삭제";
+
+/* ===========================
+   MARK: — 상태 및 확인 (포맷 문자열)
+   =========================== */
+
+/* 휴지통 상태 */
+"trashbins.status.idle" = "모든 볼륨에서 휴지통을 검색하려면 시스템을 검사하세요";
+"trashbins.status.scanning" = "휴지통 검색 중...";
+"trashbins.status.emptying" = "휴지통 비우는 중...";
+"trashbins.status.emptied" = "휴지통이 비워졌습니다";
+"trashbins.status.error" = "오류가 발생했습니다";
+
+/* 속도 뷰 상태 및 확인 */
+"speed.status.available" = "%lld개 최적화 가능";
+"speed.status.available.singular" = "%lld개 최적화 가능";
+"speed.status.all_completed" = "%lld개 최적화 모두 성공적으로 완료";
+"speed.status.all_completed.singular" = "%lld개 최적화 성공적으로 완료";
+"speed.confirm.title" = "%lld개 최적화를 실행하시겠습니까?";
+"speed.confirm.title.singular" = "%lld개 최적화를 실행하시겠습니까?";
+"speed.confirm.message" = "%lld개 최적화를 실행합니다. 일부 작업은 관리자 권한이 필요하며 시스템 응답성에 일시적으로 영향을 줄 수 있습니다.";
+"speed.confirm.message.singular" = "%lld개 최적화를 실행합니다. 이 작업은 관리자 권한이 필요하며 시스템 응답성에 일시적으로 영향을 줄 수 있습니다.";
+"speed.confirm.single" = "\"%@\"을(를) 실행하시겠습니까?";
+"speed.confirm.single.message" = "\"%@\"을(를) 실행합니다. 이 작업은 관리자 권한이 필요하며 시스템 응답성에 일시적으로 영향을 줄 수 있습니다.";
+
+/* 악성코드 뷰 상태 */
+"malware.status.threats_found" = "%lld개 위협 발견";
+"malware.status.threats_found.singular" = "%lld개 위협 발견";
+"malware.status.all_removed" = "선택한 위협 %lld개 격리됨";
+"malware.status.all_removed.singular" = "선택한 위협 %lld개 격리됨";
+"malware.depth.label" = "검사 깊이";
+"malware.depth.quick" = "빠른";
+"malware.depth.normal" = "표준";
+"malware.depth.deep" = "정밀";
+"malware.depth.quick.title" = "빠른 검사";
+"malware.depth.normal.title" = "표준 검사";
+"malware.depth.deep.title" = "정밀 검사";
+"malware.depth.quick.detail" = "다운로드 및 LaunchAgents 확인 — 일상 점검에 가장 빠른 옵션";
+"malware.depth.normal.detail" = "응용 프로그램 및 사용자 디렉터리 추가 — 정기 사용 권장";
+"malware.depth.deep.detail" = "캐시·확장·바이너리를 포함한 모든 시스템 경로 정밀 검사";
+
+/* 개인정보 보호 확인 */
+"privacy.confirm.clean_single" = "%@ 데이터를 정리하시겠습니까?";
+"privacy.confirm.title" = "%lld개 브라우저를 정리하시겠습니까?";
+"privacy.confirm.title.singular" = "%lld개 브라우저를 정리하시겠습니까?";
+"privacy.confirm.message" = "%2$lld개 브라우저에서 %1$@의 검색 기록, 쿠키, 캐시 및 로컬 저장소를 영구 삭제합니다. 이 작업은 되돌릴 수 없습니다.";
+"privacy.confirm.message.singular" = "%2$@의 %1$@ 검색 기록, 쿠키, 캐시 및 로컬 저장소를 영구 삭제합니다. 이 작업은 되돌릴 수 없습니다.";
+
+/* 개인정보 흔적 화면 */
+"privacytraces.title" = "개인정보 흔적";
+"privacytraces.status.idle" = "최근 활동 흔적을 정리합니다: 최근 항목 목록, 메시지 미리보기 캐시, 채팅 앱 캐시.";
+"privacytraces.status.scanning" = "개인정보 흔적 검사 중…";
+"privacytraces.status.found" = "항목 %1$d개 · %2$@ 정리 가능";
+"privacytraces.status.cleaning" = "영구 삭제 중…";
+"privacytraces.status.completed" = "%@ 확보";
+"privacytraces.scan" = "흔적 검사";
+"privacytraces.scanAgain" = "다시 검사";
+"privacytraces.clean" = "영구 삭제";
+"privacytraces.selectAll" = "전체 선택";
+"privacytraces.deselectAll" = "전체 해제";
+"privacytraces.selected" = "%@ 선택됨";
+"privacytraces.empty.title" = "개인정보 흔적 없음";
+"privacytraces.empty.message" = "정리할 최근 항목 목록이나 앱 캐시를 찾지 못했습니다.";
+"privacytraces.completed.title" = "흔적 정리 완료";
+"privacytraces.tryAgain" = "다시 시도";
+"privacytraces.confirm.title" = "선택한 흔적을 영구 삭제할까요?";
+"privacytraces.confirm.message" = "항목 %1$d개 (%2$@)를 휴지통을 거치지 않고 영구 삭제합니다. macOS와 앱이 자동으로 다시 생성합니다.";
+"privacytraces.confirm.delete" = "영구 삭제";
+"privacytraces.category.recent_items" = "최근 항목";
+"privacytraces.category.recent_items.desc" = "최근 문서·앱·서버 목록";
+"privacytraces.category.messages_cache" = "메시지 캐시";
+"privacytraces.category.messages_cache.desc" = "첨부 미리보기 썸네일 (대화 내용은 제외)";
+"privacytraces.category.app_caches" = "앱 캐시";
+"privacytraces.category.app_caches.desc" = "Slack·Discord 캐시 (다음 실행 시 재생성)";
+
+/* 멀웨어 피드 화면 */
+"malwareFeed.title" = "멀웨어 피드";
+"malware.definitions.title" = "위협 정의";
+"malwareFeed.subtitle" = "멀웨어 탐지에 쓰이는 YARA 룰입니다. 빌트인 룰은 항상 앱에 포함되며, 서명된 피드가 최신 탐지를 추가합니다.";
+"malwareFeed.loading" = "룰 피드 확인 중…";
+"malwareFeed.source.builtin" = "빌트인 정의";
+"malwareFeed.source.feed" = "서명된 피드 · v%d";
+"malwareFeed.rules" = "룰 %@개 활성";
+"malwareFeed.badge.verified" = "검증됨";
+"malwareFeed.badge.builtin" = "빌트인";
+"malwareFeed.updated" = "%@ 빌드";
+"malwareFeed.checkUpdates" = "업데이트 확인";
+"malwareFeed.checking" = "확인 중…";
+"malwareFeed.revert" = "빌트인으로 되돌리기";
+"malwareFeed.banner.updated" = "룰 피드를 최신 서명 번들로 업데이트했습니다.";
+"malwareFeed.banner.reverted" = "빌트인 룰로 되돌렸습니다.";
+"malwareFeed.confirm.title" = "빌트인 룰로 되돌릴까요?";
+"malwareFeed.confirm.message" = "설치된 룰 피드를 제거하고 빌트인 룰로 전환합니다. 언제든 다시 업데이트를 확인할 수 있습니다.";
+
+/* 활동 기록 화면 */
+"activity.title" = "활동 기록";
+"activity.subtitle" = "Emerald가 정리한 내역 — 시간에 따라 확보한 용량과 제거한 항목입니다.";
+"activity.loading" = "활동 불러오는 중…";
+"activity.range.week" = "7일";
+"activity.range.month" = "30일";
+"activity.range.quarter" = "90일";
+"activity.range.all" = "전체";
+"activity.metric.freed" = "확보한 용량";
+"activity.metric.items" = "제거한 항목";
+"activity.metric.events" = "정리 횟수";
+"activity.breakdown.title" = "카테고리별";
+"activity.breakdown.count" = "%@회";
+"activity.timeline.title" = "타임라인";
+"activity.items" = "%@개 항목";
+"activity.clear" = "기록 지우기";
+"activity.tryAgain" = "다시 시도";
+"activity.empty.title" = "아직 활동 없음";
+"activity.empty.message" = "정리를 실행하면 확보한 용량과 함께 여기에 표시됩니다.";
+"activity.confirm.title" = "활동 기록을 지울까요?";
+"activity.confirm.message" = "기록된 정리 이력을 영구 삭제합니다. 파일을 복원하거나 영향을 주지 않으며, 기록만 제거됩니다.";
+"activity.confirm.clear" = "기록 지우기";
+"activity.kind.system_junk" = "시스템 정크";
+"activity.kind.trash_empty" = "휴지통";
+"activity.kind.browser_privacy" = "브라우저 개인정보";
+"activity.kind.privacy_traces" = "개인정보 흔적";
+"activity.kind.dev_junk" = "개발 정크";
+"activity.kind.broken_preferences" = "손상된 환경설정";
+"activity.kind.mail_attachments" = "메일 첨부";
+"activity.kind.app_uninstall" = "앱 제거";
+"activity.kind.app_reset" = "앱 초기화";
+"activity.kind.ios_backup" = "iOS 백업";
+"activity.kind.screenshots" = "스크린샷";
+"activity.kind.installers" = "설치 파일";
+"activity.kind.secure_shred" = "보안 삭제";
+"activity.kind.cloud_evict" = "클라우드 정리";
+"activity.kind.other" = "기타";
+
+/* 확장 프로그램 화면 */
+"extensions.title" = "확장 프로그램";
+"extensions.subtitle.idle" = "macOS 확장 프로그램을 살펴보고 관리합니다";
+"extensions.subtitle.scanning" = "확장 프로그램 검사 중…";
+"extensions.subtitle.found" = "%1$d개 발견 · %2$@";
+"extensions.subtitle.error" = "검사 실패";
+"extensions.rescan" = "다시 검사";
+"extensions.scan" = "확장 프로그램 검사";
+"extensions.scanning.detail" = "Safari·Spotlight·QuickLook·인터넷 플러그인·환경설정 패널·Chrome·Firefox 확인 중";
+"extensions.info.title" = "확장 프로그램이란?";
+"extensions.info.browser.title" = "Safari 및 브라우저 확장";
+"extensions.info.browser.desc" = "Safari·Chrome·Brave·Edge·Opera·Arc·Firefox용 웹 확장";
+"extensions.info.spotlight.title" = "Spotlight 및 QuickLook 플러그인";
+"extensions.info.spotlight.desc" = "Finder용 파일 색인 임포터와 미리보기 생성기";
+"extensions.info.system.title" = "시스템 플러그인 및 환경설정 패널";
+"extensions.info.system.desc" = "인터넷 플러그인, 환경설정 패널, 레거시 추가 기능";
+"extensions.summary.total" = "전체";
+"extensions.summary.size" = "크기";
+"extensions.summary.user" = "사용자";
+"extensions.summary.system" = "시스템";
+"extensions.search.placeholder" = "확장 프로그램 검색…";
+"extensions.search.results" = "결과 %d개";
+"extensions.empty.title" = "확장 프로그램 없음";
+"extensions.empty.search" = "다른 검색어를 시도해 보세요";
+"extensions.empty.category" = "이 카테고리에 확장 프로그램이 없습니다";
+"extensions.error.title" = "검사 실패";
+"extensions.tryAgain" = "다시 시도";
+"extensions.remove.title" = "확장 제거";
+"extensions.remove.message" = "\"%@\"을(를) 제거할까요? 휴지통으로 이동합니다.";
+"extensions.badge.system" = "시스템";
+"extensions.row.remove.help" = "확장 제거";
+"extensions.row.copyBundleId" = "번들 ID 복사";
+"extensions.row.copyPath" = "경로 복사";
+"extensions.row.revealInFinder" = "Finder에서 보기";
+"extensions.tab.all" = "전체";
+"extensions.tab.safari" = "Safari";
+"extensions.tab.spotlight" = "Spotlight";
+"extensions.tab.quickLook" = "QuickLook";
+"extensions.tab.internet" = "인터넷";
+"extensions.tab.preferencePane" = "환경설정";
+"extensions.tab.chrome" = "Chrome";
+"extensions.tab.firefox" = "Firefox";
+
+/* 다운로드 정리 화면 */
+"downloads.title" = "다운로드 정리";
+"downloads.subtitle" = "설치 파일·압축 파일·미완료 및 오래된 다운로드를 정리합니다";
+"downloads.confirm.title" = "다운로드 정리";
+"downloads.confirm.delete" = "파일 %d개 삭제";
+"downloads.card.installers" = "설치 파일";
+"downloads.card.archives" = "압축 파일";
+"downloads.card.incomplete" = "미완료";
+"downloads.card.duplicates" = "중복";
+"downloads.card.old" = "오래된 파일";
+"downloads.card.old.subtitle" = "N일 이상 손대지 않음";
+"downloads.oldThreshold" = "\"오래됨\" 기준:";
+"downloads.days" = "%d일";
+"downloads.allowFolder" = "다운로드 폴더 허용";
+"downloads.age.oneYear" = "1년";
+"downloads.confirm.message" = "파일 %1$d개(%2$@)를 휴지통으로 이동합니다.";
+"downloads.scan" = "다운로드 정리";
+"downloads.idle.detail" = "폴더를 선택해 설치 파일, 압축 잔여물, 미완료 다운로드, 중복 파일과 오래된 파일을 검토합니다.";
+"downloads.partial.message" = "일부 파일은 확인하지 못했습니다. 아래 목록에 있는 파일만 검토했습니다.";
+"downloads.scanButton" = "다운로드 검사";
+"downloads.scanning.title" = "다운로드 폴더 검사 중…";
+"downloads.scanning.detail" = "카테고리·나이·중복 패턴별로 파일 분석 중";
+"downloads.scanning.progress" = "%llu개 항목 검토";
+"downloads.empty.title" = "다운로드 폴더가 깨끗함";
+"downloads.empty.message" = "설치 파일·압축 파일·미완료 다운로드·오래된 파일이 없습니다.";
+"downloads.cleaning.detail" = "선택한 파일 제거 중 — 앱을 닫지 마세요";
+"downloads.completed.deleted" = "파일 %d개 삭제됨";
+"downloads.sort.size" = "크기";
+"downloads.sort.age" = "나이";
+"downloads.sort.category" = "카테고리";
+"downloads.category.all" = "전체";
+"downloads.category.installer" = "설치 파일";
+"downloads.category.archive" = "압축 파일";
+"downloads.category.incomplete" = "미완료";
+"downloads.category.duplicate" = "중복";
+"downloads.category.old" = "오래됨";
+
+/* 유사 이미지 화면 */
+"similarImages.title" = "유사 이미지";
+"similarImages.subtitle" = "퍼셉추얼 해싱으로 시각적으로 유사한 이미지를 찾습니다";
+"similarImages.confirm.delete" = "이미지 %d개 삭제";
+"similarImages.confirm.message" = "유사 이미지 %1$d개(%2$@)를 휴지통으로 이동합니다. 각 그룹에서 최고 해상도 이미지는 보존됩니다.";
+"similarImages.scan" = "유사 이미지 찾기";
+"similarImages.scanButton" = "유사 이미지 검사";
+"similarImages.confirm.title" = "유사 이미지를 휴지통으로 이동";
+"similarImages.results.title" = "유사 사진 검토";
+"similarImages.results.detail" = "비슷한 사진을 비교하세요. 묶음마다 가장 좋은 사진 하나는 항상 남습니다.";
+"similarImages.results.potentialTrash" = "휴지통으로 이동 가능한 용량";
+"similarImages.results.capacityAfterTrash" = "휴지통을 비운 뒤 저장 공간이 확보됩니다";
+"similarImages.results.noneSelected" = "선택한 이미지 없음";
+"similarImages.results.reviewTrash" = "%lld개 이미지 검토";
+"similarImages.results.reviewTrash.one" = "%lld개 이미지 검토";
+"similarImages.preview.title" = "휴지통으로 이동하기 전 이미지 검토";
+"similarImages.preview.subtitle" = "%1$lld개 이미지 · %2$@를 휴지통으로 이동합니다";
+"similarImages.preview.subtitle.one" = "%1$lld개 이미지 · %2$@를 휴지통으로 이동합니다";
+"similarImages.a11y.deselect" = "이미지 선택 해제";
+"similarImages.a11y.selectForTrash" = "휴지통 이동 검토 대상으로 이미지 선택";
+"similarImages.threshold.veryStrict" = "매우 엄격";
+"similarImages.threshold.strict" = "엄격";
+"similarImages.threshold.balanced" = "균형";
+"similarImages.threshold.permissive" = "넓게";
+"similarImages.threshold.veryPermissive" = "매우 넓게";
+"similarImages.scan.cancelled" = "유사 이미지 스캔을 취소했습니다";
+"similarImages.scan.failed" = "유사 이미지 스캔을 완료하지 못했습니다";
+"similarImages.error.scan.title" = "사진을 검사하지 못했습니다";
+"similarImages.error.scan.detail" = "폴더와 사진에 접근할 수 있는지 확인한 뒤 다시 검사해 주세요.";
+"similarImages.error.keeper.title" = "보관할 사진을 변경하지 못했습니다";
+"similarImages.error.keeper.detail" = "사진이나 폴더 상태가 달라졌을 수 있습니다. 다시 검사한 뒤 보관할 사진을 선택해 주세요.";
+"similarImages.error.cleanup.title" = "정리를 완료하지 못했습니다";
+"similarImages.error.cleanup.detail" = "최신 상태를 다시 검사한 뒤 정리할 사진을 선택해 주세요.";
+"similarImages.scanIssues.partial.title" = "일부 이미지를 확인하지 못했습니다";
+"similarImages.scanIssues.allFailed.title" = "이미지를 하나도 확인하지 못했습니다";
+"similarImages.scanIssues.summary" = "%1$llu개 확인 · %2$llu개 확인하지 못함";
+"similarImages.scanIssues.disclosure" = "문제 세부 정보 보기";
+"similarImages.scanIssues.more" = "표시되지 않은 문제 %llu개 더 있음";
+"similarImages.scanIssues.rescan" = "다시 스캔";
+"similarImages.scanIssues.reason.readFailed" = "이 이미지를 읽지 못했습니다.";
+"similarImages.scanIssues.reason.changedOrUnavailable" = "이 이미지가 변경되었거나 더 이상 사용할 수 없습니다.";
+"similarImages.scanIssues.reason.decodeFailed" = "이 이미지를 디코딩하지 못했습니다.";
+"similarImages.allImagesFailed.title" = "확인할 수 있는 이미지가 없습니다";
+"similarImages.allImagesFailed.message" = "스캔에서 하나 이상의 이미지를 확인해야 검토할 수 있습니다.";
+"similarImages.partialEmpty.title" = "확인한 이미지 중 유사 이미지가 없습니다";
+"similarImages.partialEmpty.message" = "확인할 수 있었던 이미지 중 중복에 가까운 이미지를 찾지 못했습니다.";
+"similarImages.scanLimit.title" = "검사 한도에 도달했습니다";
+"similarImages.scanLimit.summary" = "%1$llu개 처리됨 · 한도 %2$llu개";
+"similarImages.scanLimit.instruction" = "대상 이미지를 모두 검사하려면 더 작은 폴더를 선택하세요.";
+"similarImages.scanLimit.chooseFolder" = "더 작은 폴더 선택";
+"similarImages.scanLimit.empty.message" = "검사 한도에 도달하기 전에 확인한 이미지 중 중복에 가까운 이미지를 찾지 못했습니다.";
+"similarImages.info.hash.title" = "퍼셉추얼 해시";
+"similarImages.info.hash.subtitle" = "dHash 알고리즘";
+"similarImages.info.visual.title" = "시각적 유사성";
+"similarImages.info.visual.subtitle" = "정확 일치가 아님";
+"similarImages.info.keep.title" = "가장 큰 것 보존";
+"similarImages.info.keep.subtitle" = "최적 자동 선택";
+"similarImages.idle.detail" = "사용자가 선택한 폴더만 스캔하고 퍼셉추얼 해싱(dHash)으로\n시각적으로 유사한 근접 중복 이미지를 탐지합니다.";
+"similarImages.threshold.label" = "유사도 임계값:";
+"similarImages.threshold.hint" = "낮을수록 엄격, 높을수록 관대";
+"similarImages.scanning.title" = "유사 이미지 검사 중…";
+"similarImages.scanning.detail" = "퍼셉추얼 해시 계산 및 이미지 비교 중";
+"similarImages.empty.title" = "유사 이미지 없음";
+"similarImages.empty.message" = "선택한 폴더에서 시각적으로 비슷한 이미지를 찾지 못했습니다.";
+"similarImages.empty.photosApp" = "사진 앱에 있는 사진은 사진 앱에서 정리하세요.";
+"scanNote.mediaLibraries" = "사진·음악·TV 보관함은 각 앱이 관리하므로 여기서 검사하지 않습니다.";
+"storage.consentGuarded" = "macOS가 보호하는 앱 데이터 — 검사하지 않음";
+"applications.related.otherAppsNotice" = "macOS가 ‘다른 앱의 데이터’ 접근을 물을 수 있습니다. 허용하면 이 앱의 남은 데이터를 찾을 수 있습니다.";
+"similarImages.scanAgain" = "다시 검사";
+"similarImages.selected" = "이미지 %1$d개 선택됨 (%2$@)";
+"similarImages.selected.one" = "이미지 %1$d개 선택됨 (%2$@)";
+"similarImages.deleting.detail" = "검토한 이미지를 이동 중입니다 — 앱을 닫지 마세요";
+"similarImages.completed.deleted" = "이미지 %d개 삭제됨";
+"similarImages.completed.freed" = "확보";
+"similarImages.errors.title" = "오류 (%d):";
+"similarImages.errors.more" = "… 외 %d개 더";
+"similarImages.error.title" = "검사 실패";
+"similarImages.tryAgain" = "다시 시도";
+"similarImages.group.count" = "유사 이미지 %d개";
+"similarImages.badge.keep" = "보존";
+"similarImages.a11y.group" = "%1$@, 유사 이미지 %2$d개, 최대 %3$@ 확보 가능";
+"similarImages.a11y.keep" = "보존 권장";
+"similarImages.a11y.selected" = "삭제 선택됨";
+"similarImages.a11y.similar" = "유사 이미지";
+"similarImages.a11y.image" = "%1$@, %2$@, %3$@, %4$@";
+"similarImages.summary.groups" = "그룹";
+"similarImages.summary.images" = "이미지";
+"similarImages.summary.selected" = "선택됨";
+"similarImages.summary.scanTime" = "검사 시간";
+"similarImages.completed.title" = "정리 완료";
+"similarImages.completed.titlePartial" = "정리 일부 완료";
+"similarImages.sort.recoverable" = "확보 가능순";
+"similarImages.sort.count" = "이미지 수순";
+"similarImages.sort.totalSize" = "총 크기순";
+"similarImages.workspace.subtitle" = "선택한 폴더의 사진을 비교하고, 가장 좋은 이미지는 보존한 채 모든 제거 항목을 검토합니다.";
+"similarImages.workspace.scope.title" = "이 스캔이 확인하는 항목";
+"similarImages.workspace.scope.selectedFolder.title" = "선택한 폴더";
+"similarImages.workspace.scope.selectedFolder.none" = "선택한 폴더 없음";
+"similarImages.workspace.scope.comparison.title" = "시각적 유사도 비교";
+"similarImages.workspace.scope.comparison.detail" = "바이트가 완전히 같은 복사본뿐 아니라 크기 조절이나 가벼운 편집이 적용된 이미지도 시각 구조로 찾습니다.";
+"similarImages.workspace.scope.threshold.title" = "유사도 거리";
+"similarImages.workspace.scope.threshold.detail" = "유사도 거리 %1$lld/%2$lld입니다. 값이 낮을수록 더 엄격하게 일치시킵니다.";
+"similarImages.workspace.safety.title" = "계속하기 전에";
+"similarImages.workspace.safety.keeper.title" = "사진 하나는 항상 남음";
+"similarImages.workspace.safety.keeper.detail" = "묶음마다 가장 좋은 사진 하나는 보이되 선택할 수 없습니다.";
+"similarImages.workspace.safety.selection.title" = "이미지를 직접 선택";
+"similarImages.workspace.safety.selection.detail" = "결과는 아무것도 선택하지 않은 상태로 시작합니다. 직접 선택한 이미지만 검토에 포함됩니다.";
+"similarImages.workspace.safety.trash.title" = "되돌릴 수 있습니다";
+"similarImages.workspace.safety.trash.detail" = "확인한 이미지는 휴지통으로 이동되어 다시 복구할 수 있습니다.";
+"similarImages.workspace.workflow.title" = "폴더 선택부터 정리까지";
+"similarImages.workspace.workflow.choose.title" = "폴더 선택";
+"similarImages.workspace.workflow.choose.detail" = "macOS 표준 폴더 선택 창에서 언제든 취소할 수 있는 접근 권한을 부여합니다.";
+"similarImages.workspace.workflow.compare.title" = "유사한 사진 비교";
+"similarImages.workspace.workflow.compare.detail" = "비슷한 사진 묶음을 확인하세요. 묶음마다 사진 하나는 항상 남습니다.";
+"similarImages.workspace.workflow.review.title" = "검토 후 휴지통 이동";
+"similarImages.workspace.workflow.review.detail" = "이미지를 선택하고 정확한 개수를 검토한 다음 휴지통 이동을 확인합니다.";
+"similarImages.workspace.status.ready" = "스캔 준비 완료";
+"similarImages.workspace.status.stale" = "폴더를 다시 선택하세요";
+"similarImages.workspace.status.stale.detail" = "이 폴더의 허용이 만료되었습니다. 다시 고르세요.";
+"similarImages.workspace.status.denied" = "폴더 접근 권한 필요";
+"similarImages.workspace.status.denied.detail" = "폴더 접근 권한이 허용되지 않았습니다.";
+"similarImages.workspace.status.unavailable" = "폴더에 접근할 수 없음";
+"similarImages.workspace.status.unavailable.detail" = "Emerald Core가 폴더 접근 권한을 복원하지 못했습니다.";
+"similarImages.workspace.status.chooseFolder" = "폴더 선택";
+"similarImages.workspace.settings.title" = "스캔 설정";
+"similarImages.workspace.settings.detail" = "허용한 폴더와 사진이 얼마나 비슷해야 하는지 고르세요.";
+
+/* 큰 파일 및 오래된 파일 화면 */
+"largeOldFiles.title" = "대용량 및 오래된 파일";
+"largeOldFiles.subtitle" = "공간을 낭비하는 파일 찾기 — 크거나, 안 쓰거나, 둘 다";
+"largeOldFiles.info.large.title" = "큰 파일";
+"largeOldFiles.info.large.desc" = "설정한 크기 기준을 초과하는 파일을 탐지합니다";
+"largeOldFiles.info.old.title" = "오래된 파일";
+"largeOldFiles.info.old.desc" = "여러 달 또는 여러 해 열지 않은 파일을 찾습니다";
+"largeOldFiles.info.combined.title" = "복합 필터";
+"largeOldFiles.info.combined.desc" = "먼지만 쌓여가는 공간 잡아먹는 파일을 콕 집어냅니다";
+"largeOldFiles.filterMode" = "필터 모드";
+"largeOldFiles.filter" = "필터";
+"largeOldFiles.minSize" = "최소 크기";
+"largeOldFiles.minSizeFull" = "최소 크기";
+"largeOldFiles.minAge" = "최소 나이";
+"largeOldFiles.minAgeFull" = "최소 나이";
+"largeOldFiles.scan" = "파일 검사";
+"largeOldFiles.scanning.title" = "%@ 검사 중…";
+"largeOldFiles.scanning.detail" = "문서·다운로드·데스크탑·동영상·음악·사진 확인 중";
+"largeOldFiles.search.placeholder" = "파일 검색…";
+"largeOldFiles.moveToTrash" = "휴지통으로 이동";
+"largeOldFiles.deleteSelected" = "휴지통 이동 검토";
+"largeOldFiles.summary.totalSize" = "총 크기";
+"largeOldFiles.summary.filesFound" = "발견 파일";
+"largeOldFiles.summary.avgSize" = "평균 크기";
+"largeOldFiles.summary.avgAge" = "평균 나이";
+"largeOldFiles.selected" = "%d개 선택됨";
+"largeOldFiles.empty.title" = "파일 없음";
+"largeOldFiles.empty.titleSearch" = "일치하는 파일 없음";
+"largeOldFiles.empty.threshold" = "크기나 나이 기준을 낮춰 보세요";
+"largeOldFiles.empty.search" = "검색어를 조정해 보세요";
+"largeOldFiles.confirm.single.title" = "\"%@\"을(를) 삭제할까요?";
+"largeOldFiles.confirm.selected.title" = "파일 %d개를 삭제할까요?";
+"largeOldFiles.confirm.single.message" = "\"%1$@\"(%2$@)을(를) 휴지통으로 이동합니다.";
+"largeOldFiles.confirm.selected.message" = "파일 %1$d개(%2$@)를 휴지통으로 이동합니다.";
+"largeOldFiles.filterMode.large" = "큰 파일";
+"largeOldFiles.filterMode.old" = "오래된 파일";
+"largeOldFiles.filterMode.both" = "크고 오래됨";
+"largeOldFiles.sortMode.size" = "크기";
+"largeOldFiles.sortMode.age" = "나이";
+"largeOldFiles.sortMode.name" = "이름";
+"largeFiles.category.all" = "전체";
+"largeFiles.category.video" = "동영상";
+"largeFiles.category.audio" = "오디오";
+"largeFiles.category.image" = "이미지";
+"largeFiles.category.pdf" = "PDF";
+"largeFiles.category.archive" = "압축 파일";
+"largeFiles.category.document" = "문서";
+"largeFiles.category.aiModel" = "AI 모델";
+"largeFiles.category.other" = "기타";
+"settings.tab.exclusions" = "제외 목록";
+"exclusions.explanation" = "제외한 항목은 Emerald Core가 목록에 표시하거나 정리하거나 옮기지 않습니다. 폴더를 제외하면 그 안의 모든 항목이 보호됩니다.";
+"exclusions.scope" = "대용량 및 오래된 파일, 중복 파일, 저장 공간, 개발자 정크, 시스템 정크 결과에서 빠집니다. 제외 전에 선택해 둔 항목이라도 Emerald Core의 모든 정리에서 거부됩니다.";
+"exclusions.access" = "제외한다고 Emerald Core에 새 접근 권한이 생기지 않습니다.";
+"exclusions.add" = "파일 또는 폴더 추가…";
+"exclusions.list" = "제외한 항목";
+"exclusions.empty" = "제외한 항목이 없습니다.";
+"exclusions.remove.explanation" = "제외를 해제하면 규칙만 사라집니다. 항목은 그대로 있으며 다시 검사 결과에 나타날 수 있습니다.";
+"exclusions.spaceLensOnly" = "경로 저장 이전에 저장 공간에서 제외한 항목: 해당 폴더에만 적용";
+"exclusions.remove.help" = "%@ 제외를 해제합니다. 항목 자체는 그대로 둡니다.";
+"exclusions.remove.a11y" = "%@ 제외 해제";
+"exclusions.added.on" = "%@에 추가됨";
+"exclusions.state.found" = "있음";
+"exclusions.state.missing" = "찾을 수 없음 — 해제할 때까지 규칙은 유지됩니다";
+"exclusions.state.unreadable" = "확인할 수 없음";
+"exclusions.state.outside" = "저장된 폴더 밖 — 규칙은 계속 적용";
+"exclusions.panel.prompt" = "제외";
+"exclusions.panel.message" = "선택한 항목은 Emerald Core가 목록에 표시하거나 정리하거나 옮기지 않습니다.";
+"exclusions.message.unreadable" = "제외 목록을 읽을 수 없어, 읽을 수 있을 때까지 정리를 할 수 없습니다.";
+"exclusions.message.saveFailed" = "제외를 저장하지 못했습니다. 아무것도 제외되지 않았습니다.";
+"exclusions.message.added" = "%ld개를 제외했습니다.";
+"exclusions.message.covered" = "이미 제외한 폴더에 포함되어 있습니다.";
+"exclusions.message.already" = "이미 제외되어 있습니다.";
+"exclusions.message.removeFailed" = "제외를 해제하지 못했습니다.";
+"exclusions.message.removed" = "더 이상 제외하지 않음: %@. 항목 자체는 건드리지 않았습니다.";
+"largeOldFiles.exclude.file" = "이 파일 제외";
+"largeOldFiles.exclude.folder" = "“%@” 폴더 제외";
+"largeOldFiles.exclude.done" = "%@을(를) 제외했습니다. 목록에 표시되거나 정리되지 않습니다.";
+"largeOldFiles.excluded.notice" = "제외한 항목 %llu개는 표시되지 않습니다. 설정 › 제외 목록에서 관리하세요.";
+"duplicates.protected.git" = "Git 프로젝트 안";
+"duplicates.protected.git.detail" = "Git 프로젝트의 일부입니다. 제거하면 프로젝트가 바뀌므로 제거 대상으로 제시하지 않습니다.";
+"duplicates.protected.app" = "앱이 사용하는 파일";
+"duplicates.protected.app.detail" = "앱이 사용하는 파일입니다. 지우면 앱이 고장 날 수 있어 옮길 대상으로 보여 주지 않습니다.";
+"duplicates.appManaged.title" = "앱이 사용하는 파일 — 지우면 앱이 고장 날 수 있습니다 (%ld개 묶음)";
+"largeOldFiles.appManaged.group" = "앱이 사용하는 파일 — 지우면 앱이 고장 날 수 있습니다 (%ld개)";
+"duplicates.appManaged.note" = "Library 폴더 안의 사본은 앱이 사용하는 파일이라 그대로 둡니다.";
+"duplicates.result.noneMovable" = "옮길 수 있는 사본 없음";
+"duplicates.apfsNote" = "APFS에서 저장 공간을 함께 쓰는 사본은 크기만큼 비워지지 않아, 늘어나는 여유 공간이 이보다 적을 수 있습니다.";
+"duplicates.library.notice" = "앱 데이터가 많아 대부분 보호 대상입니다.";
+"largeFiles.kind.restoreImage" = "복원 이미지";
+"largeFiles.kind.restoreImage.detail" = "macOS 복원 이미지입니다. Mac, 기기 또는 가상 머신을 설정할 때만 필요하며 설정이 끝났다면 제거해도 됩니다.";
+"largeFiles.kind.unfinishedDownload" = "완료되지 않은 다운로드";
+"largeFiles.kind.unfinishedDownload.detail" = "완료되지 않은 다운로드입니다. 지금 상태로는 열 수 없으므로, 다운로드가 진행 중이 아니라면 제거하세요.";
+"largeFiles.size.any" = "모든 크기";
+"largeFiles.size.over" = "%@보다 큼";
+"largeFiles.size.a11y" = "크기 필터";
+"largeFiles.age.any" = "마지막 사용: 언제든";
+"largeFiles.age.month1" = "마지막 사용 1개월 이상 전";
+"largeFiles.age.months3" = "마지막 사용 3개월 이상 전";
+"largeFiles.age.months6" = "마지막 사용 6개월 이상 전";
+"largeFiles.age.year1" = "마지막 사용 1년 이상 전";
+"largeFiles.age.a11y" = "마지막 사용 필터";
+"largeOldFiles.sort.largest" = "큰 순서";
+"largeOldFiles.sort.smallest" = "작은 순서";
+"largeOldFiles.sort.newest" = "최근 순서";
+"largeOldFiles.sort.oldest" = "오래된 순서";
+"largeOldFiles.sort.name" = "이름 (가나다)";
+"largeOldFiles.lastUsed" = "마지막 사용 %@";
+"largeOldFiles.action.quickLook" = "훑어보기";
+"largeOldFiles.action.reveal" = "Finder에서 보기";
+"largeOldFiles.action.copyPath" = "경로 복사";
+"largeOldFiles.action.copied" = "경로를 복사했습니다.";
+"largeOldFiles.action.changed" = "검사 후 이동되었거나 변경된 파일이라 더 이상 선택할 수 없습니다. 현재 상태를 보려면 다시 검사하세요.";
+"largeOldFiles.action.rescan" = "결과가 만료되었습니다. 미리 보거나 위치를 확인하려면 다시 검사하세요.";
+"largeOldFiles.action.unsupported" = "이 파일은 미리 볼 수 없습니다.";
+"largeOldFiles.action.failed" = "작업을 완료하지 못했습니다.";
+"largeOldFiles.badge.hardLink" = "하드 링크";
+"largeOldFiles.badge.hardLink.detail" = "다른 이름이 같은 데이터를 가지고 있어 이 파일을 휴지통으로 옮겨도 공간이 늘지 않습니다.";
+"largeOldFiles.badge.changed" = "검사 후 변경됨";
+"largeOldFiles.findDuplicates" = "중복 파일 찾기";
+"largeOldFiles.findDuplicates.help" = "중복 파일 도구로 이 폴더에서 똑같은 사본을 찾습니다.";
+"largeOldFiles.selected.hidden" = "현재 필터로 %ld개 숨겨짐";
+"largeOldFiles.skipped.title" = "목록에 없는 항목";
+"largeOldFiles.skipped.modelStore" = "모델 저장소입니다. 여러 파일이 함께 있어야 하거나 다른 모델과 파일을 함께 쓰는 모델이 있으니, 모델을 내려받은 앱에서 제거하세요.";
+"largeOldFiles.skipped.cloudCount" = "클라우드에만 있는 파일 %llu개";
+"largeOldFiles.skipped.cloud" = "이 Mac의 공간을 쓰지 않으며, 휴지통으로 옮기면 모든 기기에서 제거됩니다.";
+"largeOldFiles.a11y.scanFor" = "%@ 검사";
+"largeOldFiles.a11y.minSize" = "최소 파일 크기: %@";
+"largeOldFiles.a11y.minAge" = "최소 파일 나이: %@";
+"largeOldFiles.a11y.rescan" = "다시 검사";
+"largeOldFiles.a11y.deleteSelected" = "선택한 파일 %1$d개 휴지통 이동 검토, %2$@";
+
+/* 파쇄기 화면 */
+"shredder.title" = "파쇄기";
+"shredder.subtitle" = "선택적 덮어쓰기와 함께 파일을 영구 삭제합니다";
+"shredder.confirm.title" = "파일 %d개를 영구 삭제할까요?";
+"shredder.confirm.shred" = "파일 %d개 파쇄";
+"shredder.dropzone.title" = "파쇄할 파일을 여기에 놓으세요";
+"shredder.dropzone.or" = "또는";
+"shredder.dropzone.browse" = "파일 찾아보기…";
+"shredder.dropzone.more" = "파일을 더 놓아 추가";
+"shredder.dropzone.a11y" = "파일 드롭 영역";
+"shredder.apfs.title" = "APFS/SSD 제약";
+"shredder.apfs.desc" = "APFS와 SSD에서는 copy-on-write와 wear leveling 때문에 모든 물리적 복사본을 덮어쓴다고 보장할 수 없습니다. FileVault는 노출을 줄이지만 물리적 삭제를 보장하지 않습니다.";
+"shredder.deletionMode" = "삭제 방식";
+"shredder.info.permanent.title" = "기본값: 영구 삭제";
+"shredder.info.permanent.description" = "휴지통으로 이동하지 않고 파일을 삭제합니다";
+"shredder.info.overwrite.title" = "선택적 덮어쓰기";
+"shredder.info.overwrite.description" = "보안 삭제를 선택하면 삭제 전에 패턴을 기록합니다";
+"shredder.info.limit.title" = "APFS/SSD 제약";
+"shredder.info.limit.description" = "현대 저장 장치에서는 모든 물리적 복사본의 삭제를 보장할 수 없습니다";
+"shredder.confirm.permanent.message" = "%1$d개 파일(%2$@)을 휴지통으로 이동하지 않고 영구 삭제할까요? 이 작업은 취소할 수 없습니다.";
+"shredder.confirm.secure.message" = "%1$d개 파일(%2$@)을 %3$d회 덮어쓴 뒤 영구 삭제할까요? APFS와 SSD에서는 모든 물리적 복사본이 삭제되지 않을 수 있습니다. 이 작업은 취소할 수 없습니다.";
+"shredder.securityLevel" = "보안 수준";
+"shredder.passes" = "%d패스";
+"shredder.level.a11y" = "%@ 보안";
+"shredder.summary.files" = "파일";
+"shredder.summary.totalSize" = "총 크기";
+"shredder.summary.passes" = "패스";
+"shredder.summary.security" = "보안";
+"shredder.filesQueued" = "파일 %d개 대기 중";
+"shredder.removeAll" = "모두 제거";
+"shredder.row.remove.a11y" = "%@을(를) 파쇄 대기열에서 제거";
+"shredder.clearAll" = "모두 지우기";
+"shredder.a11y.shred" = "파일 %1$d개 파쇄, %2$@";
+"shredder.shredding.title" = "파일 파쇄 중…";
+"shredder.filesSize" = "파일 %1$d개 · %2$@";
+"shredder.shredding.detail" = "%2$@ 보안으로 %1$d패스 덮어쓰기 중";
+"shredder.shredding.warning" = "파쇄 중에는 앱을 닫지 마세요";
+"shredder.cancelShredding" = "파쇄 취소";
+"shredder.completed.title" = "파쇄 완료";
+"shredder.completed.titleErrors" = "일부 오류와 함께 파쇄 완료";
+"shredder.completed.destroyed" = "파일 %d개 영구 파괴됨";
+"shredder.result.filesShredded" = "파쇄한 파일";
+"shredder.result.securityLevel" = "보안 수준";
+"shredder.result.securityValue" = "%1$@ (%2$d패스)";
+"shredder.errors.count" = "오류 %d개";
+"shredder.shredMore" = "파일 더 파쇄";
+"shredder.failed" = "파쇄 실패";
+"shredder.securityLevel.quick" = "빠름";
+"shredder.securityLevel.standard" = "표준";
+"shredder.securityLevel.military" = "7패스";
+"shredder.securityLevel.paranoid" = "35패스";
+"shredder.securityDesc.quick" = "1패스 — 빠른 기본 덮어쓰기";
+"shredder.securityDesc.standard" = "3패스 — 랜덤 + 0 + 1 (권장)";
+"shredder.securityDesc.military" = "7패스 — 반복 덮어쓰기 패턴";
+"shredder.securityDesc.paranoid" = "35패스 — 레거시 Gutmann 패스 수";
+
+/* 스페이스 렌즈 화면 */
+"spaceLens.title" = "스페이스 렌즈";
+"spaceLens.subtitle" = "디스크 사용량을 시각화하고 공간을 차지하는 항목을 찾습니다";
+"spaceLens.analyze" = "홈 폴더 분석";
+"spaceLens.analyzing.title" = "디스크 사용량 분석 중…";
+"spaceLens.analyzing.detail" = "큰 디렉터리는 시간이 걸릴 수 있습니다";
+"spaceLens.view" = "보기";
+"spaceLens.search.placeholder" = "파일 및 폴더 검색…";
+"spaceLens.back" = "뒤로";
+"spaceLens.open" = "열기";
+"spaceLens.moveToTrash" = "휴지통으로 이동";
+"spaceLens.confirm.title" = "\"%@\"을(를) 삭제할까요?";
+"spaceLens.confirm.message" = "\"%1$@\"(%2$@)을(를) 휴지통으로 이동합니다.";
+"spaceLens.empty.title" = "항목 없음";
+"spaceLens.empty.search" = "검색어를 조정해 보세요";
+"spaceLens.failed" = "이 폴더를 읽지 못했습니다";
+"storage.failed.title" = "검사를 끝내지 못했습니다";
+"storage.failed.detail" = "아무것도 바뀌지 않았습니다. 다시 시도하거나 더 작은 폴더를 고르세요.";
+"spaceLens.viewMode.treemap" = "트리맵";
+"spaceLens.viewMode.list" = "목록";
+"spaceLens.row.a11yHint" = "두 번 눌러 열기, 더 많은 옵션은 컨텍스트 메뉴 사용";
+
+/* 유지보수 확인 (확장) */
+"maintenance.confirm.message" = "%lld개 유지보수 작업을 실행합니다.";
+"maintenance.confirm.message.singular" = "\"%@\"을(를) 실행합니다.";
+"maintenance.admin.note" = " %lld개 작업에 관리자 권한이 필요합니다.";
+"maintenance.admin.note.singular" = " %lld개 작업에 관리자 권한이 필요합니다.";
+"maintenance.admin.suffix" = " 이 작업에는 관리자 권한이 필요합니다.";
+
+/* 앱 삭제 확인 */
+"uninstaller.confirm.title" = "\"%@\"을(를) 제거하시겠습니까?";
+
+/* 클라우드 정리 */
+"cloud.confirm.title" = "%lld개 파일을 로컬에서 제거하시겠습니까?";
+"cloud.confirm.title.singular" = "%lld개 파일을 로컬에서 제거하시겠습니까?";
+"cloud.confirm.message" = "%lld개 iCloud 파일을 로컬 저장소에서 제거합니다. 파일은 iCloud에 안전하게 보관되며 언제든 다시 다운로드할 수 있습니다.";
+"cloud.confirm.message.singular" = "%lld개 iCloud 파일을 로컬 저장소에서 제거합니다. 파일은 iCloud에 안전하게 보관되며 언제든 다시 다운로드할 수 있습니다.";
+"cloud.selected" = "%1$lld개 파일 · %2$@";
+"cloud.selected.singular" = "%1$lld개 파일 · %2$@";
+"cloud.result" = "%1$lld개 파일 제거됨, %2$@ 확보";
+"cloud.result.singular" = "%1$lld개 파일 제거됨, %2$@ 확보";
+"cloud.errors" = "%lld개 오류";
+"cloud.errors.singular" = "%lld개 오류";
+"cloud.title" = "클라우드 정리";
+"cloud.subtitle" = "클라우드 저장소를 스캔해 로컬 디스크를 차지하는 크고 오래된 파일을 찾습니다";
+"cloud.scan" = "클라우드 저장소 검사";
+"cloud.evictionSupported" = "제거 지원";
+"cloud.scanOnly" = "검사만";
+"cloud.scanning.title" = "클라우드 저장소 검사 중…";
+"cloud.scanning.detail" = "제공자 감지 및 파일 분석 중";
+"cloud.scanning.hint" = "클라우드 파일 수에 따라 시간이 걸릴 수 있습니다";
+"cloud.freeUpSpace" = "공간 확보";
+"cloud.evictionInfo.title" = "iCloud 제거";
+"cloud.evictionInfo.desc" = "제거는 로컬 사본만 삭제합니다. 파일은 iCloud에 남아 다시 다운로드할 수 있습니다. iCloud 외 제공자는 검사 전용입니다.";
+"cloud.badge.eviction" = "제거";
+"cloud.badge.scanOnly" = "검사 전용";
+"cloud.provider.empty" = "이 제공자에서 크거나 오래된 파일을 찾지 못했습니다";
+"cloud.tab" = "%1$@ (%2$lld)";
+"cloud.tab.large" = "큰 파일";
+"cloud.tab.old" = "오래된 파일";
+"cloud.noProviders.title" = "감지된 클라우드 제공자 없음";
+"cloud.noProviders.message" = "클라우드 정리를 사용하려면 iCloud Drive·Google Drive·OneDrive·Dropbox를 설치하세요";
+"cloud.evicting.title" = "iCloud 파일 제거 중…";
+"cloud.evicting.detail" = "파일을 클라우드에 유지하면서 로컬 디스크 공간을 확보하는 중";
+"cloud.evicting.hint" = "파일은 iCloud에서 다시 다운로드할 수 있습니다";
+"cloud.completed.title" = "제거 완료";
+"cloud.completed.titleErrors" = "일부 오류와 함께 제거 완료";
+"cloud.result.filesEvicted" = "제거한 파일";
+"cloud.result.spaceFreed" = "확보한 공간";
+"cloud.result.cloudStatus" = "클라우드 상태";
+"cloud.result.remainValue" = "파일은 iCloud에 남아 있음";
+"cloud.failed" = "클라우드 검사 실패";
+
+/* 메뉴 바 기기 */
+"menubar.devices" = "%lld개 기기";
+"menubar.devices.singular" = "%lld개 기기";
+
+/* 응용 프로그램 — 모든 앱 탭 */
+"applications.tab.allApps" = "전체 앱";
+"applications.tab.updates" = "업데이트";
+"applications.tab.uninstall" = "제거";
+"applications.tab.extensions" = "확장 프로그램";
+"applications.workspace.tab.inventory" = "앱 목록";
+"applications.workspace.subtitle" = "설치된 앱, 사용 공간, 관련 파일, 업데이트 주체를 한곳에서 확인합니다.";
+"applications.workspace.capability.title" = "제거 작업은 사용자가 직접 제어합니다";
+"applications.workspace.capability.detail" = "Emerald Core는 앱과 찾아낸 관련 파일을 검토합니다. 앱을 제거할 때는 Finder를 열어 주며, 이 전달을 정리 완료로 표시하지 않습니다.";
+"applications.workspace.capability.status" = "Finder로 이동";
+"applications.workspace.badge.manual" = "직접 제거";
+"applications.workspace.badge.manual.a11y" = "Finder에서 직접 제거 필요";
+"applications.workspace.action.reveal" = "Finder에서 보기";
+"applications.workspace.selection.finderHint" = "선택 항목은 업데이트 검토용입니다. 앱은 Finder에서 개별 제거하세요.";
+"applications.workspace.updates.title" = "공식 업데이트로 이동";
+"applications.workspace.updates.detail" = "Emerald Core는 업데이트를 직접 설치하지 않습니다. App Store 또는 앱 자체 업데이트 화면에서 계속합니다.";
+"applications.workspace.updates.count" = "%lld개 사용 가능";
+"applications.workspace.updates.empty.title" = "앱 내 업데이트 이동 항목이 없습니다";
+"applications.workspace.updates.empty.detail" = "App Store 업데이트는 Apple이 확인합니다. 위의 App Store 열기를 사용해 스토어 관리 앱을 확인하세요.";
+"applications.workspace.updates.version" = "%1$@ → %2$@";
+"applications.workspace.updates.open" = "App Store 열기";
+"applications.feedback.finderRemovalRequired" = "Emerald Core는 앱을 직접 제거할 수 없습니다. Finder에서 앱을 확인한 뒤 직접 휴지통으로 옮기세요.";
+"applications.overview.totalApps" = "앱";
+"applications.overview.diskUsage" = "디스크 사용량";
+"applications.overview.updates" = "앱 자체 업데이트";
+"applications.overview.lastCheck" = "최근 확인";
+"applications.overview.lastCheck.never" = "확인 안 함";
+"applications.context.showDetails" = "상세 정보…";
+"applications.context.copyBundleId" = "번들 ID 복사";
+"applications.context.revealInFinder" = "Finder에서 보기";
+"applications.a11y.openDetails" = "%@ 상세 정보 열기";
+"applications.a11y.openDetails.action" = "상세 정보 열기";
+"applications.confirm.uninstall.title" = "%@ 을(를) 제거하시겠습니까?";
+"applications.confirm.uninstall.message" = "%@ (%@) 및 선택한 잔여 파일을 영구 삭제합니다. 이 작업은 취소할 수 없습니다.";
+"applications.confirm.uninstall.messageFallback" = "%@ 이(가) 제거됩니다 (약 %@). 정확한 크기와 잔여 파일 수를 확인 중…";
+"applications.confirm.uninstall.messagePreview" = "%1$@ 이(가) 제거됩니다. 잔여 파일 %3$lld개를 포함해 %2$@ 이(가) 확보됩니다.";
+"applications.confirm.uninstall.warningsHeader" = "경고:";
+"applications.confirm.uninstall.trash" = "항목을 영구 삭제합니다. 확인 후에는 복구할 수 없습니다.";
+"applications.confirm.uninstall.permanent" = "항목이 영구 삭제됩니다. 확인 후에는 복구할 수 없습니다.";
+
+/* 설정 — 제거 섹션 */
+"settings.uninstall.section" = "제거";
+"settings.tab.general" = "일반";
+"settings.tab.permissions" = "권한";
+"settings.tab.schedule" = "일정";
+"settings.tab.about" = "정보";
+"settings.section.appearance" = "모양";
+"settings.section.general" = "일반";
+"settings.section.schedule" = "일정";
+"settings.theme" = "테마";
+"settings.general.launchAtLogin" = "로그인 시 실행";
+"settings.general.showMenuBar" = "메뉴 막대 아이콘 표시";
+"settings.general.globalShortcut" = "전역 단축키";
+"settings.general.globalShortcut.a11y" = "전역 단축키: Control Option Command E로 메뉴 막대 팝오버 토글";
+"settings.permissions.grant" = "접근 허용";
+"settings.permissions.refresh" = "권한 새로고침";
+"settings.about.description" = "기기 내 정리 검토, 선택 폴더 악성 파일 검사, 저장 공간 분석, 중복 파일과 읽기 전용 성능 정보를 제공합니다.";
+"settings.about.engine" = "엔진";
+"settings.about.architecture" = "아키텍처";
+"settings.schedule.enable" = "자동 정리 켜기";
+"settings.schedule.title" = "예약 정리";
+"settings.schedule.description" = "macOS launchd로 정기적으로 시스템 정크를 자동 정리합니다.";
+"settings.schedule.frequency" = "주기";
+"settings.schedule.dayOfWeek" = "요일";
+"settings.schedule.dayOfMonth" = "날짜";
+"settings.schedule.runAt" = "실행 시각";
+"settings.schedule.hour" = "시";
+"settings.schedule.minute" = "분";
+"settings.schedule.wake" = "예약 실행을 위해 Mac을 잠자기에서 깨우기";
+"settings.schedule.wakeHint" = "예약 시각에 Mac이 잠자기 상태면 launchd가 정리 실행에 필요한 만큼 깨웁니다. 노트북에서는 배터리를 더 씁니다.";
+"settings.schedule.apply" = "일정 적용";
+"settings.schedule.errorTitle" = "일정 오류";
+"settings.uninstall.useTrash" = "영구 제거";
+"settings.uninstall.useTrash.descriptionOn" = "확인 후 제거한 앱과 선택한 잔여 파일을 영구 삭제합니다.";
+"settings.uninstall.useTrash.descriptionOff" = "제거된 앱과 잔여 파일은 영구 삭제됩니다. 복구할 수 없습니다.";
+
+/* Applications: uninstall confirmation and feedback */
+"applications.confirm.uninstall.action" = "제거 및 잔여 파일 삭제";
+"applications.confirm.cancel" = "취소";
+"applications.feedback.updated" = "%@ 업데이트 완료";
+"applications.feedback.updateFailed" = "%@ 업데이트 실패: %@";
+"applications.feedback.uninstalled" = "%@ 제거됨 — %@ 확보";
+"applications.feedback.uninstallFailed" = "%@ 제거 실패: %@";
+"applications.feedback.listFailed" = "설치된 앱 목록 조회 실패: %@";
+"applications.toolbar.select" = "선택";
+"applications.toolbar.done" = "완료";
+"applications.filter.all" = "전체";
+"applications.filter.unused" = "미사용";
+"applications.filter.unused.help" = "최근 180일 동안 한 번도 실행하지 않은 앱입니다. 새로 설치한 앱은 제외됩니다.";
+"applications.context.select" = "선택";
+"applications.context.deselect" = "선택 해제";
+"applications.a11y.enterSelection" = "선택 모드 진입";
+"applications.a11y.exitSelection" = "선택 모드 종료";
+"applications.a11y.select" = "%@ 선택";
+"applications.a11y.deselect" = "%@ 선택 해제";
+"applications.a11y.bulkUpdateHint" = "선택된 모든 앱의 대기 중인 업데이트를 설치합니다";
+"applications.a11y.bulkUninstallHint" = "선택된 모든 앱과 잔여 파일을 제거합니다";
+"applications.bulk.selectedCount" = "%lld개 선택됨 · %@";
+"applications.bulk.selectAll" = "전체 선택";
+"applications.bulk.clear" = "선택 해제";
+"applications.bulk.updateSelected" = "%lld개 업데이트";
+"applications.bulk.uninstallSelected" = "%lld개 제거";
+"applications.bulk.uninstall.title" = "%lld개 앱을 제거하시겠습니까?";
+"applications.bulk.uninstall.message" = "총 %2$@인 앱 %1$lld개와 선택한 잔여 파일을 영구 삭제합니다. 이 작업은 취소할 수 없습니다.";
+"applications.bulk.uninstall.messageFallback" = "%lld개 앱이 제거됩니다 (약 %@). 정확한 크기와 잔여 파일 수를 확인 중…";
+"applications.bulk.uninstall.messagePreview" = "%lld개 앱과 잔여 파일 %lld개가 제거됩니다. %@ 이(가) 확보됩니다.";
+"applications.bulk.uninstall.warnings" = "경고 %lld건 발견됨 (예: 현재 실행 중인 앱).";
+"applications.bulk.uninstall.action" = "선택한 항목 모두 제거";
+"applications.bulk.updateSuccess" = "%lld개 앱 업데이트 완료";
+"applications.bulk.updatePartial" = "%lld개 성공, %lld개 실패 (예: %@)";
+"applications.bulk.uninstallSuccess" = "%lld개 앱 제거됨 — %@ 확보";
+"applications.bulk.uninstallPartial" = "%lld개 성공, %lld개 실패 — %@ 확보";
+"applications.bulk.uninstallFailed" = "일괄 제거 실패: %@";
+
+/* 앱 상세 시트 */
+"appDetail.a11y.title" = "%@ 상세 정보";
+"appDetail.a11y.close" = "상세 정보 닫기";
+"appDetail.a11y.copyField" = "%@ 복사";
+"appDetail.a11y.openHint" = "응용 프로그램을 실행합니다";
+"appDetail.a11y.revealHint" = "Finder에서 응용 프로그램 번들을 표시합니다";
+"appDetail.a11y.updateHint" = "사용 가능한 업데이트를 설치합니다";
+"appDetail.a11y.uninstallHint" = "응용 프로그램과 잔여 파일을 제거합니다";
+"appDetail.section.details" = "상세";
+"appDetail.section.actions" = "동작";
+"appDetail.field.bundleId" = "번들 ID";
+"appDetail.field.location" = "위치";
+"appDetail.field.version" = "버전";
+"appDetail.field.size" = "크기";
+"appDetail.field.installed" = "설치일";
+"appDetail.field.source" = "출처";
+"appDetail.installed.unknown" = "알 수 없음";
+"appDetail.source.appStore" = "App Store";
+"appDetail.source.direct" = "직접 다운로드";
+"appDetail.badge.appStore" = "App Store";
+"appDetail.badge.updateAvailable" = "업데이트";
+"appDetail.update.title" = "업데이트 가능";
+"appDetail.update.versions" = "%@ → %@ (%@)";
+"appDetail.update.source.brew" = "Homebrew Cask";
+"appDetail.update.source.mas" = "Mac App Store";
+"appDetail.update.source.sparkle" = "Sparkle";
+"appDetail.action.open" = "열기";
+"appDetail.action.reveal" = "Finder에서 보기";
+"appDetail.action.update" = "업데이트";
+"appDetail.action.updating" = "업데이트 중…";
+"appDetail.action.uninstall" = "제거";
+"appDetail.action.uninstalling" = "제거 중…";
+"appDetail.action.reset" = "초기화";
+"appDetail.action.copy" = "복사";
+"appDetail.action.done" = "완료";
+"appDetail.feedback.copied" = "클립보드에 복사됨";
+"appDetail.feedback.copyFailed" = "클립보드에 복사할 수 없습니다";
+"appDetail.error.appMissing" = "%@ 이(가) 이전 위치에 더 이상 존재하지 않습니다";
+"appDetail.a11y.resetHint" = "앱 본체는 그대로 두고 처음 실행 상태로 초기화합니다";
+
+/* App Reset */
+"appReset.title" = "앱 초기화";
+"appReset.subtitle" = "%@ 을(를) 처음 실행 상태로 되돌립니다";
+"appReset.status.scanning" = "초기화 가능한 항목 검사 중…";
+"appReset.status.resetting" = "선택한 항목을 영구 삭제 중…";
+"appReset.selected" = "%2$d개 중 %1$d개 선택됨";
+"appReset.selectAll" = "전체 선택";
+"appReset.deselectAll" = "전체 해제";
+"appReset.trashNote" = "선택한 상태는 영구 삭제되며 휴지통에서 복구할 수 없습니다. 앱 본체는 유지됩니다.";
+"appReset.badge.optIn" = "선택 항목";
+"appReset.empty.title" = "초기화할 항목 없음";
+"appReset.empty.message" = "이 앱에는 정리할 캐시·환경설정·지원 파일이 없습니다.";
+"appReset.category.caches" = "캐시";
+"appReset.category.caches.desc" = "임시 캐시 및 웹 저장소 — 다음 실행 시 다시 생성됩니다.";
+"appReset.category.saved_state" = "저장된 상태";
+"appReset.category.saved_state.desc" = "저장된 창과 최근 파일 목록.";
+"appReset.category.logs" = "로그";
+"appReset.category.logs.desc" = "진단 로그 파일.";
+"appReset.category.preferences" = "환경설정";
+"appReset.category.preferences.desc" = "설정과 로그인 — 앱을 기본값으로 되돌립니다.";
+"appReset.category.user_data" = "사용자 데이터";
+"appReset.category.user_data.desc" = "컨테이너 및 앱 지원 파일 — 문서가 포함될 수 있습니다.";
+"appReset.action.reset" = "초기화";
+"appReset.action.done" = "닫기";
+"appReset.tryAgain" = "다시 시도";
+"appReset.confirm.title" = "이 앱을 초기화할까요?";
+"appReset.confirm.reset" = "영구 삭제";
+"appReset.confirm.message" = "%2$@의 상태 항목 %1$d개(%3$@)를 영구 삭제합니다. 이 작업은 취소할 수 없습니다.";
+"appReset.confirm.sensitive" = "선택 항목에 환경설정 또는 사용자 데이터가 포함되어 있습니다. 설정과 문서가 영구 삭제될 수 있으며 휴지통에서 복구할 수 없습니다.";
+"appReset.completed.title" = "초기화 완료";
+"appReset.completed.message" = "항목 %1$d개를 영구 삭제하고 %2$@를 확보했습니다.";
+"appReset.a11y.title" = "%@ 초기화";
+"appReset.a11y.close" = "닫기";
+
+/* 시간 포맷 */
+"time.years" = "%lld년";
+"time.years.singular" = "1년";
+"time.months" = "%lld개월";
+"time.months.singular" = "1개월";
+"time.weeks" = "%lld주";
+"time.weeks.singular" = "1주";
+"time.days" = "%lld일";
+"time.days.singular" = "1일";
+
+// MARK: Tips 화면
+"tips.title" = "팁";
+"tips.loading" = "시스템 분석 중…";
+"tips.empty.title" = "모두 양호";
+"tips.empty.body" = "지금은 최적화 권장 사항이 없습니다 — Mac 상태가 건강합니다.";
+"tips.error.title" = "팁을 생성할 수 없음";
+"tips.error.retry" = "다시 시도";
+"tips.section.health" = "시스템 상태";
+"tips.health.subtitle" = "메모리, 디스크, 시작 프로그램, 유지보수 상태를 종합한 점수입니다.";
+"tips.count" = "권장 사항 %d개";
+"tips.score.denominator" = "/ 100";
+"tips.action.copy" = "복사";
+"tips.action.copied" = "복사됨";
+"tips.priority.critical" = "심각";
+"tips.priority.high" = "높음";
+"tips.priority.medium" = "보통";
+"tips.priority.low" = "낮음";
+"tips.category.memory" = "메모리";
+"tips.category.diskSpace" = "디스크 공간";
+"tips.category.cleanup" = "정리";
+"tips.category.startup" = "시작 프로그램";
+"tips.category.maintenance" = "유지보수";
+"tips.category.security" = "보안";
+"tips.category.battery" = "배터리";
+"tips.category.network" = "네트워크";
+"tips.category.applications" = "응용 프로그램";
+
+// MARK: Network Monitor 화면
+"network.title" = "네트워크 모니터";
+"network.subtitle" = "실시간 업로드·다운로드 활동과 네트워크를 사용하는 앱을 확인하세요.";
+"network.loading" = "네트워크 활동 읽는 중…";
+"network.throughput.download" = "다운로드";
+"network.throughput.upload" = "업로드";
+"network.section.throughput" = "처리량";
+"network.chart.collecting" = "샘플 수집 중…";
+"network.section.topProcesses" = "상위 사용 프로세스";
+"network.topProcesses.empty" = "감지된 네트워크 활동이 없습니다.";
+"network.row.pidLabel" = "PID";
+
+/* Result export */
+"export.button" = "내보내기";
+"export.error.title" = "내보내기 실패";
+
+// MARK: Battery Health 화면
+"battery.title" = "배터리 건강";
+"battery.loading" = "배터리 정보 읽는 중…";
+"battery.unavailable.title" = "배터리가 감지되지 않음";
+"battery.unavailable.body" = "이 Mac 에는 내장 배터리가 없는 것 같습니다. 데스크탑 Mac 은 사이클 카운트나 용량 데이터를 보고하지 않습니다.";
+"battery.error.title" = "배터리 정보를 읽을 수 없음";
+"battery.error.retry" = "다시 시도";
+"battery.section.health" = "배터리 건강";
+"battery.section.cycles" = "사이클 수명";
+"battery.section.details" = "상세 정보";
+"battery.health.subtitle" = "설계 용량 대비";
+"battery.cycles.outOf" = "예상 %@ 회 중";
+"battery.cycles.remaining" = "%d 회 남음";
+"battery.cycles.exceeded" = "예상 사이클 수를 초과 — 배터리 서비스 권장됨";
+"battery.status.charging" = "충전 중 — %d%%";
+"battery.status.discharging" = "배터리 사용 중 — %d%%";
+"battery.source.ac" = "AC 전원 연결됨";
+"battery.source.battery" = "배터리 전원 사용 중";
+"battery.detail.designCapacity" = "설계 용량";
+"battery.detail.currentCapacity" = "현재 최대 용량";
+"battery.detail.temperature" = "온도";
+"battery.detail.condition" = "macOS 상태";
+"battery.rating.excellent" = "매우 좋음";
+"battery.rating.good" = "좋음";
+"battery.rating.fair" = "보통";
+"battery.rating.poor" = "나쁨";
+"battery.rating.serviceRecommended" = "서비스 권장";
+
+// MARK: Protection group (i18n)
+"common.dismiss" = "닫기";
+"common.preparing" = "준비 중…";
+"common.expandDetails" = "세부 정보 펼치기";
+"common.collapseDetails" = "세부 정보 접기";
+"common.select" = "선택";
+"common.deselect" = "선택 해제";
+"common.selectItem" = "%@ 선택";
+"common.deselectItem" = "%@ 선택 해제";
+"common.copyPaths" = "경로 복사";
+"common.pathCopied" = "경로를 클립보드에 복사했습니다";
+"common.pathCopyFailed" = "경로를 클립보드에 복사하지 못했습니다";
+"realtime.title" = "실시간 보호";
+"realtime.subtitle.active" = "Mac의 위협을 실시간으로 모니터링 중";
+"realtime.subtitle.inactive" = "활성화하면 고위험 디렉터리의 멀웨어를 감시합니다";
+"realtime.status.title" = "보호 상태";
+"realtime.status.active" = "활성 — 파일 시스템 이벤트 모니터링 중";
+"realtime.status.inactive" = "비활성 — 모니터링 중인 파일 없음";
+"realtime.stats.title" = "통계";
+"realtime.stat.scanned" = "검사됨";
+"realtime.stat.threats" = "위협";
+"realtime.stat.quarantined" = "격리됨";
+"realtime.stat.uptime" = "가동 시간";
+"realtime.mini.eventsReceived" = "수신된 이벤트";
+"realtime.mini.debounced" = "디바운스됨";
+"realtime.mini.rateLimited" = "속도 제한됨";
+"realtime.mini.errors" = "오류";
+"realtime.watched.title" = "감시 중인 디렉터리";
+"realtime.eventLog.title" = "이벤트 로그";
+"realtime.filter.label" = "필터";
+"realtime.eventLog.clear" = "이벤트 로그 지우기";
+"realtime.eventLog.empty" = "아직 이벤트 없음";
+"realtime.eventLog.showing" = "이벤트 %d개 중 100개 표시";
+"realtime.badge.threat" = "위협";
+"realtime.badge.quarantined" = "격리됨";
+"realtime.badge.clean" = "안전";
+"realtime.badge.error" = "오류";
+"realtime.badge.throttled" = "제한됨";
+"realtime.badge.started" = "시작";
+"realtime.badge.stopped" = "중지";
+"realtime.filter.all" = "전체";
+"realtime.filter.threats" = "위협";
+"realtime.filter.errors" = "오류";
+"realtime.error.startFailed" = "시작 실패: %@";
+"malware.title" = "악성코드 제거";
+"malware.scanButton" = "위협 검사";
+"malware.progress.initializing" = "검사 초기화 중…";
+"malware.progress.removing" = "%@ 제거 중…";
+"malware.progress.removing.title" = "위협 제거 중…";
+"malware.empty.title" = "위협 없음";
+"malware.empty.detail" = "위협을 찾지 못했습니다. %2$@ 동안 파일 %1$d개 검사";
+"malware.stat.threats" = "위협";
+"malware.stat.filesScanned" = "검사한 파일";
+"malware.stat.duration" = "소요 시간";
+"malware.stat.removed" = "격리됨";
+"malware.stat.failed" = "실패";
+"malware.selectedCount" = "%2$d개 중 %1$d개 선택";
+"malware.action.quarantineCount" = "%d개 격리";
+"malware.result.removed" = "선택한 위협 격리됨";
+"malware.result.partial" = "격리 일부 완료";
+"malware.error.unexpected" = "예기치 않은 오류가 발생했습니다";
+"malware.action.quarantine" = "격리";
+"malware.confirm.quarantine.title" = "위협 %d개를 격리하시겠습니까?";
+"malware.confirm.quarantine.title.singular" = "위협 %d개를 격리하시겠습니까?";
+"malware.confirm.single.quarantine" = "\"%@\" 항목이 Emerald의 보호된 격리 저장소로 이동합니다. 나중에 보호의 격리 목록에서 복원할 수 있습니다.";
+"malware.confirm.single.path" = "%1$@\n경로: %2$@";
+"malware.confirm.multi.quarantine" = "위협 항목이 Emerald의 보호된 격리 저장소로 이동합니다. 나중에 보호의 격리 목록에서 복원할 수 있습니다.";
+"protection.fileDetails.unavailable" = "파일 세부 정보를 사용할 수 없습니다";
+"malware.summary.removed" = "격리됨: %d개";
+"malware.summary.failed" = "%d개 실패";
+"privacy.title" = "개인정보 보호";
+"privacy.action.quitAndClean" = "종료 후 정리";
+"privacy.action.skipRunning" = "실행 중 항목 건너뛰기";
+"privacy.subtitle.idle" = "브라우저의 방문 기록, 쿠키, 캐시 및 기타 개인정보 데이터를 검사합니다";
+"privacy.status.scanning" = "설치된 브라우저의 개인정보 데이터 확인 중…";
+"privacy.status.empty" = "개인정보 데이터가 있는 브라우저를 찾지 못했습니다";
+"privacy.status.loaded" = "브라우저 %d개 발견 — 정리할 브라우저를 선택하세요";
+"privacy.status.loaded.singular" = "브라우저 %d개 발견 — 정리할 브라우저를 선택하세요";
+"privacy.status.selected" = "%1$d개 선택 — 정리 대상 %2$@";
+"privacy.status.cleaning" = "브라우저 데이터 정리 중…";
+"privacy.status.cleaned" = "브라우저 %1$d개 정리 — %2$@ 확보";
+"privacy.status.cleaned.singular" = "브라우저 %1$d개 정리 — %2$@ 확보";
+"privacy.status.cleanedPartial" = "%1$d개 정리, %2$d개 실패 — %3$@ 확보";
+"privacy.scanButton" = "브라우저 검사";
+"privacy.info.title" = "정리되는 항목";
+"privacy.info.history" = "방문 기록 및 세션 데이터";
+"privacy.info.cookies" = "쿠키 및 로컬 저장소";
+"privacy.info.cache" = "브라우저 캐시 및 코드 캐시";
+"privacy.info.profiles" = "다중 프로필 지원 (Chrome, Edge, Brave, Arc, Opera)";
+"privacy.scanning.message" = "브라우저 검사 중…";
+"privacy.empty.title" = "브라우저 데이터 없음";
+"privacy.empty.message" = "개인정보 데이터가 있는 설치된 브라우저를 찾지 못했습니다.";
+"privacy.stat.browsers" = "브라우저";
+"privacy.stat.totalData" = "전체 데이터";
+"privacy.stat.dataPaths" = "데이터 경로";
+"privacy.stat.cleaned" = "정리됨";
+"privacy.stat.freed" = "확보됨";
+"privacy.stat.failed" = "실패";
+"privacy.selectedCount" = "%2$d개 중 %1$d개 선택 (%3$@)";
+"privacy.result.cleaned" = "개인정보 데이터 정리됨";
+"privacy.result.partial" = "일부만 정리됨";
+"privacy.pathCount" = "경로 %d개";
+"privacy.pathCount.singular" = "경로 %d개";
+"privacy.confirm.quitOne" = "%@을(를) 종료하고 정리하시겠습니까?";
+"privacy.confirm.quitMany" = "실행 중인 브라우저 %d개를 종료하고 정리하시겠습니까?";
+"privacy.confirm.running.singular" = "%@이(가) 실행 중입니다. Emerald가 정상적으로 종료한 뒤 진행할 수 있습니다. 저장하지 않은 탭과 양식은 손실될 수 있습니다 — 닫힌 브라우저만 정리하려면 실행 중 항목 건너뛰기를 선택하세요.";
+"privacy.confirm.running.plural" = "%@이(가) 실행 중입니다. Emerald가 정상적으로 종료한 뒤 진행할 수 있습니다. 저장하지 않은 탭과 양식은 손실될 수 있습니다 — 닫힌 브라우저만 정리하려면 실행 중 항목 건너뛰기를 선택하세요.";
+"privacy.progress.cleaning" = "%@ 정리 중…";
+"privacy.summary.cleaned" = "브라우저 %d개 정리됨";
+"privacy.summary.freed" = "%@ 확보됨";
+"privacy.summary.failed" = "%d개 실패";
+"browserRow.a11y" = "%1$@, %2$@, 데이터 경로 %3$d개";
+"browserRow.pathCount" = "경로 %d개";
+"browserRow.pathCount.singular" = "경로 %d개";
+"browserRow.cleanData.a11y" = "%@ 데이터 정리";
+"browserRow.clean" = "%@ 정리";
+"browserRow.feedback.copied" = "경로 %d개를 클립보드에 복사했습니다";
+"browserRow.feedback.copied.singular" = "경로 %d개를 클립보드에 복사했습니다";
+"browserRow.feedback.copyFailed" = "경로를 클립보드에 복사하지 못했습니다";
+"browserRow.pathMissing" = "%@ 경로가 더 이상 존재하지 않습니다";
+"threatRow.a11yHint.selected" = "제거 대상으로 선택됨. 두 번 탭하여 선택 해제.";
+"threatRow.a11yHint.unselected" = "두 번 탭하여 제거 대상으로 선택.";
+"threatRow.quarantine.a11y" = "%@ 격리";
+"threatRow.quarantine.help" = "이 위협을 격리";
+"threatRow.detail.fullPath" = "전체 경로";
+"threatRow.detail.description" = "설명";
+"threatRow.detail.category" = "범주";
+"threatRow.detail.severity" = "심각도";
+"threatRow.a11y.severity" = "심각도 %@";
+"threatRow.a11y.at" = "경로 %@";
+"threatRow.fileMissing" = "%@ 경로에 파일이 더 이상 존재하지 않습니다";
+
+// MARK: Monitor (i18n)
+"network.row.a11y" = "%1$@, 다운 %2$@, 업 %3$@";
+
+// MARK: License + Onboarding + Permission (i18n)
+"common.continue" = "계속";
+"onboarding.step.progress" = "%2$d단계 중 %1$d단계";
+"onboarding.step.privacy" = "개인정보 보호";
+"onboarding.step.home" = "홈 폴더";
+"onboarding.home.title" = "홈 폴더를 한 번 허용하세요";
+"onboarding.home.detail" = "그러면 모든 도구가 다시 묻지 않고 늘 보던 곳에서 시작합니다.";
+"onboarding.home.button" = "홈 폴더 허용…";
+"onboarding.home.skip" = "나중에";
+"onboarding.home.macOSAsks" = "macOS가 몇 개 폴더에 대해 한 번 더 묻습니다. 허용을 눌러 주세요.";
+"onboarding.home.granted" = "홈 폴더를 허용했습니다.";
+"macPrivacy.blocked" = "macOS가 Emerald Core의 %@ 폴더 접근을 막아 이 폴더는 검사하지 않습니다. 시스템 설정에서 허용할 수 있습니다.";
+"macPrivacy.openSettings" = "시스템 설정 열기";
+"macPrivacy.folder.desktop" = "데스크탑";
+"macPrivacy.folder.documents" = "문서";
+"macPrivacy.folder.downloads" = "다운로드";
+"settings.home.title" = "홈 폴더";
+"settings.home.remove" = "해제…";
+"settings.home.remove.title" = "홈 폴더 허용을 해제할까요?";
+"settings.home.remove.message" = "모든 도구가 영향을 받습니다.";
+"settings.home.remove.confirm" = "해제";
+"onboarding.welcome.title" = "Emerald Core에 오신 것을 환영합니다";
+"onboarding.welcome.subtitle" = "정리, 악성 파일, 저장 공간, 중복 파일과 성능 정보를 하나의 Mac 유틸리티에서 검토하세요.";
+"onboarding.getStarted" = "시작하기";
+"onboarding.feature.clean.title" = "검토 후 정리";
+"onboarding.feature.clean.desc" = "휴지통으로 옮기기 전에 대상 파일을 직접 선택합니다.";
+"onboarding.feature.protect.title" = "필요할 때 검사";
+"onboarding.feature.protect.desc" = "직접 선택한 폴더만 알려진 위협 대상으로 검사합니다.";
+"onboarding.feature.insight.title" = "Mac 상태 파악";
+"onboarding.feature.insight.desc" = "과장된 유지보수 없이 저장 공간과 읽기 전용 자원 정보를 확인합니다.";
+"onboarding.privacy.title" = "Mac의 제어권은 사용자에게 있습니다";
+"onboarding.privacy.subtitle" = "Emerald Core는 광범위한 접근을 요구하지 않고도 시작할 수 있습니다.";
+"onboarding.privacy.local.title" = "처리는 이 Mac에서만";
+"onboarding.privacy.local.detail" = "선택한 파일의 메타데이터, 검사 결과와 시스템 측정값을 업로드하지 않습니다.";
+"onboarding.privacy.folder.title" = "필요할 때만 폴더 선택";
+"onboarding.privacy.folder.detail" = "저장 공간, 중복 파일, 악성 파일 검사를 시작할 때 표준 폴더 선택기가 열립니다.";
+"onboarding.privacy.review.title" = "모든 파일 작업을 먼저 검토";
+"onboarding.privacy.review.detail" = "자동으로 삭제하지 않습니다. 확인한 대상만 휴지통 또는 격리 영역으로 이동합니다.";
+"onboarding.ready.title" = "준비되면 시작하세요";
+"onboarding.ready.subtitle" = "개요에서 시작하세요. 각 도구는 폴더가 필요할 때만 요청합니다.";
+"onboarding.ready.noPermission" = "설정을 마치는 데 폴더 접근은 필요하지 않습니다. 저장된 접근은 설정에서 언제든 확인하거나 해제할 수 있습니다.";
+"onboarding.back" = "뒤로";
+"onboarding.continue" = "계속";
+"onboarding.ready.button" = "시작하기";
+"onboarding.perm.granted" = "허용됨";
+"onboarding.perm.skipped" = "건너뜀";
+"onboarding.perm.a11y" = "%1$@: %2$@";
+"onboarding.perm.granted.a11y" = "허용됨";
+"onboarding.perm.skipped.a11y" = "건너뜀";
+"permission.status.granted" = "권한 허용됨";
+"permission.status.required" = "권한 필요";
+"permission.status.a11y" = "%1$@: %2$@";
+"permission.status.granted.a11y" = "허용됨";
+"permission.status.required.a11y" = "필요함";
+"permission.capabilities.a11y" = "기능: %@";
+"permission.skipForNow" = "나중에";
+"permission.skip.hint" = "%@ 권한을 건너뛰고 초기 설정을 계속합니다";
+"permission.continue.hint" = "다음 설정 단계로 진행합니다";
+"permission.openSettings" = "시스템 설정 열기";
+"permission.openSettings.hint" = "%@ 권한을 허용하도록 macOS 시스템 설정을 엽니다";
+
+/* App Store 폴더 접근 */
+"settings.permissions.folderAccess" = "허용한 폴더";
+"settings.permissions.savedAccess" = "저장된 폴더 접근";
+"settings.permissions.noAccessNeeded" = "Emerald Core를 여는 데 폴더 접근은 필요하지 않습니다. 검사할 폴더만 필요할 때 추가하세요.";
+"folderAccess.choose" = "폴더 선택";
+"folderAccess.panel.message" = "Emerald Core가 분석할 폴더를 선택하세요. 언제든 접근을 해제할 수 있습니다.";
+"folderAccess.panel.library" = "Emerald Core가 내 Library 폴더(%@)를 검토할 수 있도록 ‘폴더 선택’을 클릭하세요. 디스크 최상위에 있는 Library 폴더는 선택하지 마세요.";
+"folderAccess.panel.home" = "홈 폴더(%@)가 열려 있습니다. 안에서 아무것도 고르지 말고 ‘폴더 선택’을 클릭하세요.";
+"onboarding.home.wrongFolder" = "‘%@’ 폴더를 고르셨습니다. 홈 폴더(%@)를 골라 주세요. 창이 열리면 그대로 ‘폴더 선택’을 클릭하면 됩니다.";
+"folderAccess.panel.downloads" = "Emerald Core가 다운로드 폴더(%@)를 검토할 수 있도록 ‘폴더 선택’을 클릭하세요.";
+"folderAccess.explanation" = "Emerald Core는 사용자가 직접 선택한 폴더만 분석합니다.";
+"folderAccess.scope" = "macOS 보호 범위 안에서 선택한 폴더 내부 항목에만 접근합니다.";
+"folderAccess.deletion" = "자동으로 삭제하지 않습니다. 휴지통으로 이동하기 전에 항목을 검토하고 확인합니다.";
+"folderAccess.none" = "선택한 폴더가 없습니다.";
+"folderAccess.add" = "폴더 추가";
+"folderAccess.addEllipsis" = "폴더 추가…";
+"folderAccess.menu.home" = "홈 폴더(전체)";
+"folderAccess.menu.others" = "저장된 다른 폴더";
+"folderAccess.menu.outsideHome" = "홈 밖의 위치는 폴더 추가로 허용하세요";
+"folderAccess.reselect" = "다시 선택";
+"folderAccess.revoke" = "접근 해제";
+"folderAccess.revoke.explanation" = "접근을 해제하면 저장된 북마크만 제거되며 파일은 삭제되지 않습니다.";
+"folderAccess.state.notRequested" = "아직 허용하지 않음";
+"folderAccess.state.granted" = "접근 허용됨";
+"folderAccess.state.denied" = "접근 거부됨";
+"folderAccess.state.stale" = "이 폴더를 다시 선택하세요";
+"folderAccess.state.unavailable" = "폴더를 사용할 수 없음";
+"folderAccess.error.required" = "폴더 접근 권한이 필요합니다. 폴더를 다시 선택한 후 재시도하세요.";
+"folderAccess.error.denied" = "폴더 접근이 거부되었습니다. 폴더를 다시 선택한 후 재시도하세요.";
+"folderAccess.error.stale" = "저장된 폴더 접근 권한이 만료되었습니다. 폴더를 다시 선택한 후 재시도하세요.";
+"folderAccess.error.unavailable" = "폴더에 접근할 수 없습니다. 권한을 확인한 후 재시도하세요.";
+"folderAccess.error.volumeUnavailable" = "선택한 폴더 또는 볼륨을 사용할 수 없습니다. 다시 연결한 후 스캔하세요.";
+"folderAccess.error.identityChanged" = "선택한 폴더가 변경되었습니다. 폴더를 다시 선택하고 재스캔하세요.";
+"folderAccess.error.readOnly" = "선택한 폴더는 읽기 전용입니다. 항목을 제거하려면 쓰기 가능한 폴더를 선택하세요.";
+"folderAccess.error.persistence" = "Emerald Core가 폴더 접근 권한을 저장하지 못했습니다. 폴더를 다시 선택한 후 재시도하세요.";
+"onboarding.folderAccess.title" = "Emerald Core가 볼 수 있는 위치는 사용자가 정합니다";
+"onboarding.folderAccess.explanation" = "광범위한 권한 없이 시작합니다. 저장 공간, 중복 파일 또는 악성 파일 검사를 사용할 때 확인할 폴더만 선택하세요.";
+
+// MARK: MenuBar (i18n)
+"menubar.settings.a11y" = "설정";
+"menubar.action.scan" = "검사";
+"menubar.action.freeMemory" = "메모리 확보";
+"menubar.section.protection" = "보호";
+"menubar.row.storage" = "저장 공간";
+"menubar.action.freeUp" = "공간 확보";
+"menubar.row.memory" = "메모리";
+"menubar.row.battery" = "배터리";
+"menubar.row.cpu" = "CPU";
+"menubar.row.wifi" = "Wi-Fi";
+"menubar.action.test" = "측정";
+"menubar.row.devices" = "기기";
+"menubar.dismissError.a11y" = "오류 닫기";
+"menubar.cleanupTo" = "%@ 정리 가능";
+"menubar.systemClean" = "시스템이 깨끗합니다";
+"menubar.open" = "열기";
+"menubar.openMain.a11y" = "메인 창 열기";
+"menubar.value.unknown" = "알 수 없음";
+"menubar.cpu.value" = "%1$d%% (%2$d코어)";
+"menubar.cpu.value.singular" = "%1$d%% (%2$d코어)";
+"menubar.value.free" = "%@ 사용 가능";
+"menubar.memory.available" = "%@ 사용 가능";
+"menubar.battery.none" = "배터리 없음";
+"menubar.battery.charging" = "%@ ⚡ 충전 중";
+"menubar.wifi.disconnected" = "연결 끊김";
+"menubar.wifi.connected" = "연결됨";
+"menubar.protection.notScanned" = "검사 안 함";
+"menubar.protection.threats" = "위협 %d개";
+"menubar.protection.protected" = "보호됨";
+"menubar.realtime.subtitle" = "경로 %1$d개 · 이벤트 %2$d개 · 검사 %3$d개";
+"menubar.realtime.subtitle.singular" = "경로 %1$d개 · 이벤트 %2$d개 · 검사 %3$d개";
+"menubar.realtime.start" = "시작";
+"menubar.realtime.stop" = "중지";
+"menubar.battery.health" = "수명 %d%%";
+"menubar.battery.timeLeft" = "%1$d시간 %2$d분 남음";
+"menubar.battery.minsLeft" = "%d분 남음";
+"menubar.error.realtimeStart" = "실시간 보호 시작 실패: %@";
+"menubar.error.scan" = "검사 실패: %@";
+"menubar.error.freeMemory" = "메모리 확보 실패: %@";
+"menubar.error.storageScan" = "저장 공간 검사 실패: %@";
+"panel.a11y.inProgress" = "%@ 진행 중";
+"quickAction.a11yHint" = "%@ 실행하려면 두 번 클릭";
+"usage.storage.a11y" = "저장 공간: %d%% 사용";
+"usage.memory.a11y" = "메모리: %d%% 사용";
+
+// MARK: Cleanup — Mail/SystemJunk/TrashBins (i18n)
+"common.selectedCount" = "%d개 선택됨";
+"common.unexpectedError" = "예기치 않은 오류가 발생했습니다";
+"common.filesCount" = "파일 %d개";
+"common.filesCount.singular" = "파일 %d개";
+"common.a11y.doubleTapCollapse" = "두 번 탭하여 접기";
+"common.a11y.doubleTapExpand" = "두 번 탭하여 펼치기";
+"mailAttachments.title" = "메일 첨부 파일";
+"mailAttachments.found" = "첨부 파일 %d개 발견";
+"mailAttachments.found.singular" = "첨부 파일 %d개 발견";
+"mailAttachments.a11y.selectAll" = "모든 첨부 파일 선택";
+"mailAttachments.a11y.deselectAll" = "모든 첨부 파일 선택 해제";
+"mailAttachments.badge" = "메일";
+"mailAttachments.row.a11yHint" = "메일 첨부 파일, %@";
+"systemJunk.title" = "시스템 정크";
+"systemJunk.preflight.subtitle" = "직접 선택한 Library 폴더의 캐시와 로그만 검사합니다. 다른 위치는 검사하지 않습니다.";
+"systemJunk.preflight.scope.title" = "검사 범위";
+"systemJunk.preflight.scope.userCaches.title" = "사용자 캐시";
+"systemJunk.preflight.scope.userCaches.detail" = "Library/Caches 안의 정리 가능 파일만 검토합니다.";
+"systemJunk.preflight.scope.userLogs.title" = "사용자 로그";
+"systemJunk.preflight.scope.userLogs.detail" = "Library/Logs 안의 일반 파일만 검토합니다.";
+"systemJunk.preflight.scope.library.title" = "Library 접근 권한";
+"systemJunk.preflight.safety.title" = "계속하기 전에";
+"systemJunk.preflight.safety.scan.title" = "읽기만 함";
+"systemJunk.preflight.safety.scan.detail" = "검사 중에는 파일을 변경하지 않습니다.";
+"systemJunk.preflight.safety.review.title" = "먼저 검토";
+"systemJunk.preflight.safety.review.detail" = "제거하기 전에 항목을 확인하고 선택을 변경할 수 있습니다.";
+"systemJunk.preflight.safety.permanent.title" = "영구 삭제";
+"systemJunk.preflight.status.ready" = "검사 준비 완료";
+"systemJunk.preflight.status.permission" = "Library 권한 필요";
+"systemJunk.preflight.status.detail" = "검사 결과를 검토하고 삭제를 확인할 때까지 파일은 변경되지 않습니다.";
+"systemJunk.preflight.workflow.title" = "검사부터 정리까지";
+"systemJunk.preflight.workflow.grant.title" = "Library 선택";
+"systemJunk.preflight.workflow.grant.detail" = "macOS 표준 폴더 선택기로 언제든 취소할 수 있는 접근 권한을 부여합니다.";
+"systemJunk.preflight.workflow.review.title" = "결과 검토";
+"systemJunk.preflight.workflow.review.detail" = "크기와 위치를 확인하고 제거할 항목을 선택합니다.";
+"systemJunk.preflight.workflow.confirm.title" = "삭제 확인";
+"systemJunk.preflight.workflow.confirm.detail" = "별도의 확인 단계에서 정확한 선택 항목을 승인합니다.";
+"systemJunk.summary" = "%2$d개 범주에 파일 %1$d개";
+// System Junk: count-aware summary and coverage-aware empty review.
+"systemJunk.summary.singular" = "%2$d개 범주에 파일 %1$d개";
+"systemJunk.summary.singleCategory" = "%2$d개 범주에 파일 %1$d개";
+"systemJunk.review.empty.status" = "정리할 항목이 없습니다. 새 파일이 있는지 다시 검사할 수 있습니다.";
+"systemJunk.review.empty.incomplete.status" = "검사 제한 사항을 확인한 뒤 다시 검사하세요.";
+"systemJunk.review.empty.incomplete.title" = "이번 검사에서 검토할 항목을 찾지 못했습니다";
+"systemJunk.review.empty.incomplete.detail" = "선택한 Library를 모두 검사하지 못했습니다. 위의 검사 제한 사항을 확인한 뒤 다시 검사하세요.";
+
+"systemJunk.a11y.groupToggle" = "%2$@ 파일 모두 %1$@";
+"systemJunk.confirm.permanent" = "선택한 캐시와 로그 파일을 휴지통을 거치지 않고 영구 삭제합니다.";
+"systemJunk.confirm.review" = "계속하기 전에 선택한 캐시와 로그 파일을 검토하세요.";
+"systemJunk.confirm.trash" = "선택한 캐시와 로그 파일을 휴지통으로 이동합니다. 휴지통을 비우기 전까지 복원할 수 있습니다.";
+"systemJunk.confirm.sheet.summary" = "%llu개 선택 · 총 %@";
+"systemJunk.confirm.sheet.summary.unavailable" = "%llu개 선택 · 크기 미측정";
+"systemJunk.confirm.sheet.trashNote" = "파일을 휴지통으로 이동해도 디스크 공간이 즉시 확보되지는 않습니다. 휴지통을 비우기 전까지 복원할 수 있습니다.";
+"library.folder.logs" = "로그";
+"library.folder.caches" = "캐시";
+"systemJunk.confirm.sheet.execute" = "휴지통으로 이동";
+"cleanupConfirm.title.delete" = "바로 삭제할 항목 확인";
+"cleanupConfirm.title.trash" = "휴지통으로 옮길 항목 확인";
+"cleanupConfirm.title.mixed" = "정리할 항목 확인";
+"cleanupConfirm.section.delete" = "바로 삭제";
+"cleanupConfirm.section.trash" = "휴지통으로 이동";
+"cleanupConfirm.note.delete" = "바로 삭제되며 되돌릴 수 없습니다.";
+"cleanupConfirm.execute.delete" = "바로 삭제";
+"cleanupConfirm.execute.mixed" = "정리";
+"appcaches.kept" = "항목 %llu개는 그대로 둡니다(사용 중이거나 앱 데이터)";
+"appcaches.kept.one" = "항목 1개는 그대로 둡니다(사용 중이거나 앱 데이터)";
+"appcaches.summary" = "파일 %llu개 · %@";
+"appcaches.summary.one" = "파일 1개 · %@";
+"appcaches.wholeFolder" = "안의 내용 전체를 정리하고 폴더는 남겨 둡니다.";
+"scanFlow.status.completed.mixed" = "%1$@ 바로 삭제 · %2$@ 휴지통으로 이동 (항목 %3$d개)";
+"cleanupResult.stat.itemsCleaned" = "정리한 항목";
+"cleanupResult.stat.deletedAtOnce" = "바로 삭제한 크기";
+"systemJunk.preflight.safety.removal.title" = "캐시와 로그는 바로 삭제";
+"systemJunk.preflight.safety.removal.detail" = "앱이 다시 만드는 항목이라 휴지통에 옮기면 공간이 늘지 않습니다. '먼저 확인' 항목은 휴지통으로 이동합니다.";
+"systemJunk.access.chooseLibrary" = "Library 선택";
+"systemJunk.access.invalidLibrary" = "“%1$@”은(는) 사용자의 Library 폴더가 아닙니다. %2$@을(를) 선택하세요.";
+"systemJunk.access.notRequested" = "범위가 제한된 검사를 시작하려면 Library 폴더를 선택하세요.";
+"systemJunk.access.granted" = "Library 접근이 허용되었습니다. Caches와 Logs만 검토합니다.";
+"systemJunk.access.denied" = "Library 접근이 거부되었습니다. 계속하려면 폴더를 다시 선택하세요.";
+"systemJunk.access.stale" = "Library 접근 권한이 만료되었습니다. 폴더를 다시 선택해 갱신하세요.";
+"systemJunk.access.unavailable" = "Library에 접근할 수 없습니다. 폴더 권한을 확인하고 다시 시도하세요.";
+"systemJunk.review.rescanRequired" = "이 결과는 정리할 수 없습니다. 권한을 복구하고 다시 검사하세요.";
+"systemJunk.review.itemsTitle" = "검토할 항목";
+"systemJunk.review.empty.title" = "정리할 수 있는 정크가 없습니다";
+"systemJunk.review.empty.detail" = "선택한 Library에서 안전하게 제거 대상으로 제시할 수 있는 캐시 또는 로그 파일을 찾지 못했습니다.";
+"systemJunk.category.userCache" = "사용자 캐시";
+"systemJunk.category.userLog" = "사용자 로그";
+"systemJunk.groupBy" = "결과 묶기";
+"systemJunk.groupBy.app" = "앱별";
+"systemJunk.groupBy.type" = "종류별";
+"appcaches.search" = "앱 또는 파일 검색";
+"appcaches.filterEmpty" = "이 검색 또는 필터와 일치하는 앱이 없습니다.";
+"appcaches.unattributed" = "특정 앱에 속하지 않음";
+"appcaches.unattributed.detail" = "Caches 또는 Logs 바로 아래의 파일은 여러 앱이 함께 쓸 수 있어 특정 앱의 캐시로 보지 않습니다. 지우기 전에 확인하세요.";
+"appcaches.unknown" = "Emerald가 이 폴더를 식별하지 못했습니다. 지우기 전에 확인하세요.";
+"appcaches.tier.safe" = "앱이나 개발 도구가 자동으로 다시 만드는 알려진 캐시 폴더입니다.";
+"appcaches.tier.checkFirst" = "이 폴더에는 동기화되거나 앱에 보이는 데이터가 있을 수 있습니다. 지워도 될 수 있지만 다시 동기화·색인·로그인이 필요할 수 있습니다.";
+"appcaches.logs" = "앱이 기록한 로그 파일입니다. 앱 실행에 필요하지 않습니다.";
+"appcaches.running" = "실행 중 — 먼저 종료하세요";
+"appcaches.a11y.select" = "%@의 모든 항목 선택";
+"trashbins.title" = "휴지통";
+"trashbins.confirm.title" = "모든 휴지통을 비우시겠습니까?";
+"trashbins.emptyAll" = "모든 휴지통 비우기";
+"trashbins.confirm.button" = "휴지통 비우기";
+"trashbins.confirm.message" = "%3$d개 휴지통에서 파일 %1$d개(%2$@)를 영구적으로 삭제합니다. 이 작업은 되돌릴 수 없습니다.";
+"trashbins.scanButton" = "휴지통 검사";
+"trashbins.scanning.message" = "모든 볼륨의 휴지통 검사 중…";
+"trashbins.empty.title" = "모두 깨끗합니다!";
+"trashbins.empty.message" = "휴지통에서 파일을 찾지 못했습니다.";
+"trashbins.summary" = "%2$d개 휴지통에 파일 %1$d개";
+"trashbins.allEmptied" = "모든 휴지통이 비워집니다";
+"trashbins.badge" = "휴지통";
+"trashbins.row.a11y" = "%1$@ 휴지통, 파일 %2$d개, %3$@";
+"trashbins.emptying.message" = "휴지통 비우는 중…";
+"trashbins.completed.title" = "휴지통 비움 완료";
+"trashbins.volume.user" = "사용자 휴지통";
+"trashbins.volume.default" = "휴지통";
+
+// MARK: Speed group (i18n)
+"common.completed" = "완료됨";
+"common.stat.freed" = "확보됨";
+"common.failed" = "실패";
+"common.done" = "완료";
+"common.selectedOfCount" = "%2$d개 중 %1$d개 선택";
+"common.clearSearchButton" = "검색 지우기";
+"common.summary.freed" = "%@ 확보";
+"common.summary.failed" = "%d개 실패";
+"speedScore.excellent" = "매우 좋음";
+"speedScore.good" = "좋음";
+"speedScore.fair" = "보통";
+"speedScore.poor" = "나쁨";
+"speedScore.critical" = "심각";
+"speed.title" = "속도 최적화";
+"speed.optimize.button" = "최적화";
+"speed.diagnoseButton" = "성능 진단";
+"speed.analyzing" = "시스템 성능 분석 중…";
+"speed.empty.title" = "최적화할 항목 없음";
+"speed.empty.detail" = "성능 점수 100점 중 %1$d점. 최적화할 항목이 없습니다.";
+"speed.score.a11y" = "성능 점수: 100점 중 %1$d점, %2$@";
+"speed.optimizeCount" = "%d개 최적화";
+"speed.preparing" = "최적화 준비 중…";
+"speed.running" = "%@ 실행 중…";
+"speed.unknownAction" = "알 수 없는 최적화 작업";
+"speed.completed.title" = "최적화 완료";
+"speed.completed.partial" = "일부만 최적화됨";
+"speed.summary.completed" = "최적화 %d개 완료됨";
+"maintenance.title" = "유지 관리";
+"maintenance.run.button" = "실행";
+"maintenance.subtitle.idle" = "정기 유지 관리 작업으로 Mac을 최상의 상태로 유지하세요";
+"maintenance.status.running" = "유지 관리 작업 실행 중…";
+"maintenance.status.completed" = "%d개 작업이 모두 성공적으로 완료됨";
+"maintenance.status.completed.singular" = "%d개 작업이 모두 성공적으로 완료됨";
+"maintenance.status.partial" = "%1$d개 완료, %2$d개 실패";
+"maintenance.info" = "정기 유지 관리는 로그 정리, 인덱스 재구성, 시스템 무결성 검증을 통해 Mac을 원활하게 유지합니다. 일부 작업은 관리자 권한이 필요합니다.";
+"maintenance.runCount" = "작업 %d개 실행";
+"maintenance.runCount.singular" = "작업 %d개 실행";
+"maintenance.preparing" = "유지 관리 작업 준비 중…";
+"maintenance.completed.title" = "유지 관리 완료";
+"maintenance.completed.partial" = "일부만 완료됨";
+"maintenance.summary.completed" = "유지 관리 작업 %d개 완료됨";
+"maintenance.runTask" = "%@ 실행";
+"maintenance.running" = "%@ 실행 중…";
+"maintenance.admin" = "관리자";
+"maintenance.category.routine" = "일상";
+"maintenance.category.memory" = "메모리";
+"maintenance.category.network" = "네트워크";
+"maintenance.category.index" = "인덱스";
+"maintenance.category.disk" = "디스크";
+"maintenance.task.daily.title" = "일일 유지 관리";
+"maintenance.task.daily.desc" = "오래된 시스템 로그, 임시 캐시, 오래된 파일 정리";
+"maintenance.task.weekly.title" = "주간 유지 관리";
+"maintenance.task.weekly.desc" = "오래된 충돌 보고서 제거 및 시스템 볼륨 무결성 검증";
+"maintenance.task.monthly.title" = "월간 유지 관리";
+"maintenance.task.monthly.desc" = "다운로드 폴더 점검, 디스크 공간 확인, 라이브러리 구조 검증";
+"maintenance.task.freeRam.title" = "RAM 확보";
+"maintenance.task.freeRam.desc" = "비활성 메모리를 정리하여 사용 가능한 RAM 확보";
+"maintenance.task.flushDns.title" = "DNS 캐시 비우기";
+"maintenance.task.flushDns.desc" = "DNS 리졸버 캐시를 지우고 mDNSResponder 재시작";
+"maintenance.task.reindexSpotlight.title" = "Spotlight 재색인";
+"maintenance.task.reindexSpotlight.desc" = "더 빠르고 정확한 결과를 위해 Spotlight 검색 인덱스 재구성";
+"maintenance.task.speedUpMail.title" = "메일 속도 개선";
+"maintenance.task.speedUpMail.desc" = "성능 향상을 위해 Mail.app 봉투 인덱스 재구성";
+"maintenance.task.repairPermissions.title" = "디스크 권한 복구";
+"maintenance.task.repairPermissions.desc" = "부트 볼륨 무결성 검증 및 디스크 권한 확인";
+"maintenance.task.thinTimeMachine.title" = "Time Machine 스냅샷 정리";
+"maintenance.task.thinTimeMachine.desc" = "디스크 공간 확보를 위해 오래된 로컬 Time Machine 스냅샷 제거";
+"maintenance.task.rebuildLaunchServices.title" = "Launch Services 재구성";
+"maintenance.task.rebuildLaunchServices.desc" = "잘못된 기본 앱, 중복된 \"다음으로 열기\" 항목, 손상된 파일 연결 복구";
+"startup.subtitle.idle" = "로그인 시 실행되는 앱과 서비스를 관리하세요";
+"startup.status.fetching" = "시작 항목 메타데이터 가져오는 중…";
+"startup.status.scanning" = "Launch Agent·Daemon·로그인 항목 검사 중…";
+"startup.status.empty" = "시작 항목을 찾을 수 없습니다";
+"startup.status.loaded" = "항목 %1$d개 발견 — %2$d개 활성, %3$d개 비활성";
+"startup.status.loaded.singular" = "항목 %1$d개 발견 — %2$d개 활성, %3$d개 비활성";
+"startup.info" = "시작 항목은 로그인 시 자동으로 실행되는 앱과 서비스입니다. 불필요한 항목을 비활성화하면 부팅 속도가 빨라지고 백그라운드 리소스 사용이 줄어듭니다.";
+"startup.type.loginItems.desc" = "시스템 설정의 앱";
+"startup.type.launchAgents.title" = "Launch Agent";
+"startup.type.launchAgents.desc" = "사용자별 백그라운드 서비스";
+"startup.type.launchDaemons.title" = "Launch Daemon";
+"startup.type.launchDaemons.desc" = "시스템 전역 서비스";
+"startup.stat.enabled" = "활성";
+"startup.stat.disabled" = "비활성";
+"startup.stat.agents" = "에이전트";
+"startup.stat.daemons" = "데몬";
+"startup.stat.login" = "로그인";
+"startup.search.placeholder" = "이름 또는 경로로 검색…";
+"startup.empty.filter" = "필터와 일치하는 항목이 없습니다";
+"startup.filter.all" = "전체";
+"startup.filter.launchAgents" = "Launch Agent";
+"startup.filter.launchDaemons" = "Launch Daemon";
+"startup.filter.loginItems" = "로그인 항목";
+"startup.disable" = "비활성화";
+"startup.enable" = "활성화";
+"startup.row.a11y" = "%1$@, %2$@, %3$@";
+"startup.state.enabled" = "활성";
+"startup.state.disabled" = "비활성";
+"startup.hint.disable" = "두 번 탭하여 비활성화";
+"startup.hint.enable" = "두 번 탭하여 활성화";
+"startup.badge.system" = "시스템";
+"startup.type.loginItem" = "로그인 항목";
+"startup.type.agent" = "에이전트";
+"startup.type.daemon" = "데몬";
+"recommendation.a11y" = "%1$@, 우선순위 %2$@, %3$@";
+"recommendation.priority.a11y" = "우선순위 %@";
+"recommendation.run.a11y" = "%@ 실행";
+"recommendation.detail.priority" = "우선순위";
+"recommendation.detail.description" = "설명";
+"recommendation.detail.improvement" = "예상 개선 효과";
+"recommendation.detail.action" = "작업";
+"recommendation.action.freeUpRam" = "시스템 메모리 확보 (관리자 권한 필요)";
+"recommendation.action.flushDnsCache" = "DNS 리졸버 캐시 지우기";
+"recommendation.action.maintenanceDaily" = "일일 유지 관리 스크립트 실행 (관리자 권한 필요)";
+"recommendation.action.maintenanceWeekly" = "주간 유지 관리 스크립트 실행 (관리자 권한 필요)";
+"recommendation.action.maintenanceMonthly" = "월간 유지 관리 스크립트 실행 (관리자 권한 필요)";
+"recommendation.action.reindexSpotlight" = "Spotlight 검색 인덱스 재구성 (관리자 권한 필요)";
+"recommendation.action.speedUpMail" = "Mail.app 봉투 인덱스 재구성";
+"recommendation.action.repairDiskPermissions" = "디스크 볼륨 검증 및 복구";
+"recommendation.action.thinTimeMachineSnapshots" = "오래된 로컬 Time Machine 스냅샷 제거 (관리자 권한 필요)";
+"recommendation.action.rebuildLaunchServices" = "앱 Launch Services 데이터베이스 재구성";
+"battery.timeRemaining.hm" = "%1$d시간 %2$d분 남음";
+"battery.timeRemaining.m" = "%d분 남음";
+"battery.a11y.charging" = "충전 중, %d퍼센트";
+"battery.a11y.percent" = "배터리 %d퍼센트";
+
+// MARK: Shared components + app menu (i18n)
+"common.delete" = "삭제";
+"common.loading" = "불러오는 중";
+"common.scan" = "검사";
+"axis.status.good" = "양호";
+"axis.status.warning" = "주의";
+"axis.status.critical" = "심각";
+"axis.cleanup.trash" = "휴지통: %@";
+"axis.cleanup.browser" = "브라우저: %@";
+"axis.cleanup.mail" = "메일 첨부 파일 %d개";
+"axis.cleanup.mail.singular" = "메일 첨부 파일 %d개";
+"axis.cleanup.none" = "정크 없음";
+"axis.protection.scannedNoThreats" = "파일 %d개 검사 · 위협 없음";
+"axis.protection.scannedStatus" = "파일 %1$d개 검사 · %2$@";
+"axis.protection.protected" = "보호됨";
+"axis.protection.threats" = "위협 %d개";
+"axis.protection.threats.singular" = "위협 %d개";
+"axis.speed.optimal" = "시스템이 최적으로 작동 중";
+"axis.speed.recommendations" = "최적화 %d개 사용 가능";
+"axis.speed.recommendations.singular" = "최적화 %d개 사용 가능";
+"axis.files.duplicates" = "중복 그룹 %d개";
+"axis.files.duplicates.singular" = "중복 그룹 %d개";
+"axis.files.large" = "대용량 파일 %d개";
+"axis.files.large.singular" = "대용량 파일 %d개";
+"axis.files.similar" = "유사 이미지 그룹 %d개";
+"axis.files.similar.singular" = "유사 이미지 그룹 %d개";
+"axis.files.none" = "불필요한 항목 없음";
+"axis.files.clean" = "깨끗함";
+"axis.a11y" = "%1$@: %2$@. %3$@. 상태: %4$@";
+"cleanupResult.title.default" = "정리 완료";
+"cleanupResult.title.partial" = "일부 항목만 정리됨";
+"cleanupResult.title.none" = "정리하지 못했습니다";
+"cleanupResult.stat.filesRemoved" = "삭제한 항목";
+"cleanupResult.stat.itemsMovedToTrash" = "휴지통으로 이동한 항목";
+"cleanupResult.title.preview" = "정리 미리보기";
+"cleanupResult.stat.wouldRemove" = "제거 예정";
+"cleanupResult.stat.dataWouldRemove" = "제거 예정 데이터";
+"cleanupResult.stat.wouldTrash" = "휴지통으로 이동 예정";
+"cleanupResult.stat.previewNote" = "미리보기 전용 — 파일을 제거하지 않았으며 용량을 측정하지 않았습니다.";
+"cleanupResult.stat.spaceFreed" = "확보된 공간";
+"cleanupResult.stat.logicalRemoved" = "삭제한 항목 크기";
+"cleanupResult.stat.availableCapacity" = "사용 가능 용량 변화";
+"cleanupResult.stat.capacityUnavailable" = "사용 가능 용량을 측정할 수 없음";
+"cleanupResult.stat.readyToReclaim" = "휴지통으로 이동한 파일 크기";
+"cleanupResult.stat.confirmedTrashMoves" = "확인된 휴지통 이동";
+"cleanupResult.stat.confirmedTrashSize" = "확인된 휴지통 파일 크기";
+"cleanupResult.stat.apfsNote" = "macOS가 스냅숏을 보관하거나 나중에 다시 계산하므로, 늘어나는 여유 공간은 이 크기와 다를 수 있습니다.";
+"cleanupResult.logicalRemoved" = "삭제한 항목 크기";
+"cleanupResult.stat.duration" = "소요 시간";
+"cleanupResult.reclaimed" = "확보한 공간";
+"cleanupResult.reclaimedPercent" = "감지된 정크의 %d%%";
+"cleanupResult.reclaimed.a11y" = "감지된 정크의 %d퍼센트 확보";
+"cleanupResult.errors" = "오류 %d개 발생";
+"cleanupResult.errors.singular" = "오류 %d개 발생";
+"cleanupResult.errors.a11y" = "정리 중 오류 %d개 발생";
+"cleanupResult.a11y.filesRemoved" = "파일 %d개 제거됨";
+"cleanupResult.a11y.in" = "소요 %@";
+"cleanupResult.a11y.errors" = "오류 %d개";
+"errorState.a11y" = "오류: %@";
+"categoryBadge.a11y" = "범주: %@";
+"severityBadge.a11y" = "심각도: %@";
+"sizeLabel.a11y" = "저장 공간 %1$@ %2$@";
+"toast.info" = "정보";
+"toast.success" = "성공";
+"toast.error" = "오류";
+"progressRing.progress" = "진행 표시기";
+"progressRing.loading" = "로딩 표시기";
+"progressRing.percent" = "%d퍼센트";
+"progressRing.inProgress" = "진행 중";
+"loading.a11y" = "%1$@. %2$d퍼센트 완료.";
+"scoreGauge.a11yLabel" = "%@ 점수";
+"scoreGauge.a11yValue" = "100점 중 %1$d점, %2$@";
+"undo.button" = "실행 취소";
+"undo.a11y" = "%@ 실행 취소";
+"scanFlow.confirm.title" = "항목 %d개를 정리하시겠습니까?";
+"scanFlow.confirm.title.singular" = "항목 %d개를 정리하시겠습니까?";
+"scanFlow.confirm.message" = "선택한 파일을 영구적으로 제거합니다. 이 작업은 되돌릴 수 없습니다.";
+"scanFlow.review.accessRemoved" = "폴더 접근 권한이 해제되었습니다. 계속하려면 폴더를 다시 선택하세요.";
+"scanFlow.review.rescanAfterAccessChange" = "폴더 접근 권한이 변경되었습니다. 파일을 선택하기 전에 다시 검사하세요.";
+
+"scanFlow.scan.cancelled.title" = "검사가 취소되었습니다";
+"scanFlow.scan.cancelled.detail" = "파일은 변경되지 않았습니다. 파일을 확인하려면 다시 검사하세요.";
+
+"scanFlow.status.idle" = "정리할 항목을 찾으려면 시스템을 검사하세요";
+"scanFlow.status.scanning" = "검사 중…";
+"scanFlow.status.reviewing" = "결과를 검토하고 정리할 항목을 선택하세요";
+"scanFlow.status.cleaning" = "선택한 항목 정리 중…";
+"scanFlow.status.completed" = "항목 %2$d개를 제거하여 %1$@ 확보";
+"scanFlow.status.completed.singular" = "항목 %2$d개를 제거하여 %1$@ 확보";
+"scanFlow.status.completed.trash" = "항목 %2$d개를 휴지통으로 이동 · 파일 크기: %1$@";
+"scanFlow.status.completed.trash.singular" = "항목 %2$d개를 휴지통으로 이동 · 파일 크기: %1$@";
+"cleanupResult.remaining.someMoved" = "이미 이동한 파일은 휴지통에 있습니다. 다시 검사하여 남은 항목을 검토하세요. 추가 파일은 자동으로 이동되지 않습니다.";
+"cleanupResult.remaining.insufficientSpace" = "저장 공간이 부족해 일부 항목을 휴지통으로 옮기지 못했습니다. 공간을 확보한 뒤 다시 검사해 주세요.";
+"cleanupResult.remaining.noneMoved" = "휴지통으로 이동한 파일이 없습니다. 다시 검사하여 남은 항목을 검토하세요. 추가 파일은 자동으로 이동되지 않습니다.";
+"scanFlow.status.done" = "정리 완료";
+"scanFlow.analyzing" = "시스템 분석 중…";
+"scanFlow.cleanCount" = "항목 %d개 정리";
+"scanFlow.cleanCount.singular" = "항목 %d개 정리";
+"scanFlow.cleaningUp" = "정리 중…";
+"menu.aboutEmeraldCore" = "Emerald Core에 관하여";
+"settings.section.language" = "언어";
+"settings.language.title" = "앱 언어";
+"settings.language.system" = "시스템 기본값";
+"settings.language.footnote" = "기본적으로 Emerald Core는 macOS 언어를 따릅니다. 언어를 선택하면 이 앱에만 적용됩니다.";
+"settings.language.relaunch.title" = "재시작 필요";
+"settings.language.relaunch.message" = "언어 변경은 Emerald Core를 재시작한 후 적용됩니다.";
+"settings.language.relaunch.now" = "지금 재시작";
+"settings.language.relaunch.later" = "나중에";
+"about.tagline" = "Rust로 구동되는 초고속 Mac 클린업.";
+"about.copyright" = "© 2026 Blueberry Bee";
+"about.version" = "버전 %@ (베타)";
+"about.license" = "MIT 라이선스";
+"about.notices" = "오픈소스 고지";
+"menu.checkForUpdates" = "업데이트 확인…";
+"This action isn’t available in this version of Emerald Core." = "이 버전의 Emerald Core에서는 이 작업을 사용할 수 없습니다.";
+"This feature isn’t available in this version of Emerald Core." = "이 버전의 Emerald Core에서는 이 기능을 사용할 수 없습니다.";
+"menu.togglePopover" = "메뉴 막대 팝오버 전환";
+
+// MARK: i18n cleanup — missed context menus / titles
+"common.moveToTrash" = "휴지통으로 이동";
+"common.ok" = "확인";
+"common.removeFromQueue" = "대기열에서 제거";
+"recommendation.copyDetails" = "세부 정보 복사";
+"speed.info.title" = "확인 항목";
+"maintenance.info.title" = "시스템 유지 관리";
+"startup.title" = "시작 항목";
+"startup.about.title" = "시작 항목 정보";
+"duplicates.keepBadge" = "유지";
+
+"scan.status.ready" = "검사 준비됨";
+"scan.primary.hint" = "검사를 시작합니다. 변경 사항을 적용하기 전에 결과를 검토할 수 있습니다.";
+
+"deletionMode.selector.label" = "삭제 방법";
+"deletionMode.permanent.title" = "영구 삭제";
+"deletionMode.trash.title" = "휴지통으로 이동";
+"deletionMode.secure.title" = "보안 삭제";
+"deletionMode.quarantine.title" = "격리";
+"deletionMode.platformManaged.title" = "시스템 정리";
+"deletionMode.transform.title" = "변환";
+"deletionMode.permanent.warning" = "휴지통을 거치지 않으며 실행 취소할 수 없습니다.";
+"deletionMode.trash.warning" = "휴지통을 비울 때까지 공간이 확보되지 않습니다.";
+"deletionMode.rescanRequired" = "정리 미리보기가 더 이상 유효하지 않습니다. 파일을 삭제하기 전에 다시 스캔하세요.";
+
+// MARK: Review rows and results
+"applications.feedback.uninstallIncomplete" = "%@이(가) 제거되지 않았습니다. 항목별 결과를 확인하고 다시 시도하세요.";
+"uninstaller.error.uninstallIncomplete" = "%@이(가) 제거되지 않았습니다. 다시 시도하기 전에 결과를 확인하세요.";
+"updater.officialHandoff.appStore" = "App Store에서 업데이트";
+"updater.officialHandoff.appManaged" = "이 앱에서 관리하는 업데이트";
+"updater.useInAppUpdate" = "앱 내 업데이트 사용";
+"updater.refreshRequired" = "계속하려면 업데이트를 새로 확인하세요.";
+
+/* 저장 공간 작업 영역 */
+"storage.title" = "저장 공간";
+"storage.chooseFolder" = "폴더 선택";
+"storage.subtitle" = "공간 사용량을 확인하고 카테고리를 비교한 후 검토할 항목을 선택하세요.";
+"storage.workspace" = "맵과 목록을 함께";
+"storage.workspace.detail" = "동일한 결과를 시각적으로도 정밀하게도 살펴보세요.";
+"storage.review" = "휴지통으로 보내기 전에 검토";
+"storage.review.detail" = "어떤 항목도 자동으로 선택되지 않습니다.";
+"storage.workspace.scope.title" = "검사 범위";
+"storage.workspace.scope.selectedFolder.title" = "선택한 폴더";
+"storage.workspace.scope.selectedFolder.none" = "선택한 폴더 없음";
+"storage.workspace.scope.inventory.title" = "폴더 인벤토리";
+"storage.workspace.scope.inventory.detail" = "선택한 폴더 안의 파일, 폴더, 카테고리와 크기를 집계합니다.";
+"storage.workspace.scope.workspace.title" = "맵과 목록 보기";
+"storage.workspace.scope.workspace.detail" = "같은 검사 결과를 시각적으로도, 세부 목록으로도 살펴봅니다.";
+"storage.workspace.safety.title" = "계속하기 전에";
+"storage.workspace.safety.scan.title" = "읽기만 함";
+"storage.workspace.safety.scan.detail" = "검사는 메타데이터만 읽으며 파일을 변경하지 않습니다.";
+"storage.workspace.safety.selection.title" = "모든 항목을 직접 선택";
+"storage.workspace.safety.selection.detail" = "결과는 선택 0개로 시작하며 보호된 항목은 선택할 수 없습니다.";
+"storage.workspace.safety.trash.title" = "되돌릴 수 있습니다";
+"storage.workspace.safety.trash.detail" = "확인한 항목은 복구할 수 있도록 휴지통으로 이동합니다.";
+"storage.workspace.workflow.title" = "폴더 선택부터 정리까지";
+"storage.workspace.workflow.choose.title" = "폴더 선택";
+"storage.workspace.workflow.choose.detail" = "표준 macOS 폴더 선택기로 언제든 철회할 수 있는 접근 권한을 부여합니다.";
+"storage.workspace.workflow.explore.title" = "저장 공간 탐색";
+"storage.workspace.workflow.explore.detail" = "카테고리를 비교하고 맵과 목록에서 폴더를 단계별로 살펴봅니다.";
+"storage.workspace.workflow.review.title" = "검토 후 휴지통으로 이동";
+"storage.workspace.workflow.review.detail" = "정확한 선택 항목을 검토한 뒤 휴지통 이동을 확인합니다.";
+"storage.workspace.status.ready" = "검사 준비 완료";
+"storage.workspace.status.chooseFolder" = "폴더를 선택하세요";
+"storage.workspace.status.stale" = "폴더를 다시 선택하세요";
+"storage.workspace.status.stale.detail" = "이 폴더의 허용이 만료되었습니다. 다시 고르세요.";
+"storage.workspace.status.denied" = "폴더 접근 권한 필요";
+"storage.workspace.status.denied.detail" = "폴더 접근 권한이 허용되지 않았습니다.";
+"storage.workspace.status.unavailable" = "폴더 접근 불가";
+"storage.workspace.status.unavailable.detail" = "Emerald Core가 폴더 접근 권한을 복원하지 못했습니다.";
+"storage.workspace.folderPicker.title" = "검사 위치";
+"storage.workspace.folderPicker.detail" = "허용한 폴더를 고르거나 다른 폴더를 추가하세요.";
+"storage.scanning" = "%@ 스캔 중…";
+"storage.progress.reviewed" = "%llu개 검토됨";
+"storage.total" = "전체";
+"storage.items" = "항목";
+"storage.files" = "파일";
+"storage.folders" = "폴더";
+"storage.count.folders" = "폴더 %llu개";
+"storage.category.all" = "전체";
+"storage.category.applications" = "응용 프로그램";
+"storage.category.photos" = "사진";
+"storage.category.audio" = "오디오";
+"storage.category.video" = "비디오";
+"storage.category.documents" = "문서";
+"storage.category.archives" = "압축 파일";
+"storage.category.developer" = "개발자";
+"storage.category.other" = "기타";
+"storage.action.quickLook" = "훑어보기";
+"storage.action.reveal" = "Finder에서 보기";
+"storage.action.exclude" = "제외";
+"storage.action.completed" = "%@ 열림";
+"storage.action.unavailable" = "작업을 사용할 수 없음";
+"storage.action.permission" = "폴더 접근 권한을 더 이상 사용할 수 없음";
+"storage.action.changed" = "항목이 변경됨";
+"storage.action.missing" = "항목을 사용할 수 없음";
+"storage.action.unsupported" = "지원되지 않는 항목 유형";
+"storage.action.rejected" = "macOS에서 항목을 열 수 없음";
+"storage.select" = "선택";
+"storage.deselect" = "선택 해제";
+"storage.protected.reason" = "저장 공간 안전 정책으로 보호됨";
+"storage.count.filesShort" = "파일 %@개";
+"storage.count.foldersShort" = "폴더 %@개";
+"storage.protected.short" = "보호됨";
+"storage.category.caches" = "캐시·로그";
+"storage.category.appData" = "앱 데이터";
+"storage.entry.accessibility.label" = "%1$@, %2$@, 카테고리 %3$@";
+"storage.entry.accessibility.selected" = "선택됨";
+"storage.entry.accessibility.notSelected" = "선택되지 않음";
+"storage.entry.accessibility.protected" = "보호됨: %@";
+"storage.entry.accessibility.protectedHint" = "보호되어 사용할 수 없습니다. %@.";
+"storage.entry.accessibility.fileHint" = "선택 컨트롤로 선택하거나 해제할 수 있습니다. 작업: 훑어보기, Finder에서 보기, 제외.";
+"storage.entry.accessibility.folderHint" = "폴더를 열려면 누르십시오. 선택 컨트롤로 선택하거나 해제할 수 있습니다. 작업: Finder에서 보기, 제외.";
+"storage.reviewAndTrash" = "검토 후 휴지통으로 이동";
+"storage.selection.count" = "%lld개 선택됨";
+"storage.review.title" = "선택한 항목 검토";
+"storage.review.summary" = "%lld개 항목 · %@";
+"storage.review.summary.singular" = "1개 항목 · %@";
+"storage.review.recovery" = "항목은 휴지통으로 이동되며 복원할 수 있습니다.";
+"storage.moveToTrash" = "휴지통으로 이동";
+"storage.coverage.cancelled" = "스캔이 취소됨 — 확인된 결과를 표시합니다";
+"storage.coverage.partial" = "일부 위치를 검토할 수 없습니다";
+"storage.coverage.unsupported" = "전체 범위를 검토할 수 없습니다";
+"storage.coverage.incomplete" = "검토 범위가 완전하지 않습니다";
+"storage.coverage.reviewed" = "%llu개 검토됨";
+"storage.coverage.unavailable" = "%llu개 사용 불가";
+"storage.coverage.skipped" = "%llu개 건너뜀";
+"storage.cleanup.completed" = "휴지통으로 이동됨";
+"storage.cleanup.incomplete" = "일부 항목이 이동되지 않았습니다";
+"storage.cleanup.summary" = "%llu개 항목 · %@";
+"storage.cleanup.summary.singular" = "1개 항목 · %@";
+"storage.cleanup.recovery" = "이 항목은 휴지통에서 복원할 수 있습니다.";
+"storage.cleanup.item.moved" = "휴지통으로 이동됨";
+"storage.cleanup.item.failed" = "이동되지 않음";
+"storage.cleanup.item.changed" = "항목이 변경됨";
+"storage.cleanup.item.notAttempted" = "시도하지 않음";
+"storage.exclude" = "제외";
+"storage.exclude.confirm.title" = "이 항목을 제외할까요?";
+"storage.exclude.confirm.message" = "이후 저장 공간 스캔에서 %@을(를) 제외할까요?";
+"storage.exclude.completed" = "%@ 제외됨";
+"storage.exclusions.title" = "제외된 항목";
+"storage.exclusions.empty" = "제외된 항목 없음";
+"storage.exclusions.revoke" = "다시 포함";
+"storage.exclusions.revoked" = "%@ 다시 포함됨";
+"storage.exclusions.failed" = "제외 설정을 변경할 수 없습니다";
+
+/* 악성 파일 검사 작업 공간 */
+"malware.workspace.subtitle" = "선택한 폴더만 검사하고 모든 탐지 항목을 검토한 뒤 선택한 항목을 격리합니다.";
+"malware.workspace.scope.title" = "검사 범위";
+"malware.workspace.scope.selectedFolder.title" = "선택한 폴더";
+"malware.workspace.scope.selectedFolder.none" = "시작하려면 폴더를 선택하십시오";
+"malware.workspace.scope.onDemand.title" = "요청 시 검사";
+"malware.workspace.scope.onDemand.detail" = "직접 시작할 때만 실행됩니다. 백그라운드 감시는 활성화되지 않습니다.";
+"malware.workspace.scope.depth.title" = "검사 수준";
+"malware.workspace.safety.title" = "보호 제어";
+"malware.workspace.safety.selection.title" = "자동 선택 안 함";
+"malware.workspace.safety.selection.detail" = "탐지된 개인 파일은 검토하기 전까지 선택되지 않습니다.";
+"malware.workspace.safety.quarantine.title" = "격리만 수행";
+"malware.workspace.safety.quarantine.detail" = "확인한 항목은 격리 저장소로 이동하며 이 흐름에서는 영구 삭제하지 않습니다.";
+"malware.workspace.workflow.title" = "검사부터 보호까지";
+"malware.workspace.workflow.choose.title" = "폴더 선택";
+"malware.workspace.workflow.choose.detail" = "표준 macOS 폴더 선택기로 언제든 취소 가능한 접근 권한을 부여합니다.";
+"malware.workspace.workflow.review.title" = "탐지 항목 검토";
+"malware.workspace.workflow.review.detail" = "검사 범위를 확인하고 처리할 항목만 정확히 선택합니다.";
+"malware.workspace.workflow.quarantine.title" = "격리 확인";
+"malware.workspace.workflow.quarantine.detail" = "선택한 탐지 항목을 별도의 확인 단계에서 승인합니다.";
+"malware.workspace.definitions.checking" = "정의 확인 중";
+"malware.workspace.status.ready" = "검사 준비됨";
+"malware.workspace.status.unavailable" = "정의를 사용할 수 없음";
+"malware.workspace.status.failed" = "상태 확인 실패";
+"malware.workspace.definitions.checking.detail" = "위협 정의를 사용할 수 있는지 확인하고 있습니다.";
+"malware.workspace.definitions.builtin" = "내장 정의 사용 중 · 규칙 %@개";
+"malware.workspace.definitions.feed" = "서명된 정의 사용 중 · 버전 %1$@ · 규칙 %2$@개";
+"malware.workspace.definitions.feed.noVersion" = "서명된 정의 사용 중 · 규칙 %@개";
+"malware.workspace.definitions.builtin.title" = "내장 정의 사용 중";
+"malware.workspace.definitions.feed.title" = "서명된 정의 사용 중";
+"malware.workspace.definitions.fallback.title" = "내장 정의로 검사 가능";
+"malware.workspace.definitions.fallback.expired" = "설치된 정의가 만료되어 내장 정의로 검사합니다.";
+"malware.workspace.definitions.fallback.disabled" = "배포자가 설치된 정의를 중지해 내장 정의로 검사합니다.";
+"malware.workspace.definitions.inconsistent.title" = "정의 상태가 일치하지 않음";
+"malware.workspace.definitions.inconsistent.detail" = "정의 상태를 확인할 수 없습니다. 검사 전에 다시 확인하십시오.";
+"malware.workspace.definitions.updates.unsupported.title" = "온라인 업데이트 미제공";
+"malware.workspace.definitions.updates.unsupported.detail" = "이 버전에서는 온라인 탐지 정의 업데이트를 제공하지 않습니다.";
+"malware.workspace.definitions.updates.offline" = "마지막 정의 업데이트 시도에서 서버에 연결하지 못했습니다.";
+"malware.workspace.definitions.updates.rejected" = "마지막 정의 업데이트가 거부되어 적용되지 않았습니다.";
+"malware.workspace.definitions.unavailable.detail" = "사용 가능한 위협 정의가 없습니다. 검사 전에 다시 시도하십시오.";
+"malware.workspace.definitions.failed.detail" = "정의 상태를 확인하지 못했습니다. 검사 전에 다시 시도하십시오.";
+"malware.workspace.action.retryDefinitions" = "정의 상태 다시 확인";
+"malware.workspace.action.chooseFolder" = "폴더 선택 후 검사";
+
+/* App Store 성능 작업공간 */
+"performance.title" = "성능";
+"performance.subtitle" = "CPU, 메모리, 스왑 및 리소스 사용 앱을 실시간으로 확인합니다";
+"performance.refresh" = "새로 고침";
+"performance.readOnly.title" = "Mac의 리소스 사용 현황 확인";
+"performance.readOnly.detail" = "메모리 강제 정리, DNS 플러시, 앱 종료 없이 리소스 사용량만 모니터링합니다.";
+"performance.readOnly.badge" = "모니터링 전용";
+"performance.tab.overview" = "개요";
+"performance.tab.consumers" = "사용 앱";
+"performance.tab.loginItems" = "로그인 항목";
+"performance.loading" = "현재 성능을 확인하는 중…";
+"performance.error.title" = "성능 데이터를 사용할 수 없음";
+"performance.result.normal" = "메모리 압력이 정상입니다";
+"performance.result.warning" = "메모리가 부족해지고 있습니다";
+"performance.result.critical" = "메모리가 매우 부족합니다";
+"performance.result.noReading" = "macOS가 메모리 압력을 알려주지 않았습니다";
+"performance.result.seeConsumers" = "메모리 사용 앱 보기";
+"performance.error.system" = "일부 실시간 시스템 지표를 읽지 못했습니다. 새로 고침해 주세요.";
+"performance.metric.cpu" = "CPU";
+"performance.metric.cpu.detail" = "논리 코어 %u개";
+"performance.metric.memory" = "메모리";
+"performance.metric.memory.detail" = "전체 %@";
+"performance.metric.swap" = "스왑";
+"performance.metric.swap.detail" = "용량 %@";
+"performance.metric.uptime" = "가동 시간";
+"performance.metric.uptime.detail" = "마지막 재시동 이후";
+"performance.metric.uptime.value" = "%1$llu일 %2$llu시간";
+"performance.pressure.title" = "메모리 압력";
+"performance.pressure.detail" = "검증된 공개 메모리 압력 소스가 아직 연결되지 않아 상태를 추정하지 않습니다.";
+"performance.status.unavailable" = "아직 사용할 수 없음";
+"performance.storage.title" = "사용 가능한 저장 공간";
+"performance.storage.detail" = "용량만 표시합니다. 디스크 상태, SMART, 온도는 제공한다고 표시하지 않습니다.";
+"performance.safety.title" = "안전 우선 설계";
+"performance.safety.status" = "관찰 전용";
+"performance.safety.detail" = "프로세스 종료나 권한이 필요한 유지 관리 작업을 노출하지 않습니다.";
+"performance.consumers.title" = "리소스 사용 앱";
+"performance.consumers.detail" = "현재 CPU와 메모리를 가장 많이 사용하는 내 프로세스입니다. 메모리는 상주 메모리이며 시스템 프로세스는 포함되지 않습니다.";
+"performance.consumers.cpu" = "CPU 사용량 상위";
+"performance.consumers.memory" = "메모리 사용량 상위";
+"performance.consumers.empty" = "프로세스 정보를 사용할 수 없음";
+"performance.process.commandLine" = "명령줄 프로그램";
+"performance.consumers.empty.detail" = "Emerald Core가 실행 중인 프로세스의 CPU 및 메모리 사용량을 읽지 못했습니다.";
+"performance.loginItems.title" = "로그인 시 실행 항목 관리";
+"performance.loginItems.detail" = "로그인 및 백그라운드 항목은 macOS가 관리합니다. 모든 변경을 확인하고 되돌릴 수 있도록 공식 시스템 설정 화면을 엽니다.";
+"performance.loginItems.open" = "로그인 항목 설정 열기";
+"performance.loginItems.review.title" = "변경 전 확인 사항";
+"performance.loginItems.step1.title" = "로그인 시 열기 확인";
+"performance.loginItems.step1.detail" = "로그인 직후 사용하는 앱만 유지하세요.";
+"performance.loginItems.step2.title" = "백그라운드 접근 검토";
+"performance.loginItems.step2.detail" = "알고 있으며 항상 실행할 필요가 없는 서비스만 끄세요.";
+"performance.loginItems.step3.title" = "필요한 경우에만 재시동";
+"performance.loginItems.step3.detail" = "대부분의 변경은 재시동 없이 적용됩니다. 기능이 멈추면 해당 앱을 다시 여세요.";
+
+/* App Store Menu Bar — consent-first read-only monitor */
+"settings.general.showMenuBar.description" = "동의한 경우에만 읽기 전용 모니터를 표시합니다. 패널이 열려 있을 때만 지표를 갱신하며, 이 설정을 끄거나 Emerald Core를 종료하면 중지됩니다.";
+"menubar.monitoring.whileOpen" = "이 패널이 열려 있을 때만 업데이트";
+"menubar.monitoring.live" = "실시간";
+"menubar.monitoring.paused" = "일시 정지";
+"menubar.settings" = "설정";
+"menubar.row.network" = "네트워크";
+"menubar.value.unavailable" = "사용할 수 없음";
+"menubar.network.disconnected" = "연결 안 됨";
+"menubar.network.wifi" = "연결됨 · Wi-Fi";
+"menubar.network.ethernet" = "연결됨 · 이더넷";
+"menubar.network.cellular" = "연결됨 · 셀룰러";
+"menubar.network.connected" = "연결됨";
+"menubar.recommendations.title" = "권장 사항";
+"menubar.recommendation.memory.title" = "메모리 사용량이 높습니다";
+"menubar.recommendation.memory.detail" = "Performance에서 상위 사용 앱을 확인하세요. Emerald Core는 메모리를 강제로 비우지 않습니다.";
+"menubar.recommendation.storage.title" = "저장 공간이 거의 찼습니다";
+"menubar.recommendation.storage.detail" = "휴지통으로 옮길 항목을 결정하기 전에 Storage에서 큰 파일을 검토하세요.";
+"menubar.recommendation.network.title" = "Mac이 오프라인입니다";
+"menubar.recommendation.network.detail" = "시스템 설정에서 Wi-Fi 또는 이더넷을 확인하세요.";
+
+/* Trash notes and the Applications inventory */
+"cleanupResult.trashDetail" = "휴지통을 비워야 공간이 늘어납니다.";
+"review.trashNote" = "파일을 휴지통으로 옮겨도 디스크 공간이 즉시 확보되지는 않습니다.";
+"applications.inventory.refresh" = "새로 고침";
+"applications.inventory.partial.title" = "일부 앱 정보를 사용할 수 없습니다";
+"applications.inventory.partial.detail" = "앱 목록은 사용할 수 있지만 사용 정보가 완전하지 않습니다.";
+"applications.inventory.coverage.partial" = "일부 Applications 폴더나 앱 정보를 읽지 못했습니다. 확인된 앱만 표시하며, 목록에 없다고 앱이 제거된 것은 아닙니다.";
+"applications.inventory.changed.title" = "앱 목록이 변경되었습니다";
+"applications.inventory.changed.detail" = "목록을 만든 뒤 앱이 이동되거나 교체되었습니다. 계속하기 전에 새로 고치세요.";
+"applications.inventory.failed.title" = "앱을 불러올 수 없습니다";
+"applications.inventory.failed.detail" = "접근 권한을 확인한 뒤 목록을 새로 고치세요.";
+"applications.feedback.inventoryChanged" = "이 앱이 변경되었습니다. 목록을 새로 고친 뒤 다시 시도하세요.";
+"applications.feedback.finderUnavailable" = "Finder에서 이 앱을 표시할 수 없습니다. 새로 고친 뒤 다시 시도하세요.";
+"applications.feedback.revealed" = "Finder에서 %@을(를) 열었습니다.";
+"applications.feedback.appStoreUnavailable" = "App Store를 열 수 없습니다. 다시 시도하세요.";
+"applications.running" = "실행 중";
+"applications.leftovers.sharedProtected" = "공유 항목 %d개 · 보호됨";
+"common.cancel" = "취소";
+"storage.logicalSize" = "크기";
+"storage.scope.logical" = "표시된 크기는 파일 자체의 크기입니다. 디스크에서 실제로 차지하는 공간이나 옮긴 뒤 늘어나는 공간과는 다를 수 있습니다.";
+"storage.folder.open" = "폴더 열기: %@";
+"storage.breadcrumb.current" = "현재 폴더";
+"storage.coverage.label" = "검사 범위: %@";
+"scanFlow.cleaning.waitForResult" = "확인한 작업은 시작 후 중단할 수 없습니다. 결과가 나올 때까지 기다려 주세요.";
+"scanFlow.cleaning.resultUnavailable" = "정리 결과를 확인하지 못했습니다. 일부 파일이 이동했을 수 있습니다. 파일을 변경하기 전에 다시 검사해 주세요.";
+// Cooperative System Junk cleanup receipt.
+"scanFlow.cleaning.stop" = "중지";
+"scanFlow.cleaning.stopping" = "중지 중…";
+"scanFlow.cleaning.stopping.detail" = "현재 파일 처리를 마치고 확인된 결과를 기다리고 있습니다.";
+"cleanupResult.title.cancelled" = "정리 중지됨";
+"cleanupResult.title.recovery" = "정리 결과 확인 필요";
+"cleanupResult.stat.failed" = "실패";
+"cleanupResult.stat.notAttempted" = "시도하지 않음";
+"cleanupResult.recovery.detail" = "확인된 이동만 표시됩니다. 추가 파일이 이동되었을 수 있으며 실패 및 미시도 개수는 알 수 없습니다. 변경하기 전에 다시 스캔하세요.";
+"systemJunk.idle.description" = "선택한 Library 폴더에서 검토 가능한 캐시와 로그를 확인합니다.";
+"systemJunk.idle.details" = "상세 정보";
+"malware.quarantine.title" = "격리 항목";
+"malware.quarantine.restoring" = "복원 중…";
+"malware.quarantine.refreshing" = "목록 새로 고치는 중…";
+"malware.quarantine.restore" = "복원";
+"malware.quarantine.restoreAndIgnore" = "복원 및 무시";
+"malware.quarantine.refresh" = "목록 새로 고침";
+"malware.quarantine.inventoryError" = "격리 목록을 새로 고칠 수 없습니다.";
+"malware.quarantine.completed.restore" = "원래 위치로 복원됨";
+"malware.quarantine.completed.restoreAndIgnore" = "원래 위치로 복원하고 무시 목록에 추가함";
+"malware.quarantine.partial.ignoreUnsupported" = "파일은 복원되었지만 이 항목은 무시 목록에 추가할 수 없습니다.";
+"malware.quarantine.partial.ignoreStateUnavailable" = "파일은 복원되었지만 무시 목록을 업데이트할 수 없습니다.";
+"malware.quarantine.partial.metadataRetained" = "파일은 복원되었지만 일부 격리 메타데이터를 제거할 수 없습니다.";
+"malware.quarantine.rejected.unavailable" = "이 격리 항목은 더 이상 사용할 수 없습니다.";
+"malware.quarantine.rejected.identity" = "격리 항목이 변경되어 안전하게 복원할 수 없습니다.";
+"malware.quarantine.rejected.destination" = "원래 위치에서 복원을 완료할 수 없습니다.";
+"malware.quarantine.rejected.generic" = "복원 요청이 완료되지 않았습니다.";
+"malware.quarantine.outcomeUnknown" = "복원 결과를 확인할 수 없습니다. 다른 작업 전에 목록을 새로 고치세요.";
+
+/* Protection scan cancellation and incomplete coverage */
+"malware.scan.stopping" = "검사 중지 중…";
+"malware.scan.cancelled" = "검사 취소됨";
+"malware.scan.unsupported" = "지원하지 않는 검사";
+"malware.scan.incomplete" = "검사 미완료";
+"malware.scan.incomplete.detail" = "이 폴더의 검사가 완료되지 않았습니다. 검사 범위와 제한 사항을 확인한 뒤 다시 검사하세요.";
+"malware.scan.cancelled.detail" = "검사를 취소했습니다. 파일은 변경되지 않았습니다. 준비되면 다시 검사할 수 있습니다.";
+// Large & Old Files: editable result criteria
+"largeOldFiles.criteria.apply" = "적용 후 다시 검사";
+"largeOldFiles.criteria.pending" = "아직 적용되지 않았습니다. 아래는 이전 기준으로 검사한 결과입니다.";
+"largeOldFiles.criteria.invalid" = "정수로 입력하세요: 크기 %1$@~%2$@, 마지막 접근 후 기간 7~730일.";
+"largeOldFiles.criteria.lastAccess" = "마지막 접근 후 최소 기간";
+"largeOldFiles.criteria.applied" = "검사에 사용한 기준: %@";
+"largeOldFiles.criteria.ageValue" = "%.0f일";
+
+// Storage shared-file logical accounting
+"storage.sharedFiles" = "공유 파일";
+"storage.sharedContribution" = "전체 합계에 반영: %@";
+"storage.sharedExplanation" = "공유 파일은 전체 합계에서 한 번만 계산합니다. 폴더 크기에는 공유 파일이 포함되며, 지도 면적은 전체 합계에 반영된 크기를 나타냅니다. 모든 경로는 목록에서 확인하세요.";
+/* Similar Images: explicit keeper review */
+"similarImages.keeper.choose" = "이 사진 보관";
+"similarImages.keeper.highestResolution" = "그룹에서 픽셀 수가 가장 많음";
+"similarImages.keeper.largerSameResolution" = "해상도가 같으며 파일 크기가 더 큼";
+"similarImages.keeper.tiedNeedsComparison" = "해상도와 크기가 같음 — 비교 후 선택하세요";
+"similarImages.keeper.chosenByUser" = "직접 선택한 사진";
+"similarImages.keeper.changing" = "보관할 사진을 변경하는 중…";
+"similarImages.keeper.changed" = "보관할 사진을 변경했습니다. 휴지통으로 옮길 사진을 다시 선택하세요.";
+"similarImages.keeper.failed" = "보관할 사진을 변경하지 못했습니다. 폴더 접근 권한을 확인하고 다시 스캔하세요.";
+"similarImages.keeper.caveat" = "추천은 픽셀 수와 파일 크기를 기준으로 하며, 원본 여부나 화질을 보장하지 않습니다.";
+/* Similar Images: explicit folder access recovery */
+"similarImages.access.required.title" = "폴더 접근 권한이 필요합니다";
+"similarImages.access.required.detail" = "유사 사진을 다시 검사하려면 폴더를 선택해 주세요.";
+"similarImages.access.chooseAgain" = "폴더 다시 선택";
+"similarImages.access.noDeletion" = "폴더를 선택해도 파일은 삭제되지 않습니다.";
+"similarImages.access.stale.title" = "폴더를 다시 선택해 주세요";
+"similarImages.access.stale.detail" = "저장된 접근 권한을 다시 확인해야 합니다.";
+"similarImages.access.unavailable.title" = "폴더에 접근할 수 없습니다";
+"similarImages.access.unavailable.detail" = "폴더와 저장 장치가 연결되어 있는지 확인한 뒤 다시 선택해 주세요.";
+/* Quarantine: insufficient disk space guidance */
+"protection.quarantine.insufficientSpace" = "저장 공간이 부족해 격리하지 못한 항목이 있습니다. 공간을 확보한 뒤 다시 검사해 주세요.";
+
+// Selected Mail Downloads review
+"mail.folders" = "폴더";
+"mail.intro" = "내려받은 첨부파일 사본만 검사합니다. 원본 메일과 메일함은 검사하지 않습니다.";
+"mail.scope.unscanned" = "시작하려면 사용자 Library 또는 Mail Downloads 폴더를 선택하세요.";
+"mail.ready" = "내려받은 사본 검토";
+"mail.safety" = "사본에 편집 내용이 있을 수 있으며, 원본 메일에서 복구할 수 있는지는 확인되지 않았습니다. 휴지통으로 옮기기 전에 Mail과 편집 앱을 닫으세요.";
+"mail.scanning" = "내려받은 사본 검사 중…";
+"mail.cleaning" = "검토한 사본을 휴지통으로 이동 중…";
+"mail.minimum" = "%@ MiB 이상";
+"mail.chooseAndScan" = "폴더 선택 후 검사";
+"mail.criteria" = "%@ MiB 이상 사본을 검사했습니다. 아래 날짜는 파일 수정일입니다.";
+"mail.empty" = "검사한 위치에서 조건에 맞는 사본을 찾지 못했습니다.";
+"mail.modified" = "수정일: %@";
+"mail.addFolder" = "Mail Downloads 폴더 추가…";
+"mail.folderHint" = "Library 바로 안에 있는 Mail Downloads 폴더를 선택하세요. 다른 Mail 폴더는 제외됩니다.";
+"mail.invalidFolder" = "“%1$@”은(는) 사용자 Library 폴더나 그 안의 Mail Downloads 폴더가 아닙니다. %2$@을(를) 선택하세요.";
+"mail.invalidDirectFolder" = "“%@”은(는) Mail Downloads 폴더가 아닙니다. Library 폴더 바로 안에 있는 Mail Downloads 폴더를 선택하세요.";
+"mail.location.pending" = "검사 안 함";
+"mail.location.scanned" = "검사함";
+"mail.location.missing" = "없음";
+"mail.location.unavailable" = "접근 불가";
+"mail.location.protected" = "macOS가 보호함 — 검토하지 않음";
+"mail.location.partial" = "일부 검사";
+"mail.location.cancelled" = "중단됨";
+/* Selected Mail failure presentation */
+"mail.error.changed" = "선택한 Mail 사본 폴더가 변경되었습니다. 폴더를 다시 선택하고 스캔하세요.";
+"mail.error.unavailable" = "선택한 Mail 사본 폴더를 사용할 수 없습니다. 접근 권한을 확인하고 다시 스캔하세요.";
+"mail.error.denied" = "이 Mail 사본 검토 결과를 사용할 수 없거나 접근이 거부되었습니다. 폴더를 선택하고 다시 스캔하세요.";
+"mail.error.scan" = "Mail 사본을 스캔하지 못했습니다. 폴더 접근 권한을 확인하고 다시 시도하세요.";
+"mail.error.cleanup" = "Mail 정리 결과를 확인할 수 없습니다. 확인된 이동만 표시되며 나머지 항목 수는 알 수 없습니다. 변경하기 전에 다시 스캔하세요.";
+"mail.error.partial" = "선택한 Mail 사본 중 일부를 휴지통으로 이동하지 못했습니다. 다시 시도하기 전에 스캔하세요.";
+"mail.error.cancelled" = "Mail 정리가 중지되었습니다. 확인된 이동만 표시됩니다.";
+/* 휴지통 접근 사전 확인 */
+"trashAccess.title" = "휴지통 접근 확인";
+"trashAccess.intro" = "현재 사용자의 휴지통 폴더를 선택하면 Emerald Core가 바로 아래 항목 수만 읽습니다. 어떤 항목도 제거하지 않습니다.";
+"trashAccess.permissionScope" = "전체 디스크 접근 권한은 휴지통에만 한정되지 않는 광범위한 macOS 권한입니다. 선택 사항이며 설정을 여는 것만으로 허용되지는 않습니다.";
+"trashAccess.notAvailable" = "접근 확인이 완료되어도 이 빌드에서는 파일 검토나 영구 삭제를 사용할 수 없습니다.";
+"trashAccess.action.settings" = "전체 디스크 접근 설정 열기";
+"trashAccess.action.choose" = "휴지통 선택 및 확인";
+"trashAccess.action.check" = "저장된 접근 다시 확인";
+"trashAccess.action.forget" = "저장된 접근 삭제";
+"trashAccess.panel.choose" = "휴지통 선택";
+"trashAccess.panel.message" = "현재 사용자의 휴지통 폴더를 선택하세요. 다른 폴더는 거부됩니다.";
+"trashAccess.status.idle.title" = "접근을 확인하지 않음";
+"trashAccess.status.idle.detail" = "‘휴지통 선택 및 확인’으로 현재 휴지통 폴더를 선택하세요. 전체 디스크 접근은 선택 사항이며 폴더 선택 권한을 대신하지 않습니다.";
+"trashAccess.status.checking.title" = "저장된 접근 확인 중";
+"trashAccess.status.checking.detail" = "저장된 휴지통 권한으로 바로 아래 항목 수를 읽고 있습니다…";
+"trashAccess.status.selecting.title" = "휴지통 선택 대기 중";
+"trashAccess.status.selecting.detail" = "시스템 선택창에서 현재 사용자의 정확한 휴지통 폴더를 선택하세요.";
+"trashAccess.status.readable.title" = "휴지통 접근 확인됨";
+"trashAccess.status.readable.detail" = "실제 폴더 읽기에 성공했습니다. 접근만 확인했으며 파일을 검토하거나 제거하지 않았습니다.";
+"trashAccess.status.needsSelection.title" = "휴지통을 다시 선택하세요";
+"trashAccess.status.needsSelection.detail" = "사용할 수 있는 저장된 권한이 없습니다. 휴지통 폴더를 선택하여 접근을 확인하세요.";
+"trashAccess.status.failed.title" = "휴지통 접근을 확인하지 못함";
+"trashAccess.status.failed.detail" = "macOS 권한을 확인하고 휴지통을 다시 선택한 뒤 재시도하세요. 읽기 실패가 휴지통이 비어 있다는 뜻은 아닙니다.";
+"trashAccess.status.cancelled.title" = "선택 취소됨";
+"trashAccess.status.cancelled.detail" = "읽거나 저장한 내용이 없습니다. 원할 때 다시 시도할 수 있습니다.";
+"trashAccess.status.settingsFailed.title" = "시스템 설정을 열지 못함";
+"trashAccess.status.settingsFailed.detail" = "시스템 설정을 직접 열고 개인정보 보호 및 보안 > 전체 디스크 접근으로 이동하세요. 설정을 여는 것만으로 접근이 허용되지는 않습니다.";
+"trashAccess.status.itemCount" = "바로 아래 항목 수: %d";
+
+/* Applications: 읽기 전용 관련 데이터 */
+"applications.related.title" = "관련 데이터";
+"applications.related.explanation" = "검사는 Library 폴더를 읽기만 합니다. 파일 이동에는 별도 검토와 확인이 필요합니다.";
+"applications.related.scan" = "관련 파일 검사";
+"applications.related.allowLibrary" = "Library 폴더 허용";
+"applications.related.libraryNeeded" = "이 앱의 관련 파일은 내 Library 폴더(%@)에 있습니다. 한 번 허용하면 바로 검사합니다.";
+"applications.related.inLibrary" = "검사 위치: 내 Library 폴더(%@)";
+"applications.related.savedFolders" = "저장된 폴더 사용";
+"applications.related.pickerCancelled" = "폴더 선택을 취소했습니다. 검사는 시작되지 않았습니다.";
+"applications.related.scanning" = "선택한 폴더 검사 중…";
+"applications.related.cancelScan" = "검사 취소";
+"applications.related.status.completed" = "검사 완료";
+"applications.related.status.partial" = "부분 검사 — 일부 위치를 읽지 못했습니다";
+"applications.related.status.cancelled" = "검사 취소 — 확인된 결과는 유지됩니다";
+"applications.related.summary" = "관련 파일 %1$ld개, %2$@";
+"applications.related.size.unknown" = "크기 확인 못함";
+"applications.related.size.atLeast" = "최소 %@";
+"applications.related.empty" = "선택한 폴더에서 일치하는 관련 데이터를 찾지 못했습니다.";
+"applications.related.emptyIncomplete" = "확인된 항목이 없습니다. 검사가 완료되지 않았습니다.";
+"applications.related.issues" = "접근 문제";
+"applications.related.class.attributable" = "귀속 가능";
+"applications.related.class.shared" = "공유";
+"applications.related.class.userDocument" = "사용자 문서";
+"applications.related.class.ambiguous" = "귀속 불명확";
+"applications.related.location.cache" = "캐시";
+"applications.related.location.preferences" = "환경설정";
+"applications.related.location.support" = "응용 프로그램 지원";
+"applications.related.location.container" = "앱 컨테이너";
+"applications.related.location.sharedContainer" = "공유 컨테이너";
+"applications.related.location.logs" = "로그";
+"applications.related.location.documents" = "문서";
+"applications.related.location.unknown" = "기타 위치";
+"applications.related.reason.exact" = "앱 전용 위치에서 정확한 번들 ID가 일치합니다";
+"applications.related.reason.shared" = "여러 앱이 이 컨테이너를 공유할 수 있습니다";
+"applications.related.reason.document" = "이름이 같아도 사용자 작성 파일은 앱 소유로 단정할 수 없습니다";
+"applications.related.reason.duplicate" = "번들 ID가 임시 식별자이거나 여러 설치 앱에서 중복됩니다";
+"applications.related.reason.name" = "앱 이름 일치만으로 소유권을 증명할 수 없습니다";
+"applications.related.reason.unknown" = "소유 근거를 확인할 수 없습니다";
+"applications.related.access.readable" = "읽기 가능";
+"applications.related.access.permission" = "권한 필요";
+"applications.related.access.inaccessible" = "접근 불가";
+"applications.related.access.protected" = "보호됨";
+"applications.related.access.skipped" = "건너뜀";
+"applications.related.access.partial" = "일부만 읽음";
+"applications.related.access.failed" = "읽기 실패";
+"applications.related.error.permission" = "이 폴더에 접근 권한이 필요합니다. 다시 선택하거나 macOS 권한을 확인하세요.";
+"applications.related.error.stale" = "저장된 폴더 접근 권한이 만료됐습니다. 폴더를 다시 선택하세요.";
+"applications.related.error.inaccessible" = "선택한 폴더나 앱에 더 이상 접근할 수 없습니다. 다시 선택하거나 앱 목록을 새로 고치세요.";
+"applications.related.error.failed" = "관련 데이터 검사에 실패했습니다. 파일은 변경되지 않았습니다.";
+"applications.related.review.title" = "관련 데이터 검토";
+"applications.related.review.open" = "관련 데이터 검토";
+"applications.related.review.summary" = "확인한 항목 %1$ld개, %2$@ · 읽지 못한 위치 %3$ld곳";
+"applications.related.review.selected" = "%1$ld개 선택 · %2$@";
+"applications.related.review.noChanges" = "항목 선택만으로 파일이 이동하거나 공간이 확보되지는 않습니다.";
+"applications.related.review.back" = "검토 취소";
+"applications.related.review.prepare" = "휴지통 이동 검토";
+"applications.related.review.prepared" = "선택을 고정했습니다. 이동 전에 정확한 파일을 확인하세요.";
+"applications.related.trash.selectionChanged" = "선택, 권한 또는 앱 상태가 바뀌었습니다. 다시 검사하세요. 이동 성공은 확인되지 않았습니다.";
+"applications.related.trash.moving" = "검토한 파일을 휴지통으로 이동 중…";
+"applications.related.trash.confirmTitle" = "관련 파일을 휴지통으로 옮길까요?";
+"applications.related.trash.summary" = "파일 %1$ld개 · %2$@";
+"applications.related.trash.explanation" = "여기에 표시된 귀속 가능한 파일만 이동합니다. 앱 자체, 공유 데이터, 문서, 귀속이 불확실한 항목은 제외됩니다. 휴지통 이동은 복구할 수 있으며 저장 공간이 즉시 확보되지는 않습니다.";
+"applications.related.trash.cancel" = "취소";
+"applications.related.trash.move" = "휴지통으로 이동";
+"applications.related.trash.resultSummary" = "휴지통으로 옮김 %1$ld개, %2$@";
+"applications.related.trash.partial" = "일부 항목은 이동되지 않았습니다. 다시 시도하기 전에 새로 검사하세요.";
+"applications.related.trash.running" = "앱의 실행 상태를 확인할 수 없습니다. 남은 파일은 이동하지 않았습니다.";
+"applications.related.trash.runningActive" = "앱이 실행 중이어서 남은 파일은 이동하지 않았습니다. 앱을 종료한 뒤 다시 검사하세요.";
+"applications.related.trash.indeterminate" = "이동 결과를 확인할 수 없습니다. 새 검사 전에 휴지통을 확인하세요.";
+"applications.related.trash.notFreed" = "휴지통으로 옮겨도 이 저장 공간은 아직 확보되지 않았습니다.";
+"applications.related.trash.moved" = "이동됨";
+"applications.related.trash.failed" = "실패";
+"applications.related.trash.rejected" = "변경됨";
+"applications.related.trash.skipped" = "시도 안 함";
+"applications.related.trash.unknown" = "결과 알 수 없음";
+"applications.related.review.search" = "관련 데이터 검색";
+"applications.related.review.sortName" = "이름";
+"applications.related.review.sortSize" = "크기";
+"applications.related.review.order.nameAscending" = "이름, 오름차순";
+"applications.related.review.order.sizeDescending" = "크기, 큰 순서";
+"applications.related.review.groupSummary" = "항목 %1$ld개 · %2$@";
+"applications.related.review.reviewOnly" = "검토만 가능";
+"applications.related.review.explainAttributable" = "앱 귀속 근거가 명확합니다. 읽을 수 있는 파일만 개별 선택할 수 있습니다.";
+"applications.related.review.explainShared" = "다른 앱과 공유될 수 있어 선택할 수 없습니다.";
+"applications.related.review.explainDocument" = "사용자가 만든 콘텐츠로 선택할 수 없습니다.";
+"applications.related.review.explainAmbiguous" = "귀속이 불확실해 선택할 수 없습니다.";
+/* Read-only app observations; never removal or cleanup authority. */
+"applications.observations.title" = "앱 관찰 기록";
+"applications.observations.explanation" = "과거 관찰은 앱 제거나 파일 소유권을 입증하지 않습니다. 과거 관련 데이터는 명시적으로 허용한 폴더 안에서 별도로 검토합니다.";
+"applications.historical.open" = "과거 관련 데이터 검토";
+"applications.historical.explanation" = "이 앱의 이전 기록입니다. 앱이 제거됐는지, 다른 위치에 설치돼 있는지는 Emerald Core가 알 수 없습니다. 이 앱의 것이 분명한 캐시 파일만 하나씩 검토한 뒤 휴지통으로 옮길 수 있으며 공유 데이터·문서·불확실한 항목은 옮길 수 없습니다.";
+"applications.observations.search" = "관찰 기록 검색";
+"applications.observations.count" = "관찰 기록 %ld개";
+"applications.observations.unavailable" = "관찰 기록을 확인할 수 없음";
+"applications.observations.empty" = "기록된 앱 관찰 없음";
+"applications.observations.present" = "같은 위치에서 동일한 앱 확인";
+"applications.observations.moved" = "다른 알려진 위치에서 동일한 앱 확인";
+"applications.observations.changed" = "앱이 바뀌었거나 다시 설치됨 — 제거되지 않았을 수 있음";
+"applications.observations.duplicate" = "여러 앱이 같은 번들 식별자 사용";
+"applications.observations.uncertain" = "현재 앱 존재 여부를 확인할 수 없음";
+"applications.observations.notFound" = "검사한 위치에서 찾지 못함 — 다른 위치에 설치돼 있을 수 있음";
+"applications.observations.restored" = "복원된 기록 — 지금 있는 앱은 다른 사본일 수 있음";
+"applications.observations.saved" = "관찰 기록이 저장됐습니다. 새로고침 시 저장된 기록을 다시 검증합니다.";
+"applications.observations.session" = "현재 세션에만 유지됩니다. 재실행 후에는 보존되지 않습니다.";
+"applications.observations.storeUnavailable" = "기록을 읽거나 저장할 수 없습니다. 확인 가능한 관찰만 표시합니다.";
+"applications.observations.storeInvalid" = "저장된 기록이 유효하지 않아 덮어쓰지 않았습니다. 확인 가능한 관찰만 표시합니다.";
+"applications.observations.storeVersion" = "저장된 기록의 버전을 지원하지 않아 덮어쓰지 않았습니다.";
+/* Public macOS pressure notifications, separate from RAM usage. */
+"performance.pressure.state.awaiting" = "macOS 신호 대기";
+"performance.pressure.state.normal" = "정상";
+"performance.pressure.state.warning" = "경고";
+"performance.pressure.state.critical" = "위험";
+"performance.pressure.state.unavailable" = "관찰 중지";
+"performance.pressure.state.invalidSignal" = "알 수 없는 신호";
+"performance.pressure.detail.waiting" = "이번 관찰에서 macOS 압력 신호를 아직 받지 못했습니다. RAM 사용률로 상태를 추정하지 않습니다.";
+"performance.pressure.detail.stopped" = "메모리 압력 관찰이 활성화되지 않았습니다. 압력 상태를 제공할 수 없습니다.";
+"performance.pressure.detail.invalid" = "macOS에서 알 수 없거나 복합적인 신호를 받았습니다. 현재 상태를 추정하지 않습니다.";
+"performance.pressure.detail.observed" = "최근 macOS 압력 신호이며 RAM 사용률이 아닙니다. 수신 시각:";
+"applications.layout.grid" = "격자";
+"applications.layout.list" = "목록";
+"storage.cleanup.item.unverified" = "결과 알 수 없음";
+"storage.cleanup.sizeUnavailable" = "크기 확인 불가";
+"storage.cleanup.unverified" = "일부 결과를 확인할 수 없습니다";
+"installers.review.detail" = "설치 파일을 검토할 폴더를 선택하세요. 자동으로 선택되는 항목은 없습니다. 파일 형식이나 경과 시간만으로 앱 설치 여부나 안전한 삭제를 판단하지 않습니다.";
+"downloads.review.empty.title" = "일치하는 파일 없음";
+"downloads.review.empty.detail" = "선택한 폴더에 검토할 항목이 없습니다.";
+/* Selected-root read-only preference inspection. */
+"brokenprefs.review.entryLimit" = "최상위 항목 수 제한에 도달해 일부 항목을 검사하지 못했습니다.";
+"brokenprefs.review.findingLimit" = "검토 항목 수 제한에 도달해 일부 plist를 검사하지 못했습니다.";
+"brokenprefs.review.byteLimit" = "총 읽기 용량 제한에 도달해 일부 plist를 검사하지 못했습니다.";
+"brokenprefs.review.deadline" = "검사 시간 제한에 도달했습니다. 검사가 불완전합니다.";
+"brokenprefs.review.scope" = "선택한 폴더의 최상위 .plist 파일만 검사합니다. 하위 폴더는 검사하지 않습니다.";
+"brokenprefs.review.summary" = "plist %1$ld개 검토 · 손상 의심 %2$ld개 · 구조 정상 %3$ld개 · 문제 유형 %4$ld개";
+"brokenprefs.review.readOnly" = "읽기 전용 검토입니다. 여기서는 파일 선택·변경·삭제를 할 수 없습니다.";
+"brokenprefs.review.unknownOwner" = "소유 앱 알 수 없음 · 앱 실행 상태 알 수 없음";
+"brokenprefs.review.permission" = "폴더 접근이 필요합니다. 폴더를 선택하거나 저장된 권한을 사용하세요.";
+"brokenprefs.review.stale" = "검토 기준이 변경되었습니다. 이전 결과를 재사용하지 않고 다시 검사해야 합니다.";
+"brokenprefs.review.failed" = "검토를 완료하지 못했습니다. 파일은 변경되지 않았습니다.";
+"brokenprefs.review.scopeTitle" = "검사 범위";
+"brokenprefs.review.formats" = "XML 및 바이너리 속성 목록";
+"brokenprefs.review.limits" = "제한: plist 1,000개, 파일당 1 MiB, 검사당 읽기 16 MiB, 협력적 시간 제한 5초. 재귀 검사 없음.";
+"brokenprefs.review.noEligibility" = "파싱 오류만으로 소유권·불필요성·삭제 가능 여부를 판단하지 않습니다.";
+"brokenprefs.review.workflow" = "폴더 선택 → 검사 → 읽기 전용 검토";
+"brokenprefs.review.ready" = "읽기 전용 검사 준비됨";
+"brokenprefs.review.empty" = "이 범위에서 최상위 plist 파일을 찾지 못했습니다.";
+"brokenprefs.review.incompleteEmpty" = "검사가 불완전합니다. 결과가 비어 있어도 문제가 없다는 뜻은 아닙니다.";
+"brokenprefs.review.validXml" = "XML plist 구조 정상. 소유권을 판단한 결과는 아닙니다.";
+"brokenprefs.review.validBinary" = "바이너리 plist 구조 정상. 소유권을 판단한 결과는 아닙니다.";
+"brokenprefs.review.malformed" = "손상 의심: 구조 파싱에 실패했습니다. 삭제를 권장하는 결과가 아닙니다.";
+"brokenprefs.review.denied" = "접근 거부. 내용을 검사하지 않았습니다.";
+"brokenprefs.review.unreadable" = "파일을 읽지 못했습니다. 구조는 알 수 없습니다.";
+"brokenprefs.review.noFollow" = "검사 제외: 심볼릭 링크를 따라가지 않습니다.";
+"brokenprefs.review.notRegular" = "검사 제외: 일반 파일이 아니므로 내용을 읽지 않았습니다.";
+"brokenprefs.review.sizeLimit" = "검사 제외: 파일당 1 MiB 읽기 제한을 초과했습니다.";
+"brokenprefs.review.structureLimit" = "불확실: 구조·확장·취소 또는 시간 제한으로 검증을 중단했습니다.";
+"brokenprefs.review.unsupported" = "불확실: 이 XML/바이너리 검토에서 지원하지 않는 형식입니다.";
+"brokenprefs.review.changed" = "검사 중 파일 identity가 변경되었습니다. 다시 검사하세요.";
+/* B-3 Storage issue presentation (core diagnostic values remain unchanged). */
+"File size limit reached" = "파일 크기 제한에 도달했습니다";
+"Scan byte limit reached" = "검사 바이트 제한에 도달했습니다";
+"File count limit reached" = "파일 수 제한에 도달했습니다";
+"Scan time limit reached" = "검사 시간 제한에 도달했습니다";
+"Archive depth limit reached" = "압축 파일 깊이 제한에 도달했습니다";
+"Archive entry limit reached" = "압축 파일 항목 수 제한에 도달했습니다";
+"Archive inspection unsupported" = "압축 파일 검사를 지원하지 않습니다";
+"Encrypted archive unsupported" = "암호화된 압축 파일은 지원하지 않습니다";
+"Permission denied" = "접근이 거부되었습니다";
+"Input unavailable" = "입력 항목을 사용할 수 없습니다";
+"Item changed during scan" = "검사 중 항목이 변경되었습니다";
+"Candidate memory limit reached" = "후보 메모리 제한에 도달했습니다";
+"Finding display limit reached" = "결과 표시 수 제한에 도달했습니다";
+"storage.map.selectionHint" = "눌러 폴더를 열거나 파일을 강조합니다. 검토할 항목은 파일 목록의 체크박스 또는 선택 동작으로 고르세요.";
+
+/* Dev Junk › Projects (adapted from Purge, MIT) */
+"devjunk.mode" = "개발자 정크 보기";
+"devjunk.mode.caches" = "캐시";
+"devjunk.mode.projects" = "프로젝트";
+"devjunk.category.xcode-caches" = "Xcode 캐시";
+"devjunk.category.xcode-documentation-cache" = "Xcode 문서 캐시";
+"devjunk.category.xcode-test-devices" = "Xcode 테스트 기기";
+"devjunk.category.homebrew-cache" = "Homebrew 캐시";
+"devjunk.category.deno-cache" = "Deno 캐시";
+"devjunk.category.vscode-cache" = "VS Code 캐시";
+"devjunk.category.cursor-cache" = "Cursor 캐시";
+"devjunk.category.zed-cache" = "Zed 캐시";
+"devjunk.category.playwright-browsers" = "Playwright 브라우저";
+"devjunk.info.xcode-derived-data" = "Xcode가 앱을 빌드하면서 만드는 임시 파일입니다. 지워도 안전하며 다음 빌드가 조금 더 오래 걸릴 뿐입니다.";
+"devjunk.info.xcode-device-support" = "Xcode가 연결된 iPhone, Apple Watch, Apple TV, Vision Pro에서 디버깅용으로 복사한 파일입니다. 다음에 연결하면 다시 복사합니다.";
+"devjunk.info.core-simulator-cache" = "시뮬레이터가 런타임마다 만드는 공유 캐시입니다. 다음에 기기를 시작할 때 다시 만들며, 그때 실행이 느려집니다.";
+"devjunk.info.cocoapods" = "CocoaPods가 내려받은 라이브러리 파일입니다. pod install을 실행하면 다시 내려받습니다.";
+"devjunk.info.swift-pm" = "Swift Package Manager가 프로젝트 간에 공유하는 패키지 체크아웃입니다. 다음 빌드에서 다시 내려받습니다.";
+"devjunk.info.npm-cache" = "npm이 내려받은 패키지입니다. npm install을 실행하면 다시 내려받습니다.";
+"devjunk.info.yarn-cache" = "Yarn이 내려받은 패키지입니다. yarn install을 실행하면 다시 내려받습니다.";
+"devjunk.info.pnpm-store" = "pnpm의 공유 패키지 저장소입니다. pnpm install을 실행하면 패키지를 다시 내려받습니다.";
+"devjunk.info.bun-cache" = "Bun이 내려받은 패키지입니다. 다음에 bun install을 실행하면 다시 내려받습니다.";
+"devjunk.info.cargo-registry" = "Cargo가 내려받은 Rust crate입니다. Rust 프로젝트를 빌드하면 다시 내려받습니다.";
+"devjunk.info.go-build-cache" = "컴파일된 Go 패키지입니다. 다음 빌드에서 Go가 다시 만듭니다.";
+"devjunk.info.go-mod-cache" = "프로젝트용으로 내려받은 Go 모듈입니다. 다음 빌드에서 다시 내려받습니다.";
+"devjunk.info.gradle-cache" = "Gradle이 내려받은 라이브러리와 빌드 캐시입니다. 잃는 것은 없지만 다음 빌드에서 다시 내려받고 빌드하므로 느립니다.";
+"devjunk.info.jetbrains-cache" = "JetBrains IDE가 스스로 다시 만드는 인덱스와 캐시입니다. 다음에 열 때 각 프로젝트를 다시 인덱싱합니다.";
+"devjunk.info.xcode-caches" = "Xcode가 보관하는 임시 파일입니다. 다음에 실행할 때 Xcode가 다시 만듭니다.";
+"devjunk.info.xcode-documentation-cache" = "Xcode가 내려받은 Apple 문서입니다. 문서를 볼 때 다시 내려받습니다.";
+"devjunk.info.xcode-test-devices" = "Xcode가 테스트를 병렬로 실행하려고 만드는 시뮬레이터 복사본입니다. 실행 중인 테스트가 없을 때만 지우세요.";
+"devjunk.info.homebrew-cache" = "Homebrew가 내려받은 설치 파일입니다. 패키지를 다시 설치하면 Homebrew가 다시 내려받습니다.";
+"devjunk.info.deno-cache" = "Deno가 내려받은 모듈입니다. 다음에 Deno 프로젝트를 실행하면 다시 내려받습니다.";
+"devjunk.info.vscode-cache" = "Visual Studio Code가 보관하는 임시 파일입니다. VS Code를 다시 열면 새로 만들어집니다. 설정은 표시되지 않습니다.";
+"devjunk.info.cursor-cache" = "Cursor 편집기가 보관하는 임시 파일입니다. Cursor를 다시 열면 새로 만들어집니다.";
+"devjunk.info.zed-cache" = "Zed 편집기가 보관하는 임시 파일입니다. Zed를 다시 열면 새로 만들어집니다.";
+"devjunk.info.playwright-browsers" = "Playwright가 자동 테스트용으로 내려받은 브라우저입니다. npx playwright install로 다시 내려받기 전까지 테스트가 실패합니다.";
+"devjunk.search" = "도구 또는 파일 검색";
+"devjunk.filterEmpty" = "이 검색 또는 필터와 일치하는 도구가 없습니다.";
+"devjunk.copyPath" = "경로 복사";
+"devjunk.a11y.selectTool" = "%@의 모든 항목 선택";
+"devjunk.history" = "정리 기록";
+"history.title" = "Emerald가 휴지통으로 옮긴 항목";
+"history.detail" = "Emerald가 휴지통으로 옮긴 항목과 휴지통이 정한 각 위치입니다. 위치가 기록된 이동만 표시됩니다. 이 항목들은 Finder의 ‘되돌려 놓기’가 제공되지 않을 수 있습니다. 여기의 복원은 같은 항목인지 확인하며 아무것도 덮어쓰지 않습니다.";
+"history.empty" = "아직 없습니다. 앞으로 Emerald가 휴지통으로 옮기는 항목이 여기에 표시됩니다.";
+"history.original" = "원래 위치: %@";
+"history.trashPath" = "휴지통 위치: %@";
+"history.moved" = "옮긴 시각: %@";
+"history.kind.folder" = "폴더";
+"history.kind.file" = "파일";
+"history.status.inTrash" = "휴지통에 그대로 있음";
+"history.status.notInTrash" = "휴지통에 더 이상 없음";
+"history.status.different" = "휴지통에 같은 이름의 다른 항목이 있음";
+"history.status.unreachable" = "macOS가 Emerald의 휴지통 확인을 허용하지 않음";
+"history.status.restored" = "Emerald가 되돌려 놓음";
+"history.noPermission" = "원래 위치를 포함하는 저장 폴더 권한이 없음";
+"history.restore" = "복원…";
+"history.confirm.title" = "이 항목을 되돌려 놓을까요?";
+"history.confirm.message" = "휴지통에서 %@(으)로 되돌립니다. 그 자리에 있는 것은 덮어쓰지 않습니다.";
+"history.confirm.restore" = "복원";
+"history.outcome.restored" = "원래 위치로 되돌렸습니다.";
+"history.outcome.notInTrash" = "복원하지 않음: 더 이상 휴지통에 없습니다.";
+"history.outcome.different" = "복원하지 않음: 지금 휴지통에 다른 항목이 있습니다.";
+"history.outcome.occupied" = "복원하지 않음: 원래 위치에 이미 다른 것이 있습니다. 아무것도 덮어쓰지 않았습니다.";
+"history.outcome.outside" = "복원하지 않음: 원래 위치를 포함하는 저장 폴더 권한이 없거나 링크가 있습니다.";
+"history.outcome.unreachable" = "복원하지 않음: macOS가 Emerald의 휴지통 항목 이동을 허용하지 않습니다. Finder에서 보기로 열어 직접 끌어다 놓으세요.";
+"history.outcome.failed" = "복원하지 않음: 옮길 수 없었습니다. 아무것도 바뀌지 않았습니다.";
+"history.done" = "완료";
+"devprojects.intro" = "선택한 프로젝트 폴더 안에서 빌드 폴더와 내려받은 의존성을 찾습니다. 사용 중이거나 선택한 기간 안에 변경된 프로젝트는 제외합니다.";
+"devprojects.noFolder" = "프로젝트가 들어 있는 폴더를 선택한 뒤 검사하세요.";
+"devprojects.ready" = "선택한 폴더를 검사할 준비가 되었습니다.";
+"devprojects.scanning" = "프로젝트를 찾는 중…";
+"devprojects.failed" = "프로젝트 폴더를 검사할 수 없습니다. 접근 권한을 확인하고 다시 시도하세요.";
+"devprojects.folder" = "프로젝트 폴더";
+"devprojects.noFolderChosen" = "선택한 폴더 없음";
+"devprojects.chooseFolder" = "폴더 선택…";
+"devprojects.stale" = "사용하지 않은 기간";
+"devprojects.stale.1m" = "1개월";
+"devprojects.stale.3m" = "3개월";
+"devprojects.stale.6m" = "6개월";
+"devprojects.stale.12m" = "12개월";
+"devprojects.stale.24m" = "2년";
+"devprojects.stale.all" = "모두 보기";
+"devprojects.scan" = "프로젝트 검사";
+"devprojects.summary" = "프로젝트 %1$d개 · %2$@";
+"devprojects.sizeMeaning" = "여기 크기는 지금 사용 중인 디스크 공간입니다. 검토에는 파일 크기가 표시되며, sparse 또는 복제된 파일은 더 크게 보일 수 있습니다.";
+"devprojects.search" = "프로젝트 검색";
+"devprojects.sort.size" = "큰 순서";
+"devprojects.sort.name" = "이름";
+"devprojects.sort.leastRecent" = "오래 변경되지 않은 순";
+"devprojects.empty" = "이 조건에 맞는 프로젝트에서 지울 수 있는 빌드 폴더를 찾지 못했습니다.";
+"devprojects.review" = "검토";
+"devprojects.partial" = "일부 폴더는 너무 커서 살펴보지 못했으므로 결과가 완전하지 않을 수 있습니다.";
+"devprojects.processUnavailable" = "실행 중인 앱을 확인할 수 없어 Git 잠금만으로 사용 중인 프로젝트를 판단합니다.";
+"devprojects.a11y.selectProject" = "%@의 모든 폴더 선택";
+"devprojects.reason.recent" = "최근 변경됨 — 지우기 전에 확인하세요";
+"devprojects.reason.tooBig" = "너무 커서 최근 변경 여부를 확인하지 못함 — 지우기 전에 확인하세요";
+"devprojects.a11y.none" = "선택 안 됨";
+"devprojects.a11y.some" = "일부 선택됨";
+"devprojects.a11y.all" = "모두 선택됨";
+"devprojects.modified" = "수정일 %@";
+"devprojects.rebuild" = "다시 만들기: %@";
+"devprojects.rebuild.guidance" = "프로젝트의 평소 빌드 또는 설치 단계로 다시 만들어집니다.";
+"devprojects.atLeast" = "%@ 이상";
+"devprojects.safe" = "정리해도 안전";
+"devprojects.checkFirst" = "먼저 확인";
+"devprojects.review.title" = "프로젝트 폴더 검토";
+"devprojects.review.admitted" = "선택한 폴더 %2$d개 중 %1$d개를 정리할 수 있음 · %3$@";
+"devprojects.result.partial" = "일부 폴더는 검토 후 변경되었거나 사용 중이어서 정리하지 않았습니다. 그 밖에는 아무것도 바뀌지 않았습니다. 다시 검사해 검토하세요.";
+"devprojects.result.recovery" = "일부 폴더는 안전하게 되돌릴 수 없어 원래 위치 옆에 손대지 않고 보관했습니다. ‘복원하도록 보관한 폴더’를 확인하세요.";
+"devprojects.recovery.title" = "복원하도록 보관한 폴더";
+"devprojects.recovery.detail" = "정리 중 이 폴더들을 안전하게 되돌릴 수 없어, 원래 위치 옆의 숨겨진 폴더에 손대지 않고 남겨 두었습니다. 아무것도 삭제되거나 휴지통으로 옮겨지지 않았습니다. 각 폴더를 Finder에서 열어 준비되면 원래 위치로 옮기세요.";
+"devprojects.recovery.original" = "원래 위치: %@";
+"devprojects.recovery.kept" = "보관 위치: %@";
+"devprojects.recovery.show" = "Finder에서 보기";
+"devprojects.recovery.resolve" = "복원 완료로 표시";
+"devprojects.review.checking" = "선택한 폴더를 확인하는 중…";
+"devprojects.reason.sizePartial" = "너무 커서 크기를 끝까지 재지 못함 — 지우기 전에 확인하세요";
+"devprojects.review.progress" = "%@개 항목 확인함…";
+"devprojects.review.sizeNote" = "크기는 방금 확인한 각 폴더의 파일 크기입니다. 다른 폴더와 공유되거나 복제된 파일은 확보되는 공간이 더 적을 수 있습니다.";
+"devprojects.review.deleteNote" = "바로 삭제한 폴더는 되돌릴 수 없습니다.";
+"devprojects.review.rebuildNote" = "각 프로젝트는 평소 빌드 또는 설치 단계로 이 폴더를 다시 만듭니다.";
+"devprojects.review.trashNote" = "‘먼저 확인’ 폴더와 너무 커서 바로 지울 수 없는 폴더는 휴지통으로 옮기며, 휴지통을 비워야 공간이 확보됩니다.";
+"devprojects.review.none" = "선택한 폴더 중 지금 정리할 수 있는 폴더가 없습니다.";
+"devprojects.review.moveCount" = "%d개를 휴지통으로 이동";
+"devprojects.review.deleteCount" = "%d개 삭제";
+"devprojects.review.cleanCount" = "%d개 정리";
+"devprojects.review.toTrash" = "휴지통으로 이동";
+"devprojects.review.toTrash.large" = "너무 커서 휴지통으로 이동";
+"devprojects.review.failed" = "선택한 폴더를 확인할 수 없습니다. 다시 검사한 뒤 시도하세요.";
+"devprojects.refusal.notAllowed" = "Emerald가 확인할 수 있는 빌드 폴더가 아님 — 유지";
+"devprojects.refusal.protected" = "Terraform 상태, 비밀 정보 또는 저장소가 들어 있음 — 유지";
+"devprojects.refusal.inUse" = "프로젝트가 사용 중 — 유지";
+"devprojects.refusal.changed" = "검사 후 변경됨 — 다시 검사하세요";
+"devprojects.refusal.tooLarge" = "항목이 200만 개를 넘어 옮기기 전에 확인할 수 없음 — 프로젝트 자체 도구로 지우세요";
+"devprojects.refusal.unverifiable" = "확인할 수 없음 — 유지";
+"devprojects.moving" = "정리하는 중…";
+"devprojects.move.inUse" = "아무것도 정리하지 않았습니다. 지금 사용 중인 프로젝트가 있습니다. 사용 중인 앱을 종료한 뒤 다시 검토하세요.";
+"devprojects.move.unverifiable" = "아무것도 정리하지 않았습니다. 실행 중인 앱을 확인할 수 없습니다.";
+"devprojects.move.refused" = "아무것도 정리하지 않았습니다.";
+
+/* Exclusions in results */
+"exclusions.hidden.count" = "제외한 항목 %lld개는 표시하지 않습니다. 설정 › 제외 목록에서 관리하세요.";
+"exclusions.badge" = "제외됨";
+"exclusions.badge.help" = "직접 제외한 항목이라 선택할 수 없습니다. 설정 › 제외 목록에서 관리하세요.";
+"malware.excluded.short" = "직접 제외함: 표시만 하고 격리하지 않음";
+"malware.excluded.detail" = "직접 제외한 파일입니다. 알 수 있도록 목록에는 표시하지만, 설정 › 제외 목록에서 제외를 해제하기 전에는 격리할 수 없습니다.";
+"malware.excluded.count" = "제외됨 %lld개: 표시만 하고 선택 불가";
+"applications.feedback.excluded" = "제외된 앱입니다. 제거하려면 설정 › 제외 목록에서 먼저 해제하세요.";
+
+/* Large Files: VM and model summary */
+"largeOldFiles.skipped.virtualMachine" = "가상 머신입니다. 디스크 파일이 하나의 머신을 이루므로 안의 파일은 목록에 넣지 않습니다. 해당 앱에서 관리하세요.";
+"largeOldFiles.skipped.partialSize" = "최소 %@ · 일부 내용을 읽지 못함";
+"largeOldFiles.skipped.scope" = "선택한 폴더만 확인합니다. 그 밖에 있는 모델과 가상 머신은 포함되지 않습니다.";
+
+/* Overview */
+"overview.title" = "개요";
+"quickClean.scanning" = "안전하게 정리할 항목을 검사하는 중…";
+"quickClean.result.found" = "안전하게 정리할 수 있는 항목 %@";
+"quickClean.result.none" = "지금 정리할 안전한 항목이 없습니다";
+"quickClean.excluded" = "앱이 다시 만드는 항목만 넣었습니다. '먼저 확인' 항목과 개인 파일(대용량, 중복, 다운로드, 유사 이미지)은 넣지 않았습니다.";
+"quickClean.category.appCaches" = "앱 캐시";
+"quickClean.category.appLogs" = "앱 로그";
+"quickClean.category.developer" = "개발자 캐시와 빌드 산출물";
+"quickClean.items" = "항목 %d개";
+"quickClean.items.one" = "항목 1개";
+"quickClean.total" = "합계";
+"quickClean.skipped" = "실행 중이라 건너뜀";
+"quickClean.cleanAll" = "안전한 항목 정리";
+"overview.subtitle" = "Mac 저장 공간을 무엇이 차지하는지, 각 도구가 무엇을 찾았는지 보여 줍니다";
+"overview.disk.used" = "%1$@ 사용 중";
+"overview.disk.ofTotal" = "/ 전체 %1$@";
+"overview.disk.capacity" = "전체 %1$@";
+"overview.disk.free" = "%1$@ 남음";
+"overview.disk.unavailable" = "macOS가 이 디스크의 용량을 알려 주지 않았습니다. 잠시 후 다시 시도하세요.";
+"overview.disk.bar" = "디스크 사용량";
+"overview.found.title" = "선택한 폴더에서 찾은 항목";
+"overview.badge.review" = "먼저 검토";
+"overview.badge.partial" = "일부만 확인";
+"overview.row.openHelp" = "%1$@ 열기";
+"overview.row.scan" = "검사";
+"overview.row.notScanned" = "아직 검사하지 않음";
+"overview.row.items" = "%1$ld개 찾음";
+"overview.everythingElse" = "기타";
+"overview.everythingElse.detail" = "아직 어떤 도구도 분류하지 않은 사용 공간입니다. 문서, 앱 자체 데이터, macOS와 시스템 데이터가 포함됩니다.";
+"overview.free" = "여유 공간";
+"overview.free.detail" = "새 파일에 쓸 수 있는 공간(macOS 기준)";
+"overview.footnote" = "사용 중인 공간과 여유 공간은 macOS가 알려 주는 값으로 시스템 설정과 같습니다. 위 크기는 이번 실행에서 선택한 폴더를 검사한 결과이며, 두 도구가 같은 파일을 찾아도 한 번만 셉니다. 항목을 누르면 해당 도구가 열리고, 이 화면에서는 아무것도 삭제하지 않습니다.";
+
+/* VoiceOver scan announcements */
+"a11y.scan.started" = "%1$@ 검사를 시작했습니다";
+"a11y.scan.finished" = "%1$@ 검사를 마쳤습니다";
+"a11y.scan.finishedSummary" = "%1$@ 검사를 마쳤습니다. %2$@";
+"a11y.scan.stopped" = "%1$@ 검사를 멈췄습니다";
+"a11y.scan.failed" = "%1$@ 검사를 끝내지 못했습니다";
+"a11y.clean.started" = "%1$@: 선택한 항목을 처리하는 중입니다";
+"a11y.clean.finished" = "%1$@: 완료했습니다. 요약에서 바뀐 내용을 확인하세요.";
+"a11y.scan.summary" = "%1$ld개 찾음, %2$@";
+
+/* Dev Junk › Projects: developer tool leftovers */
+"devleftovers.title" = "개발 도구가 남긴 항목";
+"devleftovers.explain" = "확인용으로만 표시합니다. 다른 앱이 이 폴더에서 작업 중인지 알 수 없으므로 Emerald Core는 이 항목을 선택하거나 제거하지 않습니다. Finder에서 보기로 확인한 뒤 직접 제거하세요.";
+"devleftovers.kind.orphanedWorktree" = "저장소에 더 이상 등록되지 않은 Git worktree";
+"devleftovers.kind.vsCodeWorkspace" = "VS Code 편집기 데이터 및 채팅";
+"devleftovers.kind.cursorWorkspace" = "Cursor 편집기 데이터 및 채팅";
+"devleftovers.evidence.worktree" = "저장소 항목 없음: %@";
+"devleftovers.evidence.editor" = "%@ 프로젝트용이며, 해당 폴더는 더 이상 없습니다";
+"devleftovers.reveal" = "Finder에서 보기";
+"devleftovers.inUse" = "Git이 잠가 사용 중이라 표시하지 않은 고아 worktree: %d개";
+
+/* Overview: figures from an earlier launch */
+"overview.badge.previous" = "지난 세션";
+"overview.row.scanAgain" = "검토하려면 다시 검사";
+"overview.previous.note" = "지난 세션 수치는 이전 실행의 결과입니다. 막대에는 흐린 색으로 보이며, 다시 검사하기 전에는 아무것도 선택할 수 없습니다.";
+
+/* Cleanup History in the View menu */
+"history.menu" = "정리 기록…";
+
+/* Duplicates: keeper choice and row accessibility */
+"duplicates.keeper.choose" = "이 사본 유지";
+"duplicates.keeper.choose.a11y" = "이 사본 유지: %@";
+"duplicates.a11y.select" = "휴지통으로 옮길 항목으로 선택";
+"duplicates.a11y.deselect" = "선택 해제";
+"duplicates.a11y.role.keeper" = "유지할 사본";
+"duplicates.a11y.role.selected" = "휴지통으로 옮기도록 선택됨";
+"duplicates.a11y.role.copy" = "중복 사본";
+"duplicates.a11y.hint.keeper" = "이 사본은 유지되며 선택할 수 없습니다.";
+"duplicates.a11y.hint.toggle" = "이 사본을 휴지통 선택에 넣거나 뺍니다.";
+
+/* Large Files: AI model rows */
+"largeOldFiles.badge.inUse" = "사용 중";
+"largeOldFiles.model.inUse.detail" = "이 모델을 옮기려면 %@을(를) 종료하세요.";
+"largeOldFiles.model.detail" = "%@(으)로 내려받은 AI 모델입니다. 모델 전체가 휴지통으로 이동하며, 앱에서 다시 내려받아야 할 수 있습니다.";
+
+/* Settings: open at login */
+"settings.general.openAtLogin" = "로그인 시 열기";
+"settings.general.openAtLogin.description" = "로그인하면 Emerald Core를 엽니다. 스스로 검사하거나 정리하지 않습니다.";
+"settings.general.openAtLogin.approval" = "시스템 설정 › 일반 › 로그인 항목에서 Emerald Core를 허용하세요.";
+
+/* Dev Junk and App Caches: one item */
+
+/* Large Files: one file to review */
+"largeOldFiles.a11y.deleteSelected.one" = "선택한 파일 1개 휴지통 이동 검토, %@";
+
+/* Shortcuts and Spotlight (App Intents) */
+"intent.scanForJunk.title" = "정크 검사";
+"intent.scanForJunk.description" = "Emerald Core의 시스템 정크를 열고 검사를 시작합니다. 검토하고 확인하기 전에는 아무것도 선택하거나 옮기지 않습니다.";
+"intent.reviewApp.title" = "앱 검토";
+"intent.reviewApp.description" = "Emerald Core의 응용 프로그램에서 이 앱을 보여 줍니다. 여기서는 아무것도 제거하지 않습니다.";
+"intent.reviewApp.app" = "앱";
+
+/* Design system (2026-10-30) */
+"common.moreInfo" = "자세한 정보";
+"overview.hero.found" = "도구가 찾은 공간: %@";
+"overview.hero.meta" = "이번 세션에 도구 %2$ld개 중 %1$ld개 검사";
+"overview.hero.empty.title" = "아직 검사하지 않았습니다";
+"overview.hero.empty.detail" = "모두 검사는 시스템 정크와 개발자 정크에서 앱이 다시 만드는 항목을 한꺼번에 검사합니다. 대용량 및 오래된 파일, 중복 사본, 응용 프로그램은 각 도구에서 검사합니다.";
+"common.details" = "상세 정보";
+"history.subtitle" = "Emerald가 옮긴 항목과 각 항목의 현재 위치";
+"history.empty.title" = "아직 없습니다";
+"history.empty.detail" = "앞으로 Emerald가 휴지통으로 옮기는 항목이 여기에 표시됩니다.";
+"history.result.count" = "기록된 항목 %ld개";
+"history.result.restoreBelow" = "필요하면 아래에서 복원하세요";
+"malware.reason.contentSignature" = "콘텐츠 서명 일치";
+"malware.reason.platformTrust" = "플랫폼 신뢰 거부";
+"malware.reason.behavioralRisk" = "행동 위험 일치";
+"malware.reason.platformDefinition" = "플랫폼 정의 일치";
+"malware.reason.definition" = "정의 일치";
+"malware.confidence.low" = "낮음";
+"malware.confidence.medium" = "보통";
+"malware.confidence.high" = "높음";
+"malware.status.clean" = "문제 없음";
+"malware.status.threatsFound" = "위협 발견";
+"malware.status.incomplete" = "불완전";
+"malware.terminal.completed" = "완료";
+"malware.terminal.partial" = "일부 완료";
+"malware.terminal.cancelled" = "취소됨";
+"malware.terminal.unsupported" = "지원되지 않음";
+"malware.type.adware" = "애드웨어";
+"malware.type.malware" = "악성코드";
+"malware.type.pua" = "원치 않을 수 있는 앱";
+"malware.type.trojan" = "트로이 목마";
+"malware.type.ransomware" = "랜섬웨어";
+"malware.type.browserHijacker" = "브라우저 하이재커";
+"malware.type.suspiciousAgent" = "의심스러운 에이전트";
+"malware.type.cryptominer" = "암호화폐 채굴 프로그램";
+"malware.signal.behavioralHeuristic" = "행동 휴리스틱";
+"malware.signal.emeraldSignature" = "Emerald 서명";
+"malware.action.notAllowed" = "허용되지 않는 작업";
+"malware.action.remediationFailed" = "조치 실패";
+"malware.action.findingUnavailable" = "탐지 항목을 사용할 수 없음";
+"malware.review.itemUnavailable" = "항목을 사용할 수 없음";
+"malware.review.identityChanged" = "항목이 변경됨";
+"malware.review.destinationOccupied" = "복원 위치에 이미 항목이 있음";
+"malware.review.ignoreUnsupported" = "무시할 수 없음";
+"malware.review.ignoreStateUnavailable" = "무시 상태를 확인할 수 없음";
+"malware.review.metadataRetained" = "복구 정보 보존됨";
+"malware.review.operationFailed" = "작업 실패";
+"malware.label.detected" = "탐지된 항목 %d";
+"malware.label.detected.plain" = "탐지된 항목";
+"malware.label.quarantined" = "격리된 항목 %d";
+"malware.label.quarantined.plain" = "격리된 항목";
+
+/* Project Security */
+"sidebar.item.projectSecurity" = "프로젝트 보안";
+"projectSecurity.title" = "프로젝트 보안";
+"projectSecurity.subtitle" = "프로젝트 폴더 읽기 전용 검사";
+"projectSecurity.info" = "선택한 폴더의 현재 파일에서 노출된 비밀정보, 위험한 설치 스크립트와 설정을 찾고, 동의하면 잠금 파일에 고정된 의존성 버전의 알려진 취약점도 찾습니다. 읽기만 합니다. 폴더의 파일을 바꾸거나 명령을 실행하지 않고, Git 히스토리는 읽지 않습니다.";
+"projectSecurity.folder" = "프로젝트 폴더";
+"projectSecurity.noFolderChosen" = "선택한 폴더 없음";
+"projectSecurity.chooseFolder" = "폴더 선택…";
+"projectSecurity.panel" = "검사할 프로젝트 폴더를 고르세요.";
+"projectSecurity.noFolder" = "검사할 프로젝트 폴더를 선택하세요";
+"projectSecurity.ready" = "이 폴더를 검사할 준비가 되었습니다";
+"projectSecurity.readOnly" = "파일을 읽기만 합니다. 바꾸거나 실행하지 않습니다.";
+"projectSecurity.scan" = "보안 검사";
+"projectSecurity.scanning" = "프로젝트를 검사하는 중…";
+"projectSecurity.progress.listing" = "파일 %@개 찾음";
+"projectSecurity.progress.reading" = "파일 %2$@개 중 %1$@개 확인";
+"projectSecurity.failed" = "폴더를 검사하지 못했습니다. 폴더를 다시 선택하거나 한 번 더 시도하세요.";
+"projectSecurity.summary" = "높음 %1$d, 중간 %2$d, 낮음 %3$d, 확인 필요 %4$d";
+"projectSecurity.count" = "%1$@ %2$d";
+"projectSecurity.empty" = "문제를 찾지 못했습니다";
+"projectSecurity.empty.detail" = "현재 파일 기준입니다. Git 히스토리와 지원하지 않는 잠금 파일은 검사하지 않았습니다.";
+"projectSecurity.showIgnored" = "무시한 항목 %d개 보기";
+"projectSecurity.testCode" = "테스트 코드";
+"projectSecurity.testCode.group" = "테스트 코드 (%d)";
+"projectSecurity.testCode.detail" = "테스트와 테스트 데이터에서 발견됨. 예시 값이 많아 한 단계 낮췄고 위 숫자에는 넣지 않았습니다.";
+"projectSecurity.ignored" = "무시함";
+"projectSecurity.note.currentFiles" = "현재 파일 기준 · Git 히스토리는 읽지 않음";
+"projectSecurity.note.skipped" = "큰 파일·바이너리 %1$d개와 생성 폴더 %2$d개를 건너뜀";
+"projectSecurity.note.truncated" = "처음 2,000개 결과만 표시";
+"projectSecurity.deps.none" = "패키지: 지원하는 잠금 파일 없음";
+"projectSecurity.deps.declined" = "패키지: 검사 안 함 (전송 허용 안 함)";
+"projectSecurity.deps.asking" = "패키지: 보낼지 묻는 중";
+"projectSecurity.deps.checking" = "패키지: OSV.dev에서 확인하는 중…";
+"projectSecurity.deps.checked" = "패키지: %1$d개 확인 · 취약 %2$d개";
+"projectSecurity.deps.partial" = "일부만 확인";
+"projectSecurity.deps.offline" = "패키지: 검사 안 함 (오프라인)";
+"projectSecurity.deps.failed" = "패키지: 검사 안 함 (OSV.dev 응답 없음)";
+"projectSecurity.deps.allow" = "허용…";
+"projectSecurity.deps.retry" = "다시 시도";
+"projectSecurity.deps.unsupported" = "지원 안 함: %@";
+"projectSecurity.severity.high" = "높음";
+"projectSecurity.severity.medium" = "중간";
+"projectSecurity.severity.low" = "낮음";
+"projectSecurity.severity.needsReview" = "확인 필요";
+"projectSecurity.category.all" = "전체";
+"projectSecurity.category.secret" = "키·비밀번호";
+"projectSecurity.category.dependency" = "패키지";
+"projectSecurity.category.pattern" = "위험한 설정";
+"projectSecurity.git.tracked" = "Git에 올라가 있음";
+"projectSecurity.git.localOnly" = "Git에 올라가지 않음";
+"projectSecurity.git.unknown" = "Git 정보 없음";
+"projectSecurity.falsePositive.low" = "낮음";
+"projectSecurity.falsePositive.medium" = "중간";
+"projectSecurity.falsePositive.high" = "높음";
+"projectSecurity.detail.location" = "위치";
+"projectSecurity.detail.reason" = "이유";
+"projectSecurity.detail.fix" = "고치는 법";
+"projectSecurity.detail.evidence" = "해당 줄(가림)";
+"projectSecurity.detail.rule" = "규칙";
+"projectSecurity.detail.falsePositive" = "오탐 가능성";
+"projectSecurity.reveal" = "Finder에서 보기";
+"projectSecurity.open" = "편집기에서 열기";
+"projectSecurity.ignore" = "이 항목 무시";
+"projectSecurity.unignore" = "다시 표시";
+"projectSecurity.spokenLocation" = "%1$@, %2$d번째 줄";
+"projectSecurity.consent.title" = "OSV.dev로 의존성을 확인할까요?";
+"projectSecurity.consent.body" = "패키지의 생태계·이름·버전만 Google이 운영하는 공개 취약점 데이터베이스 OSV.dev로 보냅니다.";
+"projectSecurity.consent.note" = "소스 코드, 파일 경로, 프로젝트 이름은 보내지 않습니다. 설정 › 권한에서 언제든 끌 수 있습니다.";
+"projectSecurity.consent.send" = "보내기";
+"projectSecurity.consent.dontSend" = "보내지 않음";
+"settings.osv.section" = "온라인 조회";
+"settings.osv.title" = "OSV.dev에서 의존성 확인";
+"settings.osv.detail" = "프로젝트 보안이 패키지 생태계·이름·버전만 보냅니다. 허용하기 전에는 꺼져 있습니다.";
+"projectSecurity.secret.problem" = "파일에 비밀 키나 토큰이 있습니다";
+"projectSecurity.secret.generic.problem" = "파일에 비밀 값처럼 보이는 문자열이 있습니다";
+"projectSecurity.secret.file.problem" = "프로젝트에 인증서·키 묶음 파일이 있습니다";
+"projectSecurity.secret.reason.tracked" = "Git이 추적하는 파일이라 저장소를 받은 사람은 누구나 읽을 수 있습니다.";
+"projectSecurity.secret.reason.localOnly" = "Git이 추적하지 않는 파일입니다. 이 Mac의 파일을 읽을 수 있는 사람과 앱만 볼 수 있습니다.";
+"projectSecurity.secret.reason.unknown" = "Git 상태를 확인하지 못해 공유되었는지 알 수 없습니다.";
+"projectSecurity.secret.generic.reason" = "값의 이름과 모양만 보고 찾았습니다. 실제 비밀 값인지 확인하세요.";
+"projectSecurity.secret.fix" = "값을 폐기하고 새로 발급한 뒤 환경 변수나 키체인에 보관하세요.";
+"projectSecurity.secret.file.fix" = "키 묶음은 프로젝트 폴더와 Git 밖에 두고, 공유되었다면 교체하세요.";
+"projectSecurity.dependency.problem" = "%1$@ %2$@에 알려진 취약점이 있습니다";
+"projectSecurity.dependency.reason" = "OSV.dev 권고: %@";
+"projectSecurity.dependency.fix" = "%@ 이상으로 업데이트하세요.";
+"projectSecurity.dependency.fix.unknown" = "권고를 확인하고 수정된 버전으로 업데이트하세요.";
+"projectSecurity.rule.install-script-remote-exec.problem" = "설치 스크립트가 코드를 내려받아 실행합니다";
+"projectSecurity.rule.install-script-remote-exec.reason" = "npm은 설치할 때마다 이 스크립트를 실행하므로, 그 주소를 손에 넣은 사람은 프로젝트를 설치하는 모든 컴퓨터에서 코드를 실행할 수 있습니다.";
+"projectSecurity.rule.install-script-remote-exec.fix" = "스크립트를 저장소에 넣거나 체크섬으로 고정하고, 설치 훅이 아니라 직접 실행하세요.";
+"projectSecurity.rule.pipe-to-shell.problem" = "내려받은 내용을 셸로 바로 실행합니다";
+"projectSecurity.rule.pipe-to-shell.reason" = "내려받은 내용을 확인 없이 실행하므로, 바뀌거나 가로챈 파일도 그대로 실행됩니다.";
+"projectSecurity.rule.pipe-to-shell.fix" = "파일로 내려받아 체크섬이나 서명을 확인한 뒤 실행하세요.";
+"projectSecurity.rule.obfuscated-exec.problem" = "인코딩되거나 내려받은 텍스트를 명령으로 실행합니다";
+"projectSecurity.rule.obfuscated-exec.reason" = "실행 전에 디코딩하거나 eval하면 실제로 무엇이 실행되는지 숨겨지며, 악성 코드를 넣는 흔한 방법입니다.";
+"projectSecurity.rule.obfuscated-exec.fix" = "평범한 명령으로 바꾸고, 출처를 모르면 지우세요.";
+"projectSecurity.rule.js-tls-verification-disabled.problem" = "Node.js 연결의 인증서 확인이 꺼져 있습니다";
+"projectSecurity.rule.js-tls-verification-disabled.reason" = "인증서를 확인하지 않으면 네트워크 경로에 있는 누구나 통신을 읽거나 바꿀 수 있습니다.";
+"projectSecurity.rule.js-tls-verification-disabled.fix" = "이 설정을 지우고, 필요한 인증 기관을 신뢰하도록 설정하세요(예: NODE_EXTRA_CA_CERTS).";
+"projectSecurity.rule.tls-verification-disabled.problem" = "인증서 확인이 꺼져 있습니다";
+"projectSecurity.rule.tls-verification-disabled.reason" = "인증서를 확인하지 않으면 네트워크 경로에 있는 누구나 통신을 읽거나 바꿀 수 있습니다.";
+"projectSecurity.rule.tls-verification-disabled.fix" = "이 설정을 지우고, 필요한 인증서를 신뢰 저장소에 추가하세요.";
+"projectSecurity.rule.insecure-registry.problem" = "검증된 HTTPS가 아닌 레지스트리에서 패키지를 받습니다";
+"projectSecurity.rule.insecure-registry.reason" = "평문 HTTP, trusted-host, 꺼진 체크섬 설정이 있으면 전송 중에 패키지가 바뀔 수 있습니다.";
+"projectSecurity.rule.insecure-registry.fix" = "https:// 레지스트리를 쓰고 체크섬 검증을 켜 두세요.";
+"projectSecurity.rule.extra-index-url.problem" = "pip가 공개 인덱스와 추가 인덱스를 함께 씁니다";
+"projectSecurity.rule.extra-index-url.reason" = "pip는 두 인덱스 중 더 높은 버전을 고르므로, 사설 패키지와 이름이 같은 공개 패키지가 대신 설치될 수 있습니다(의존성 혼동).";
+"projectSecurity.rule.extra-index-url.fix" = "공개 인덱스를 대신 받아 주는 인덱스 하나만 쓰거나, --require-hashes로 해시를 고정하세요.";
+"projectSecurity.rule.unpinned-git-dependency.problem" = "Git 의존성이 커밋으로 고정되어 있지 않습니다";
+"projectSecurity.rule.unpinned-git-dependency.reason" = "브랜치나 태그는 옮겨질 수 있어, 나중에 설치하면 검토한 것과 다른 코드를 받을 수 있습니다.";
+"projectSecurity.rule.unpinned-git-dependency.fix" = "의존성을 전체 커밋 해시로 고정하세요.";
+"projectSecurity.rule.actions-pr-target-checkout.problem" = "pull_request_target 워크플로가 풀 리퀘스트 코드를 체크아웃합니다";
+"projectSecurity.rule.actions-pr-target-checkout.reason" = "pull_request_target은 저장소의 비밀 값과 쓰기 토큰을 가지고 실행되므로, 거기서 포크의 코드를 실행하면 이것들이 새어 나갈 수 있습니다.";
+"projectSecurity.rule.actions-pr-target-checkout.fix" = "기여자 코드는 pull_request 워크플로에서 빌드하거나, 체크아웃한 코드를 실행하지 마세요.";
+"projectSecurity.rule.actions-script-injection.problem" = "워크플로가 신뢰할 수 없는 이벤트 값을 스크립트에 넣습니다";
+"projectSecurity.rule.actions-script-injection.reason" = "제목, 본문, 브랜치 이름은 이슈나 풀 리퀘스트를 여는 누구나 정할 수 있고, 셸 스크립트의 일부로 실행됩니다.";
+"projectSecurity.rule.actions-script-injection.fix" = "값을 환경 변수로 넘기고 스크립트에서 따옴표로 감싸세요.";
+"projectSecurity.rule.actions-unpinned-action.problem" = "외부 액션이 커밋으로 고정되어 있지 않습니다";
+"projectSecurity.rule.actions-unpinned-action.reason" = "v1 같은 태그는 새 코드로 옮겨질 수 있고, 그 코드는 워크플로의 비밀 값과 함께 실행됩니다.";
+"projectSecurity.rule.actions-unpinned-action.fix" = "액션을 전체 커밋 해시로 고정하고, 버전은 주석으로 남기세요.";
+"projectSecurity.rule.actions-write-all.problem" = "워크플로가 모든 쓰기 권한을 줍니다";
+"projectSecurity.rule.actions-write-all.reason" = "외부 액션을 포함한 모든 단계가 코드를 푸시하고 릴리스를 바꿀 수 있는 토큰을 받습니다.";
+"projectSecurity.rule.actions-write-all.fix" = "작업에 필요한 권한만 주세요. 예: contents: read";
+"projectSecurity.rule.js-dynamic-exec.problem" = "실행 중에 만든 문자열을 코드로 실행합니다";
+"projectSecurity.rule.js-dynamic-exec.reason" = "문자열의 일부라도 외부에서 오면 임의의 코드나 명령이 실행될 수 있습니다. 정적 검사로는 출처를 알 수 없습니다.";
+"projectSecurity.rule.js-dynamic-exec.fix" = "eval과 new Function을 피하고, 명령은 문자열을 만들지 말고 인자 배열(execFile, spawn)로 넘기세요.";
+"projectSecurity.rule.python-shell-exec.problem" = "Python이 실행 중에 만든 셸 명령이나 코드를 실행합니다";
+"projectSecurity.rule.python-shell-exec.reason" = "명령의 일부라도 외부에서 오면 다른 명령이 실행될 수 있습니다. 정적 검사로는 출처를 알 수 없습니다.";
+"projectSecurity.rule.python-shell-exec.fix" = "shell=True 없이 인자를 리스트로 넘기고, eval과 exec를 피하세요.";
+"projectSecurity.rule.python-unsafe-deserialization.problem" = "Python이 안전하지 않은 형식으로 객체를 읽습니다";
+"projectSecurity.rule.python-unsafe-deserialization.reason" = "pickle, marshal, 안전한 로더가 없는 yaml.load는 신뢰할 수 없는 데이터를 읽는 동안 코드를 실행할 수 있습니다.";
+"projectSecurity.rule.python-unsafe-deserialization.fix" = "JSON이나 yaml.safe_load를 쓰고, pickle은 직접 만든 데이터에만 쓰세요.";
+"projectSecurity.rule.env-file-tracked.problem" = "환경 파일을 Git이 추적합니다";
+"projectSecurity.rule.env-file-tracked.reason" = ".env 파일에는 보통 비밀번호와 키가 들어 있고, 한 번 커밋되면 나중에 지워도 히스토리에 남습니다.";
+"projectSecurity.rule.env-file-tracked.fix" = "Git에서 빼고(git rm --cached) .gitignore에 추가한 뒤, 들어 있던 값을 바꾸세요.";
+
+/* AI Workspace */
+"sidebar.item.aiWorkspace" = "AI 작업 공간";
+"aiWorkspace.title" = "AI 작업 공간";
+"aiWorkspace.subtitle" = "AI 코딩 도구가 세션을 보관하는 곳을 프로젝트별로 봅니다. 고른 기록을 휴지통으로 옮깁니다.";
+"aiWorkspace.info" = "세션 파일마다 앞부분만 읽어 폴더, 시각, 브랜치, 버전을 확인합니다. 대화, 프롬프트, 코드는 읽지 않으며 아무것도 보내지 않습니다. 고른 기록만 한 번 확인한 뒤 휴지통으로 옮기고, 로그인·설정 파일은 건드리지 않습니다.";
+"aiWorkspace.folder.none" = "선택 안 함";
+"aiWorkspace.choose" = "선택…";
+"aiWorkspace.hiddenHint" = ".claude, .codex 같은 숨김 폴더가 패널에 보이지 않으면 ⌘⇧.(마침표)를 누르세요.";
+"aiWorkspace.editors.on" = "VS Code, Cursor, Windsurf는 Library 접근 권한으로 읽습니다.";
+"aiWorkspace.editors.off" = "VS Code, Cursor, Windsurf는 시스템 정크나 개발자 정크에서 Library 접근을 허용하면 표시됩니다.";
+"aiWorkspace.noFolder" = "AI 도구의 세션 폴더를 선택하세요";
+"aiWorkspace.noFolder.detail" = "Claude Code는 홈 폴더의 .claude에, Codex는 .codex에 보관합니다.";
+"aiWorkspace.ready" = "세션 폴더를 읽을 준비가 되었습니다";
+"aiWorkspace.ready.detail" = "파일마다 앞부분만 읽고 아무것도 보내지 않습니다.";
+"aiWorkspace.chooseFolder" = "폴더 선택…";
+"aiWorkspace.scan" = "확인";
+"aiWorkspace.scanning" = "세션 폴더를 읽는 중…";
+"aiWorkspace.failed" = "선택한 폴더를 읽을 수 없습니다.";
+"aiWorkspace.empty" = "세션이 없습니다";
+"aiWorkspace.empty.detail" = "선택한 폴더에 Claude Code나 Codex 세션이 없습니다.";
+"aiWorkspace.summary" = "프로젝트 %d개";
+"aiWorkspace.chip" = "%1$@ · %2$@ · %3$@";
+"aiWorkspace.filter.all" = "전체";
+"aiWorkspace.filter.missing" = "프로젝트 없음";
+"aiWorkspace.filter.unknown" = "확인 불가";
+"aiWorkspace.filter.unused" = "6개월 이상 사용 안 함";
+"aiWorkspace.unknown.note" = "프로젝트 %d개는 확인할 수 없습니다. 프로젝트가 있는 상위 폴더를 허용하면 확인됩니다.";
+"aiWorkspace.allowParent" = "폴더 허용…";
+"aiWorkspace.devJunk" = "빌드·임시 파일은 개발자 정크에서 정리";
+"aiWorkspace.review" = "검토";
+"aiWorkspace.worktrees" = "저장소가 더 이상 기억하지 않는 Codex worktree: %1$d개 · %2$@";
+"aiWorkspace.emptyFolder" = "%@용으로 선택한 폴더에 세션이 없습니다";
+"aiWorkspace.presence.present" = "프로젝트 폴더가 있습니다";
+"aiWorkspace.presence.missing" = "프로젝트 폴더가 더 이상 없습니다";
+"aiWorkspace.presence.unknown" = "프로젝트 폴더를 확인할 수 없습니다";
+"aiWorkspace.badge.missing" = "없음";
+"aiWorkspace.badge.unknown" = "확인 불가";
+"aiWorkspace.detail.location" = "폴더";
+"aiWorkspace.detail.presence" = "상태";
+"aiWorkspace.detail.branch" = "최근 브랜치";
+"aiWorkspace.detail.sessions" = "세션";
+"aiWorkspace.usage" = "%1$@ · %2$@ · 최근 활동 %3$@";
+"aiWorkspace.session.started" = "시작 %@";
+"aiWorkspace.session.modified" = "마지막 사용 %@";
+"aiWorkspace.inUse" = "지금 사용 중일 수 있음";
+"aiWorkspace.editorRunning" = "%@가 실행 중이라 선택할 수 없음";
+"aiWorkspace.moreSessions" = "목록에 없는 세션 %d개 더";
+"aiWorkspace.purpose.sessions" = "대화를 이어 갈 때 사용됩니다.";
+"aiWorkspace.purpose.editor" = "이 폴더의 편집기 상태와 채팅 기록입니다.";
+"folderAccess.panel.hidden" = ".claude나 .codex 같은 AI 도구 폴더를 선택하세요. 숨김 폴더가 표시됩니다.";
+
+/* Result summaries */
+"result.details" = "자세히";
+"error.plain.scanFailed" = "검사를 끝내지 못했습니다. 다시 시도하거나 폴더를 다시 고르세요.";
+"error.plain.cleanupFailed" = "더 옮긴 항목은 없습니다. 다시 검사한 뒤 시도하세요.";
+"error.plain.notAllowed" = "여기서는 할 수 없는 작업입니다. 다시 검사해 할 수 있는 일을 확인하세요.";
+"error.plain.unavailable" = "읽을 수 없었습니다. 아직 그 자리에 있는지 확인한 뒤 다시 검사하세요.";
+"error.plain.changed" = "검사 뒤에 바뀐 것이 있습니다. 다시 검사하세요.";
+"error.plain.notFound" = "더 이상 그 자리에 없습니다. 다시 검사하세요.";
+"error.plain.internal" = "문제가 생겼습니다. 다시 시도하세요.";
+"result.scanFailed.title" = "검사를 끝내지 못했습니다";
+"result.nothingToDo" = "할 일 없음";
+"result.note.someUnchecked" = "일부 파일을 확인하지 못했습니다";
+"result.uncheckedReasons" = "확인하지 못한 이유";
+"scanIssue.plain.tooLarge" = "너무 커서 건너뛴 파일";
+"scanIssue.plain.limit" = "한 번에 검사할 수 있는 양이나 시간을 넘음";
+"scanIssue.plain.archive" = "열어 볼 수 없는 압축 파일";
+"scanIssue.plain.encrypted" = "암호가 걸린 압축 파일";
+"scanIssue.plain.permission" = "읽을 권한이 없는 파일";
+"scanIssue.plain.unavailable" = "검사 중 옮겨졌거나 열 수 없던 파일";
+"scanIssue.plain.changed" = "검사 중에 바뀐 파일";
+"scanIssue.plain.longPath" = "경로가 너무 긴 파일";
+"malware.subtitle.results" = "선택한 폴더의 검사 결과";
+"malware.result.clean" = "위협이 발견되지 않았습니다";
+"malware.result.threats" = "위협 %d개를 찾았습니다";
+"malware.result.filesScanned" = "검사한 파일";
+"malware.result.duration" = "걸린 시간";
+"projectSecurity.result.clean" = "문제가 발견되지 않았습니다";
+"projectSecurity.result.items" = "확인할 항목 %d개";
+"projectSecurity.result.testCodeNote" = "테스트 코드 항목 %d개는 따로 모았습니다";
+"projectSecurity.result.showFirst" = "가장 중요한 항목 보기";
+"result.chooseBelow" = "아래에서 항목을 고르세요";
+"systemJunk.result.found" = "정리할 수 있는 시스템 정크: %@";
+"duplicates.result.found" = "최대 %@ 확보 가능";
+"similarImages.result.found" = "옮길 수 있는 비슷한 사진: %@";
+"largeOldFiles.result.found" = "조건에 맞는 파일 %lld개, 모두 %@";
+"downloads.result.found" = "검토할 수 있는 다운로드 항목: %@";
+"devjunk.result.found" = "정리할 수 있는 개발자 캐시: %@";
+"devjunk.result.none" = "정리할 개발자 캐시가 없습니다";
+"brokenprefs.result.clean" = "깨진 설정 파일이 없습니다";
+"brokenprefs.result.suspected" = "깨진 것으로 보이는 파일 %ld개";
+"aiWorkspace.result.total" = "AI 코딩 도구가 보관 중인 기록: %@";
+"projectSecurity.secret.fix.localOnly" = "이 파일은 Git에 올라가 있지 않습니다. 실제 키라면 안전한 곳에 보관만 하세요.";
+"projectSecurity.secret.fix.unknown" = "실제 키라면 이 파일을 공유하지 말고 안전한 곳에 보관하세요.";
+"aiWorkspace.chip.empty" = "%@ · 기록 없음";
+"aiWorkspace.chip.running" = "실행 중";
+"aiWorkspace.a11y.selectTool" = "%@ 전체";
+"aiWorkspace.unit.sessions" = "세션 %d개";
+"aiWorkspace.unit.workspaces" = "작업 공간 %d개";
+"aiWorkspace.settingsGroup" = "홈·설정 폴더 (%d)";
+"aiWorkspace.settingsGroup.detail" = "프로젝트가 아닌 곳에서 시작한 세션입니다.";
+"aiWorkspace.noProject" = "프로젝트 정보 없음";
+"aiWorkspace.noProject.detail" = "앞부분에 작업 폴더가 적혀 있지 않은 세션과 압축된 Codex 세션입니다.";
+"aiWorkspace.reveal" = "Finder에서 보기";
+"aiWorkspace.confirm.group" = "%1$@ · %2$@";
+"aiWorkspace.confirm.resume" = "이 대화는 다시 이어 갈 수 없게 됩니다.";
+"aiWorkspace.confirm.left" = "고른 기록 중 %d개는 사용 중이거나 검사 뒤에 바뀌어서 제외했습니다.";
+"aiWorkspace.review.none" = "고른 기록을 지금 옮길 수 없습니다. 사용 중이거나 검사 뒤에 바뀌었습니다. 다시 검사하세요.";
+"aiWorkspace.clean.refused" = "아무것도 옮기지 않았습니다. 다시 검사한 뒤 시도하세요.";
+
+/* Menu bar */
+"menubar.disk.free" = "%1$@ 남음 · 전체 %2$@";
+"menubar.disk.unavailable" = "디스크 공간을 알 수 없습니다";
+"menubar.cleanable" = "정리할 수 있는 공간 %@ (마지막 검사 기준)";
+"menubar.notChecked" = "아직 검사하지 않았습니다";
+"menubar.openApp" = "Emerald Core 열기";
+"onboarding.menuBar.toggle" = "메뉴 막대에 표시";
+"onboarding.menuBar.detail" = "여유 공간을 바로 볼 수 있습니다. 설정에서 언제든 끌 수 있습니다.";
+
+/* Purge-style cleaning experience (2026-11-19) */
+"sizeCompare.roomFor" = "%@ 분량의 공간";
+"sizeCompare.photo.one" = "사진 한 장";
+"sizeCompare.photo.many" = "사진 %@장";
+"sizeCompare.song.one" = "노래 한 곡";
+"sizeCompare.song.many" = "노래 %@곡";
+"sizeCompare.app.one" = "큰 앱 하나";
+"sizeCompare.app.many" = "큰 앱 %@개";
+"sizeCompare.hdMovie.one" = "HD 영화 한 편";
+"sizeCompare.hdMovie.many" = "HD 영화 %@편";
+"sizeCompare.systemUpdate.one" = "시스템 업데이트 한 번";
+"sizeCompare.systemUpdate.many" = "시스템 업데이트 %@번";
+"sizeCompare.movie4K.one" = "4K 영화 한 편";
+"sizeCompare.movie4K.many" = "4K 영화 %@편";
+"sizeCompare.game.one" = "대용량 게임 하나";
+"sizeCompare.game.many" = "대용량 게임 %@개";
+"cleaning.ofTotal" = "전체 %@ 중";
+"cleanupResult.hero.deleted" = "바로 삭제됨";
+"cleanupResult.hero.trash" = "휴지통으로 옮겨짐";
+"cleanupResult.hero.mixed" = "바로 삭제 및 휴지통 이동";
+"cleanupResult.doneIn" = "%@ 만에 완료";
+"cleanupConfirm.freed.delete" = "%@ 확보 예정";
+"cleanupConfirm.freed.trash" = "휴지통으로 %@ 이동 예정";
+"cleanupConfirm.freed.mixed" = "휴지통으로 %1$@ 이동, %2$@ 확보 예정";
+
+/* Common result header (2026-11-19) */
+"resultHeader.filter.all" = "전체";
+"resultHeader.filter.safe" = "정리해도 안전";
+"resultHeader.filter.checkFirst" = "먼저 확인";
+"resultHeader.selectAllSafe" = "안전한 항목 모두 선택";
+"resultHeader.selectCheckFirst" = "'먼저 확인' 항목 %lld개 선택 (%@)";
+"resultHeader.selectCheckFirst.one" = "'먼저 확인' 항목 1개 선택 (%@)";
+"resultHeader.alsoSelectCheckFirst" = "'먼저 확인' 항목 %lld개도 선택 (%@)";
+"resultHeader.alsoSelectCheckFirst.one" = "'먼저 확인' 항목 1개도 선택 (%@)";
+"resultHeader.checkFirst.help" = "'먼저 확인' 항목에는 지우면 아쉬운 것이 있을 수 있습니다. 정리하기 전에 살펴보세요.";
+"resultHeader.items" = "항목 %lld개";
+"resultHeader.items.one" = "항목 1개";
+"resultHeader.toFree" = "%@ 확보 예정";
+"resultHeader.sort.a11y" = "정렬: %@";
+"resultHeader.chip.a11y" = "%@, 항목 %lld개";
+
+/* Sidebar sizes (2026-11-19) */
+"sidebar.badge.a11y" = "최근 검사에서 %@ 발견";
+"sidebar.trashMoved" = "Emerald가 휴지통으로 옮김(30일): %@";
+"sidebar.trashMoved.help" = "휴지통의 크기가 아니라 최근 30일 동안 Emerald가 휴지통으로 옮긴 양입니다. 휴지통을 비우면 이 공간이 확보됩니다.";
+
+/* Purge's Overview list (2026-11-19) */
+"overview.scanEverything" = "모두 검사";
+"overview.scanEverything.help" = "정리해도 안전한 캐시, 로그, 개발 도구 캐시를 검사합니다.";
+"overview.cleanSafeItems" = "안전한 항목 정리";
+"overview.cleanSafeItems.help" = "정리해도 안전한 항목을 검사한 뒤, 정리하기 전에 한 번 확인합니다.";
+"overview.row.safeToClean" = "%@ 정리해도 안전";
+"overview.row.nothingSafe" = "정리해도 안전한 항목 없음";
+"overview.rest.everythingElse.detail" = "macOS, 앱 데이터, 문서";
+"overview.rest.purgeable" = "제거 가능 공간";
+"overview.rest.purgeable.detail" = "공간이 필요하면 macOS가 스스로 비웁니다";
+"overview.rest.purgeable.info" = "공간이 필요할 때 macOS가 스스로 되찾는 공간입니다. 로컬 Time Machine 스냅샷, 이 Mac에 보관된 iCloud 파일, macOS가 관리하는 캐시가 포함됩니다. 시스템 설정에서는 사용 중으로 계산됩니다.";
+"overview.rest.free.detail" = "새 파일에 쓸 수 있는 공간";
+"resultHeader.chip.a11y.one" = "%@, 항목 1개";
+"sizeCompare.roomForAfterTrash" = "휴지통을 비우면 %@ 분량의 공간";
+"storage.review.leftOut" = "고른 항목 %d개는 보여 준 뒤 바뀌어서 뺐습니다.";
+"aiWorkspace.sessions.sort" = "세션 정렬";
+"aiWorkspace.sessions.sort.size" = "큰 것부터";
+"aiWorkspace.sessions.sort.date" = "최근 사용순";
+"aiWorkspace.session.subagent" = "하위 에이전트";
+"aiWorkspace.session.locked" = "잠김";
+"aiWorkspace.inUse.leftOut" = "%d개는 사용 중이라 제외됨";
+"devprojects.skippedInUse.named" = "사용 중이라 건너뛴 프로젝트 %1$d개: %2$@";
+"devprojects.skippedRecent.count" = "최근에 바뀌어 숨긴 프로젝트 %d개";
+"devprojects.showRecent" = "최근 변경된 프로젝트도 보기";
+"devprojects.subtitle" = "오래 손대지 않은 프로젝트의 빌드 폴더를 찾습니다.";
+"overview.lastScan.segment" = "%@ (지난 검사)";
+"update.available.title" = "Emerald Core %@ 버전이 나왔습니다";
+"update.available.message" = "지금 버전은 %@입니다. Releases 페이지에서 새 버전을 받으세요.";
+"update.upToDate.title" = "최신 버전입니다";
+"update.upToDate.message" = "%@ 버전이 최신 릴리스입니다.";
+"update.failed.title" = "업데이트를 확인하지 못했습니다";
+"update.failed.message" = "GitHub에 연결하지 못했습니다. 인터넷 연결을 확인하거나 Releases 페이지를 직접 열어 보세요.";
+"update.openReleases" = "Releases 페이지 열기";
+"update.later" = "나중에";

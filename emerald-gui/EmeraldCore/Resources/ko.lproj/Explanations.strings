@@ -1,0 +1,207 @@
+/* App Caches explanations shown on this Mac, translated for Emerald Core. The English text in
+   explanations.json (Purge, MIT, © 2026 Jithin Sabu, commit 7ef6695) is the key and the fallback;
+   matching rules and safety tags stay in explanations.json. */
+
+/* adprivacyd */
+"Apple Ad Privacy" = "Apple 광고 개인정보 보호";
+"This is temporary data used by Apple's privacy-focused advertising system. Deleting it is safe and has no effect on your apps or personal data." = "Apple의 개인정보 보호 중심 광고 시스템이 쓰는 임시 데이터입니다. 삭제해도 안전하며 앱이나 개인 데이터에 영향이 없습니다.";
+
+/* akd */
+"Apple Key Service" = "Apple 키 서비스";
+"This is used by the Apple background service that handles authentication and security keys. Deleting it can prompt you to re-authenticate." = "인증과 보안 키를 처리하는 Apple 백그라운드 서비스가 사용합니다. 삭제하면 다시 인증하라는 요청이 나올 수 있습니다.";
+
+/* amp-library-agent */
+"Apple Music Library" = "Apple Music 보관함";
+"Temporary data for your Apple Music library. Nothing is lost, but Apple Music may take a while to rebuild your library view." = "Apple Music 보관함의 임시 데이터입니다. 잃는 것은 없지만 Apple Music이 보관함 화면을 다시 만드는 데 시간이 걸릴 수 있습니다.";
+
+/* amsaccountsd */
+"App Store Accounts" = "App Store 계정";
+"This supports the App Store's sign-in and account system. Deleting it can prompt you to sign in to the App Store again." = "App Store 로그인과 계정 시스템을 지원합니다. 삭제하면 App Store에 다시 로그인하라는 요청이 나올 수 있습니다.";
+
+/* amsengagementd */
+"App Store Notifications" = "App Store 알림";
+"This folder stores temporary data related to App Store recommendations and notifications. It is completely safe to delete and will be rebuilt automatically." = "App Store 추천과 알림 관련 임시 데이터를 저장하는 폴더입니다. 삭제해도 완전히 안전하며 자동으로 다시 만들어집니다.";
+
+/* apple-media-services */
+"Apple Media Services" = "Apple 미디어 서비스";
+"Temporary data for the App Store, Apple TV and Apple Music. Safe to delete; these services rebuild it as needed." = "App Store, Apple TV, Apple Music의 임시 데이터입니다. 삭제해도 안전하며 각 서비스가 필요할 때 다시 만듭니다.";
+
+/* apple-python-cache */
+"Apple Python Cache" = "Apple Python 캐시";
+"Compiled files for the Python that comes with the macOS developer tools. Safe to delete; Python recreates them when it next runs." = "macOS 개발자 도구에 포함된 Python의 컴파일된 파일입니다. 삭제해도 안전하며 Python이 다음 실행 때 다시 만듭니다.";
+
+/* appleaccountd */
+"Apple ID Service" = "Apple ID 서비스";
+"This is used by the service that manages your Apple ID on your Mac. Deleting it can prompt you to sign in to your Apple ID again." = "Mac에서 Apple ID를 관리하는 서비스가 사용합니다. 삭제하면 Apple ID에 다시 로그인하라는 요청이 나올 수 있습니다.";
+
+/* appstoreagent */
+"App Store Agent" = "App Store 에이전트";
+"This contains temporary files used by the App Store to manage downloads and updates in the background. It is safe to delete and will be recreated automatically." = "App Store가 백그라운드에서 다운로드와 업데이트를 관리할 때 쓰는 임시 파일입니다. 삭제해도 안전하며 자동으로 다시 만들어집니다.";
+
+/* authentication-services */
+"Sign In with Apple" = "Apple로 로그인";
+"This supports the 'Sign in with Apple' feature used by apps and websites. Deleting it can sign you out and require signing in again." = "앱과 웹사이트가 쓰는 'Apple로 로그인' 기능을 지원합니다. 삭제하면 로그아웃되어 다시 로그인해야 할 수 있습니다.";
+
+/* businessservicesd */
+"Apple Business Services" = "Apple 비즈니스 서비스";
+"This holds temporary data for Apple's business and organisation account features. It is safe to delete and will be regenerated automatically." = "Apple의 비즈니스·조직 계정 기능에 쓰는 임시 데이터입니다. 삭제해도 안전하며 자동으로 다시 만들어집니다.";
+
+/* cache-delete */
+"System Cache Manager" = "시스템 캐시 관리자";
+"This is a folder used by macOS itself to manage and clean up other temporary files. It is safe to delete." = "macOS가 다른 임시 파일을 관리하고 정리하는 데 쓰는 폴더입니다. 삭제해도 안전합니다.";
+
+/* chrome */
+"Google Chrome" = "Google Chrome";
+"Google Chrome's temporary browsing data, such as website caches and previews. Websites may load a little slower until Chrome rebuilds it." = "웹사이트 캐시와 미리보기 같은 Google Chrome의 임시 탐색 데이터입니다. Chrome이 다시 만들 때까지 웹사이트가 조금 느리게 열릴 수 있습니다.";
+
+/* chrono */
+"Widgets Cache" = "위젯 캐시";
+"Saved snapshots of your desktop and Notification Center widgets. Safe to delete; widgets draw themselves again and may look blank for a moment until they do." = "데스크탑과 알림 센터 위젯의 저장된 스냅샷입니다. 삭제해도 안전하며, 위젯이 다시 그려질 때까지 잠시 비어 보일 수 있습니다.";
+
+/* claude-cli-cache */
+"Claude Code Logs" = "Claude Code 로그";
+"Logs that Claude Code writes for its MCP servers, one folder per project. Safe to delete; new logs are written as you use it." = "Claude Code가 MCP 서버용으로 프로젝트마다 남기는 로그입니다. 삭제해도 안전하며 사용하면 새 로그가 기록됩니다.";
+
+/* cleanmymac */
+"CleanMyMac" = "CleanMyMac";
+"Temporary files stored by CleanMyMac itself. Safe to delete and CleanMyMac will rebuild them automatically." = "CleanMyMac 자체가 저장한 임시 파일입니다. 삭제해도 안전하며 CleanMyMac이 자동으로 다시 만듭니다.";
+
+/* cloud-telemetry */
+"Apple Usage Reports" = "Apple 사용 보고서";
+"This stores temporary data that Apple uses for anonymous usage analytics. Deleting it is completely safe and causes no issues." = "Apple이 익명 사용 분석에 쓰는 임시 데이터입니다. 삭제해도 완전히 안전하며 문제가 생기지 않습니다.";
+
+/* cloudkit */
+"iCloud Data Sync" = "iCloud 데이터 동기화";
+"Data your Mac uses to sync with iCloud. Nothing is lost from iCloud, but apps must sync again afterwards, which can take time on a slow connection." = "Mac이 iCloud와 동기화할 때 쓰는 데이터입니다. iCloud에서 잃는 것은 없지만 이후 앱이 다시 동기화해야 하며, 연결이 느리면 시간이 걸릴 수 있습니다.";
+
+/* container-managerd */
+"App Sandbox Manager" = "앱 샌드박스 관리자";
+"Used by the macOS service that manages each app's private storage. Usually safe to delete, but some apps may need to set their storage up again." = "각 앱의 전용 저장 공간을 관리하는 macOS 서비스가 사용합니다. 보통 삭제해도 안전하지만 일부 앱은 저장 공간을 다시 설정해야 할 수 있습니다.";
+
+/* crashreports */
+"Crash Reports" = "충돌 보고서";
+"Records of app crashes saved by macOS. Safe to delete. These are only useful if you are reporting a bug to an app developer." = "macOS가 저장한 앱 충돌 기록입니다. 삭제해도 안전합니다. 앱 개발자에게 버그를 보고할 때만 쓸모가 있습니다.";
+
+/* dataaccessd */
+"Contacts & Calendar Sync" = "연락처·캘린더 동기화";
+"Used by the service that syncs your contacts and calendars. Nothing is lost, but your Mac downloads them again and they may be missing briefly." = "연락처와 캘린더를 동기화하는 서비스가 사용합니다. 잃는 것은 없지만 Mac이 다시 내려받으며 잠시 보이지 않을 수 있습니다.";
+
+/* dictionary-services */
+"Dictionary Cache" = "사전 캐시";
+"Temporary data for the macOS Dictionary and Look Up. Safe to delete; it is rebuilt the next time you look up a word." = "macOS 사전과 찾아보기 기능의 임시 데이터입니다. 삭제해도 안전하며 다음에 단어를 찾을 때 다시 만들어집니다.";
+
+/* duetexpertd */
+"Siri Intelligence Engine" = "Siri 인텔리전스 엔진";
+"Apple's on-device intelligence that powers Siri Suggestions and app predictions. Deleting it resets what it has learned about how you use your Mac." = "Siri 제안과 앱 예측을 제공하는 Apple의 기기 내 인텔리전스입니다. 삭제하면 Mac 사용 방식에 대해 학습한 내용이 초기화됩니다.";
+
+/* e5bundlecache */
+"Apple ML Model Cache" = "Apple ML 모델 캐시";
+"Compiled machine learning models that macOS features such as Photos and Live Text use. macOS compiles them again when needed, using some processor time." = "사진, 라이브 텍스트 같은 macOS 기능이 쓰는 컴파일된 머신러닝 모델입니다. 필요할 때 macOS가 프로세서 시간을 들여 다시 컴파일합니다.";
+
+/* feature-access-agent */
+"Feature Permissions" = "기능 권한";
+"This temporary folder helps macOS manage which features and capabilities apps are allowed to use. It is safe to delete and will be rebuilt automatically." = "앱이 쓸 수 있는 기능과 권한을 macOS가 관리하도록 돕는 임시 폴더입니다. 삭제해도 안전하며 자동으로 다시 만들어집니다.";
+
+/* feedbacklogger */
+"Apple Feedback Logger" = "Apple 피드백 로거";
+"This stores temporary logs that are sent to Apple as diagnostic feedback. Deleting it is completely safe." = "Apple에 진단 피드백으로 보내는 임시 로그를 저장합니다. 삭제해도 완전히 안전합니다.";
+
+/* figma-agent */
+"Figma Desktop Agent" = "Figma 데스크탑 에이전트";
+"This stores temporary data for Figma's background helper that enables font access and desktop features. It is safe to delete." = "글꼴 접근과 데스크탑 기능을 제공하는 Figma 백그라운드 도우미의 임시 데이터입니다. 삭제해도 안전합니다.";
+
+/* firefox */
+"Firefox Browser" = "Firefox 브라우저";
+"Temporary browsing data stored by Firefox. Deleting it is safe but websites may load a little slower until Firefox rebuilds the cache." = "Firefox가 저장한 임시 탐색 데이터입니다. 삭제해도 안전하지만 Firefox가 캐시를 다시 만들 때까지 웹사이트가 조금 느리게 열릴 수 있습니다.";
+
+/* gamed */
+"Game Center Service" = "Game Center 서비스";
+"This stores temporary data for Apple's Game Center, which manages game scores and achievements. It is safe to delete and will be rebuilt automatically." = "게임 점수와 업적을 관리하는 Apple Game Center의 임시 데이터입니다. 삭제해도 안전하며 자동으로 다시 만들어집니다.";
+
+/* gamekit */
+"GameKit Framework" = "GameKit 프레임워크";
+"This stores temporary data for Apple's gaming framework used by game apps. It is safe to delete and will be rebuilt when a game app is next opened." = "게임 앱이 쓰는 Apple 게임 프레임워크의 임시 데이터입니다. 삭제해도 안전하며 다음에 게임 앱을 열 때 다시 만들어집니다.";
+
+/* geoanalyticsd */
+"Location Analytics" = "위치 분석";
+"This is temporary data used by Apple's location analytics system. Deleting it is completely safe and has no effect on Maps or other apps." = "Apple 위치 분석 시스템이 쓰는 임시 데이터입니다. 삭제해도 완전히 안전하며 지도나 다른 앱에 영향이 없습니다.";
+
+/* helpd */
+"macOS Help System" = "macOS 도움말 시스템";
+"This stores temporary data for the built-in macOS Help viewer. It is safe to delete and the Help system will rebuild it when next opened." = "내장 macOS 도움말 보기의 임시 데이터입니다. 삭제해도 안전하며 다음에 열 때 도움말 시스템이 다시 만듭니다.";
+
+/* homed */
+"Apple Home & HomeKit" = "Apple 홈·HomeKit";
+"Temporary data for the Home app and your connected smart home devices. Nothing is unpaired, but the Home app may be slow or incomplete until it re-syncs." = "홈 앱과 연결된 스마트 홈 기기의 임시 데이터입니다. 연결이 해제되지는 않지만 다시 동기화될 때까지 홈 앱이 느리거나 일부가 안 보일 수 있습니다.";
+
+/* itunes */
+"iTunes & Apple Music" = "iTunes·Apple Music";
+"Temporary data from iTunes and Apple Music, including artwork and media previews. Nothing is lost, but artwork is re-downloaded as you browse." = "아트워크와 미디어 미리보기를 포함한 iTunes와 Apple Music의 임시 데이터입니다. 잃는 것은 없지만 둘러볼 때 아트워크를 다시 내려받습니다.";
+
+/* managedappdistribution */
+"Managed App Service" = "관리형 앱 서비스";
+"This is used by a background service that helps distribute and manage apps, typically in business or school environments. It is safe to delete." = "주로 회사나 학교 환경에서 앱 배포와 관리를 돕는 백그라운드 서비스가 사용합니다. 삭제해도 안전합니다.";
+
+/* maps-tile-cache */
+"Apple Maps Tile Cache" = "Apple 지도 타일 캐시";
+"Map tiles and place data that Apple Maps has downloaded. Nothing is lost, but Maps downloads them again as you browse, which is slower and uses data." = "Apple 지도가 내려받은 지도 타일과 장소 데이터입니다. 잃는 것은 없지만 둘러볼 때 다시 내려받으므로 더 느리고 데이터를 사용합니다.";
+
+/* notion */
+"Notion" = "Notion";
+"Temporary files stored by the Notion app. Safe to delete and Notion will rebuild them when you next open it." = "Notion 앱이 저장한 임시 파일입니다. 삭제해도 안전하며 다음에 열 때 Notion이 다시 만듭니다.";
+
+/* nsurlsessiond */
+"Background Downloads" = "백그라운드 다운로드";
+"This holds state for apps that download content in the background. Deleting it can interrupt downloads in progress, which then have to start over." = "백그라운드에서 콘텐츠를 내려받는 앱의 상태를 담고 있습니다. 삭제하면 진행 중인 다운로드가 중단되어 처음부터 다시 시작해야 할 수 있습니다.";
+
+/* parsecd */
+"Siri Knowledge Engine" = "Siri 지식 엔진";
+"Used by a background Apple service that helps Siri and Spotlight understand natural language. Safe to delete; it is rebuilt automatically." = "Siri와 Spotlight가 자연어를 이해하도록 돕는 Apple 백그라운드 서비스가 사용합니다. 삭제해도 안전하며 자동으로 다시 만들어집니다.";
+
+/* passd */
+"Apple Wallet Passes" = "Apple 지갑 패스";
+"Temporary data for passes in Apple Wallet, such as boarding passes and loyalty cards. Safe to delete, but Wallet may need to re-sync them." = "탑승권, 멤버십 카드 같은 Apple 지갑 패스의 임시 데이터입니다. 삭제해도 안전하지만 지갑이 다시 동기화해야 할 수 있습니다.";
+
+/* proactive-eventtracker */
+"Siri Suggestions Data" = "Siri 제안 데이터";
+"This is what Siri Suggestions has learned about your habits and routines. Deleting it resets those personalised suggestions until Siri learns them again." = "Siri 제안이 사용자의 습관과 루틴에 대해 학습한 내용입니다. 삭제하면 Siri가 다시 학습할 때까지 개인화된 제안이 초기화됩니다.";
+
+/* remindd */
+"Reminders Service" = "미리 알림 서비스";
+"This is temporary data used by the Reminders app in the background. Deleting it is safe but the Reminders app may need a moment to reload when next opened." = "미리 알림 앱이 백그라운드에서 쓰는 임시 데이터입니다. 삭제해도 안전하지만 다음에 열 때 미리 알림 앱이 다시 불러오는 데 잠시 걸릴 수 있습니다.";
+
+/* safari */
+"Safari Browser" = "Safari 브라우저";
+"Safari's temporary browsing data, such as website previews and recent page data. Websites may load a little slower until it rebuilds." = "웹사이트 미리보기와 최근 페이지 데이터 같은 Safari의 임시 탐색 데이터입니다. 다시 만들어질 때까지 웹사이트가 조금 느리게 열릴 수 있습니다.";
+
+/* sentry */
+"Sentry Error Reports" = "Sentry 오류 보고서";
+"This stores temporary error and crash reports collected by Sentry, a tool used by developers to track app issues. It is safe to delete." = "개발자가 앱 문제를 추적할 때 쓰는 도구 Sentry가 수집한 임시 오류·충돌 보고서입니다. 삭제해도 안전합니다.";
+
+/* siri-tts */
+"Siri Voice Data" = "Siri 음성 데이터";
+"This stores temporary voice and speech data used by Siri to speak responses. It is safe to delete and Siri will rebuild it automatically." = "Siri가 응답을 말할 때 쓰는 임시 음성 데이터입니다. 삭제해도 안전하며 Siri가 자동으로 다시 만듭니다.";
+
+/* spotlight */
+"Spotlight Search" = "Spotlight 검색";
+"The index Spotlight uses to search your Mac. Nothing is lost, but search is slow or incomplete until macOS rebuilds the index, which can take a while." = "Spotlight가 Mac을 검색할 때 쓰는 색인입니다. 잃는 것은 없지만 macOS가 색인을 다시 만들 때까지 검색이 느리거나 불완전하며, 시간이 꽤 걸릴 수 있습니다.";
+
+/* storekitagent */
+"In-App Purchase Service" = "앱 내 구입 서비스";
+"Temporary data for in-app purchases and App Store transactions. Nothing is lost, but apps may ask you to restore purchases or sign in again." = "앱 내 구입과 App Store 거래의 임시 데이터입니다. 잃는 것은 없지만 앱이 구입 복원이나 재로그인을 요청할 수 있습니다.";
+
+/* tipsd */
+"macOS Tips App" = "macOS 팁 앱";
+"This stores temporary data for the Tips app that shows you helpful macOS features. It is completely safe to delete." = "유용한 macOS 기능을 보여 주는 팁 앱의 임시 데이터입니다. 삭제해도 완전히 안전합니다.";
+
+/* translation */
+"Translation Service" = "번역 서비스";
+"This stores temporary data used by macOS's built-in translation feature. It is safe to delete and the translation service will rebuild it as needed." = "macOS 내장 번역 기능이 쓰는 임시 데이터입니다. 삭제해도 안전하며 번역 서비스가 필요할 때 다시 만듭니다.";
+
+/* xcode-app */
+"Xcode" = "Xcode";
+"Temporary files stored by Xcode, Apple's developer tool. Safe to delete and Xcode will rebuild them the next time it runs." = "Apple의 개발자 도구 Xcode가 저장한 임시 파일입니다. 삭제해도 안전하며 다음 실행 때 Xcode가 다시 만듭니다.";
+
+/* zed */
+"Zed Editor Cache" = "Zed 편집기 캐시";
+"Temporary files stored by the Zed code editor. Safe to delete and will be recreated when you open Zed again." = "Zed 코드 편집기가 저장한 임시 파일입니다. 삭제해도 안전하며 Zed를 다시 열면 다시 만들어집니다.";

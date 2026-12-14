@@ -1,0 +1,346 @@
+{
+  "schema_version": 1,
+  "product": {
+    "name": "Emerald Core",
+    "bundle_id": "com.emeraldcore.app",
+    "minimum_macos": "14.0",
+    "architectures": ["arm64", "x86_64"],
+    "distribution": "mac_app_store",
+    "guide_sha256": "78f9aac7b299c3f3f018cea03d2b042a1f12a3ae8e68253b233b958440a4df22"
+  },
+  "local_release_candidate": {
+    "profile": "local-release-candidate",
+    "configuration": "LocalRelease",
+    "shipping_approved": false,
+    "sales_model": "paid-download-no-iap",
+    "decision": "docs/adr/0002-local-release-candidate-and-paid-download.md",
+    "routes": [
+      {
+        "id": "overview",
+        "scope": "Volume capacity and de-duplicated session findings; rows open tools; Quick Clean scans System Junk and Dev Junk Safe to clean items and deletes them at once only after its one confirmation (user decision 2026-11-19, ADR 0003)",
+        "evidence": ["docs/verification/2026-10-26-purge-reuse-devtools-projects.md"]
+      },
+      {
+        "id": "malware-removal",
+        "scope": "Selected-root on-demand YARA scan with interpreted conditions; no executable-memory exception",
+        "evidence": ["docs/verification/2026-10-22-check3-release-crash-resolution.md"]
+      },
+      {
+        "id": "project-security",
+        "scope": "Selected-folder read-only scan; masked values; OSV.dev query only after consent, default Don't Send",
+        "evidence": ["docs/verification/2026-10-26-purge-reuse-devtools-projects.md"]
+      },
+      {
+        "id": "large-old-files",
+        "scope": "Selected-root criteria, one mounted idle form, zero-default frozen Review",
+        "evidence": ["docs/verification/2026-10-22-check3-release-crash-resolution.md"]
+      },
+      {
+        "id": "system-junk",
+        "scope": "Selected Library Caches/Logs, zero-default review, Safe to clean items deleted at once and Check first items to the Trash, receipts kept (ADR 0003)",
+        "evidence": ["docs/verification/2026-10-05-integrated-acceptance.md", "docs/verification/2026-10-22-check2-final-acceptance.md"]
+      },
+      {
+        "id": "dev-junk",
+        "scope": "Explicit Library or external category root; no personal source/project deletion",
+        "evidence": ["docs/verification/2026-10-05-u4-library-native-receipts.md", "docs/verification/2026-10-22-check2-final-acceptance.md"]
+      },
+      {
+        "id": "ai-workspace",
+        "scope": "Selected AI tool folders, file heads only, read-only; no session body, write or network",
+        "evidence": ["docs/verification/2026-10-26-purge-reuse-devtools-projects.md"]
+      },
+      {
+        "id": "broken-preferences",
+        "scope": "Read-only selected-root XML/binary observations; no removal eligibility",
+        "evidence": ["docs/verification/2026-10-15-broken-preferences-native-acceptance.md", "docs/verification/2026-10-22-check2-final-acceptance.md"]
+      },
+      {
+        "id": "startup-items",
+        "scope": "Read-only Performance workspace and macOS-owned Settings handoff",
+        "evidence": ["docs/verification/2026-10-05-u5-pressure-and-closure-checks.md", "docs/verification/2026-10-22-check2-final-acceptance.md"]
+      },
+      {
+        "id": "uninstaller",
+        "scope": "Inventory, official update handoff and attributable selected-root related files only; no bundle removal",
+        "evidence": ["docs/verification/2026-10-04-u3-historical-native-completion.md", "docs/verification/2026-10-15-b1-applications-native-ux-accessibility.md"]
+      },
+      {
+        "id": "space-lens",
+        "scope": "Selected-root logical-size map/list, opaque Review and Cancel; not whole disk or freed-space measurement",
+        "evidence": ["docs/verification/2026-10-16-b3-storage-native-ux-accessibility.md", "docs/verification/2026-10-22-b4-remaining-ux-accessibility-closure.md"]
+      },
+      {
+        "id": "duplicates",
+        "scope": "Selected-root exact duplicate review with protected keeper; no unsafe legacy hash cache",
+        "evidence": ["docs/verification/2026-10-05-integrated-acceptance.md", "docs/verification/2026-10-22-check2-final-acceptance.md"]
+      },
+      {
+        "id": "similar-images",
+        "scope": "Selected-root perceptual review, protected keeper and verified thumbnails; bounded corpus, no auto-selection",
+        "evidence": ["docs/verification/2026-10-05-integrated-acceptance.md", "docs/verification/2026-10-22-check2-final-acceptance.md"]
+      },
+      {
+        "id": "downloads-cleanup",
+        "scope": "Selected-root classification, explicit zero-default selection and frozen review; name/age is not removal safety",
+        "evidence": ["docs/verification/2026-10-05-u4-content-native-completion.md", "docs/verification/2026-10-22-check2-final-acceptance.md"]
+      }
+    ],
+    "inline_surfaces": ["updater", "battery-health", "network-monitor", "process-monitor", "permissions", "configuration", "cleanup-history"],
+    "runtime_blockers": [],
+    "resolved_runtime_defects": [
+      {
+        "id": "hardened-yara-executable-memory",
+        "restored_routes": ["malware-removal"],
+        "evidence": "docs/verification/2026-10-22-check3-release-crash-resolution.md",
+        "scope": "YARA-X 1.22.0 Pulley/Wasmtime 48.0.7, actual hardened arm64 selected-root scan and harmless positive control; no executable-memory entitlement exceptions"
+      },
+      {
+        "id": "large-old-mode-layout-crash",
+        "restored_routes": ["large-old-files"],
+        "evidence": "docs/verification/2026-10-22-check3-release-crash-resolution.md",
+        "scope": "One scrollable idle form instead of competing measurements; native optimized mode transitions, criteria invalidation, Review and Cancel"
+      }
+    ],
+    "local_readiness_blockers": ["existing-dependency-audit-9-advisories"],
+    "excluded_pending_native": ["installers", "screenshots", "trash-bins"],
+    "remaining_gates": ["standard-account", "external-disk", "macos14-intel", "u2-support-decision", "distribution-signing-archive", "testflight-app-review"]
+  },
+  "features": [
+    {
+      "id": "overview",
+      "state": "blocked",
+      "reason": "Read-only disk summary: used, free and total from the volume, and the session's System Junk, Dev Junk, Large & Old Files, Duplicates and Applications findings with each byte counted once (Purge OverviewBreakdown port). Rows only open their tool; nothing is cleaned here. Restored to LocalRelease only; no shipping promotion."
+    },
+    {
+      "id": "cleanup-history",
+      "state": "blocked",
+      "reason": "App-wide Cleanup History (View menu, Command-Y): items Emerald moved to the Trash with their recorded Trash location; Restore puts one back only if it is still the same object, the original name is free and a saved folder permission covers the original place. Read-only otherwise; restore to the real Trash is NOT OBSERVED. LocalRelease inline surface only; no shipping promotion."
+    },
+    {
+      "id": "smart-care",
+      "state": "deferred",
+      "reason": "Removed from the App Store V1 app by user decision (2026-11-09): no sidebar area, shortcut, menu, App Intent, onboarding, Overview or menu bar route reaches it. Siri's junk scan and the Overview open System Junk instead. The Direct CLI smart-scan and its legacy FFI stay; App Store builds already reject them."
+    },
+    {
+      "id": "tips",
+      "state": "blocked",
+      "reason": "V1 recommendations target; must consume only App Store capability and measured-state facts."
+    },
+    {
+      "id": "system-junk",
+      "state": "blocked",
+      "reason": "Selected Library Caches/Logs, opaque zero-default review, whole-folder units, central deletion at once for Safe to clean items and recoverable Trash for Check first items (user decision 2026-11-19, ADR 0003) and partial receipts are implemented. Local #1/#2 acceptance is complete and the bounded scope is enabled only in the explicit local candidate. Final shipping still requires independent supported-environment, distribution-signed Sandbox/TCC and final artifact gates."
+    },
+    {
+      "id": "dev-junk",
+      "state": "blocked",
+      "reason": "Explicit Library/external-category authority (external caches through the home grant), 14 categories, zero-default selection, frozen confirmation, whole-folder units deleted at once (Check first categories and project folders to the Trash; user decision 2026-11-19, ADR 0003) and partial receipts remain implemented. Bounded U4 native Cancel/receipt/rescan evidence is retained and local #1/#2 acceptance is complete. Local candidate scope is not final shipping; independent environments and distribution-signed Sandbox/TCC remain open."
+    },
+    {
+      "id": "ai-workspace",
+      "state": "blocked",
+      "reason": "Read-only AI Workspace: Claude Code and Codex session metadata from folders the user chose (heads only) and editor workspaces under the reused Library grant, grouped by project with existence checked inside saved grants. No session body, write, deletion or network. Restored to LocalRelease only; no real session evidence, distribution signing or shipping promotion."
+    },
+    {
+      "id": "mail-attachments",
+      "state": "deferred",
+      "reason": "Not in App Store V1 (user decision 2026-10-30): hidden from navigation, Smart Care guided reviews, Overview and LocalRelease in every build; code, strings and past Cleanup History records are kept. Earlier selected Mail Downloads evidence (explicit authority, zero-default review, central recoverable Trash, U4 native Cancel/receipt/rescan) is retained for a later decision; no shipping promotion."
+    },
+    {
+      "id": "trash-bins",
+      "state": "blocked",
+      "reason": "U2 is PARTIAL: actual user Trash selection, read, and bookmark/relaunch are NOT OBSERVED; public platform support is NOT ESTABLISHED, not UNSUPPORTED. Permanent deletion is not implemented. Apple external confirmation and the resulting user scope decision are deferred until final release preparation. Related-file recoverable Trash receipts do not establish user Trash browsing support."
+    },
+    {
+      "id": "broken-login-items",
+      "state": "deferred",
+      "reason": "The current cleanup surface is not a V1 requirement; supported login and background item management is handled separately."
+    },
+    {
+      "id": "broken-preferences",
+      "state": "blocked",
+      "reason": "Selected-root bounded XML/binary read-only observation, typed Review and saved-grant native acceptance are complete within their synthetic scope; local #1/#2 acceptance is complete. Malformation is not removal eligibility, ownership/running remain unknown, and no selection or mutation is connected. Local candidate is read-only; supported environments and distribution acceptance remain open."
+    },
+    {
+      "id": "screenshots",
+      "state": "blocked",
+      "reason": "Selected-folder capture-name read-only native Scan/Review/Cancel/Rescan and saved-grant restore are PASS within A-2 scope; local #2 shared acceptance is complete. Names are not ownership/disposability proof. Actual native Trash/receipt is NOT OBSERVED, so the complete workflow remains excluded from LocalRelease; legacy home scan remains unreachable and distribution/environment gates remain open."
+    },
+    {
+      "id": "installers",
+      "state": "blocked",
+      "reason": "Selected Downloads installer-only read-only native Scan/Review/Cancel/Rescan and saved-grant restore are PASS within A-2 scope; local #2 shared acceptance is complete. Type/age does not prove installed status or safe removal. Actual native Trash/receipt is NOT OBSERVED, so the complete workflow remains excluded from LocalRelease; implicit-home cleanup remains unreachable and distribution/environment gates remain open."
+    },
+    {
+      "id": "universal-binaries",
+      "state": "deferred",
+      "reason": "Binary thinning is absent from the approved App Store V1 guide and mutates signed application bundles."
+    },
+    {
+      "id": "malware-removal",
+      "state": "blocked",
+      "reason": "Selected-folder on-demand scan, opaque default-zero review and quarantine confirmation remain implemented. YARA-X 1.22.0 Pulley/Wasmtime 48.0.7 repairs the hardened executable-page crash without entitlement exceptions. Actual optimized arm64 synthetic root: 534 files/zero findings then 536 files/one harmless EICAR finding, truthful partial coverage, zero selection and disabled quarantine. This is not general detection accuracy or new mutation evidence. Online feed stays deferred. Restored to LocalRelease only; dependency audit, supported environments and distribution signing remain open."
+    },
+    {
+      "id": "project-security",
+      "state": "blocked",
+      "reason": "Read-only security check of a selected project folder: secrets (Gitleaks rules), risky install/config/code patterns and, with consent, locked dependency versions on OSV.dev (ecosystem, name, version only; network.client). Restored to LocalRelease only; no real-project evidence, distribution signing or shipping promotion."
+    },
+    {
+      "id": "realtime-protection",
+      "state": "deferred",
+      "reason": "Persistent protection agent behavior is outside the App Store V1 dependency set."
+    },
+    {
+      "id": "privacy",
+      "state": "deferred",
+      "reason": "Protected browser data cleanup is not a V1 dependency without a separately proven public and sandbox-safe mechanism."
+    },
+    {
+      "id": "privacy-traces",
+      "state": "deferred",
+      "reason": "Broad privacy-trace deletion is not a V1 dependency and may cross protected application data boundaries."
+    },
+    {
+      "id": "malware-feed",
+      "state": "blocked",
+      "reason": "Local built-in definition status is integrated into Malware Removal with typed available/unavailable/failed truth and no standalone route. Online feed, server, signing-key, client-update, and network-entitlement work is deferred by user decision; no network update control or online protection promise is exposed. This entry does not authorize restarting deferred work or establish shipping approval."
+    },
+    {
+      "id": "optimization",
+      "state": "deferred",
+      "reason": "The legacy diagnosis-and-mutation surface is excluded from the App Store target. V1 now uses a separate read-only Performance workspace; privileged optimization remains deferred."
+    },
+    {
+      "id": "maintenance",
+      "state": "deferred",
+      "reason": "DNS flush, purge, and privileged maintenance tasks are explicitly outside App Store V1."
+    },
+    {
+      "id": "startup-items",
+      "state": "blocked",
+      "reason": "Unified read-only Performance and macOS-owned Login Items handoff have local #2 native keyboard/VoiceOver handoff/return evidence. No launch-agent mutation is exposed. Explicit local-candidate scope is enabled; final supported-environment and distribution-signed validation remain open."
+    },
+    {
+      "id": "battery-health",
+      "state": "blocked",
+      "reason": "Standalone legacy battery route remains hidden. Opt-in Menu Bar uses public IOKit charge/charging/time facts, no temperature or maintenance. Local #2 accessibility and local hardened candidate live observations are complete within their scope; final distribution/supported-environment evidence remains open."
+    },
+    {
+      "id": "network-monitor",
+      "state": "blocked",
+      "reason": "Standalone nettop route remains hidden; current opt-in Menu Bar uses public Network.framework path status, not nettop/SSID/Location permission. Local #2 and hardened candidate observations are bounded evidence. Legacy metadata-only callable APIs are not product support or filesystem authority; final distribution and supported-environment gates remain open."
+    },
+    {
+      "id": "activity-log",
+      "state": "deferred",
+      "reason": "Activity history is not required for V1 value and should not delay sandbox foundations."
+    },
+    {
+      "id": "uninstaller",
+      "state": "blocked",
+      "reason": "U3 is verified within the approved installed/historical related-data scope: opaque inventory identity, real icons/Finder handoff, explicit selected-root scans, attribution evidence, zero-default review, frozen confirmation, execute-time validation, recoverable attributable-file Trash and item receipts. Historical observations do not establish complete app removal. Shared/documents/ambiguous data and app bundles are never cleanup targets. No permanent deletion. Local #1/#2 acceptance is complete and the hardened local candidate observed synthetic scan, exact confirmation and Cancel without mutation. Final supported-environment and distribution-signed Sandbox/TCC gates remain open; local evidence does not promote shipping."
+    },
+    {
+      "id": "updater",
+      "state": "blocked",
+      "reason": "Applications exposes official App Store/application-owned update handoff only; direct installer/Homebrew execution is absent. Local #2 observed actual App Store handoff/return; local candidate preserves handoff-not-update truth. No separate updater route is enabled; final distribution/Sandbox and supported-environment gates remain open."
+    },
+    {
+      "id": "extensions",
+      "state": "deferred",
+      "reason": "Extension mutation is not required for App Store V1 and needs independent protected-data review."
+    },
+    {
+      "id": "system-extensions",
+      "state": "deferred",
+      "reason": "System-extension mutation and privileged deactivation are outside App Store V1."
+    },
+    {
+      "id": "space-lens",
+      "state": "blocked",
+      "reason": "Selected-folder analysis, partial coverage, zero-default review, protected-item exclusion, recovery-first Trash, hard-link logical accounting and persisted exclusions have focused and local native evidence. Local #1/#2 and B-3/B-4 appearance/accessibility acceptance are complete within their recorded scope. Hardened local candidate selected-root scanning and truthful partial/logical-size display were observed; native in-progress cancellation remains NOT OBSERVED. Final fresh-account/external-volume, supported environments and distribution-signed Sandbox/TCC remain open."
+    },
+    {
+      "id": "large-old-files",
+      "state": "blocked",
+      "reason": "Selected-root criteria/review/confirmation and bounded B-3 evidence are preserved. Common idle form measurement recursion is repaired with one scrollable form, not delays or hardening changes. Optimized arm64 repeated modes, real synthetic 128 MiB result, search/sort selection preservation, frozen confirmation and keyboard/Escape Cancel pass; criteria edits clear selection. Restored to LocalRelease only. Native in-progress Large/Old cancellation is still NOT OBSERVED; dependency audit, supported-environment and distribution-signed gates remain open."
+    },
+    {
+      "id": "shredder",
+      "state": "deferred",
+      "reason": "Secure (overwrite) deletion is excluded from App Store V1. Regenerable Safe to clean items are deleted at once by the central path instead (user decision 2026-11-19, ADR 0003)."
+    },
+    {
+      "id": "cloud-cleanup",
+      "state": "deferred",
+      "reason": "Cloud-provider eviction and provider-specific authority are not required for App Store V1."
+    },
+    {
+      "id": "duplicates",
+      "state": "blocked",
+      "reason": "Selected-folder scope, staged size/fingerprint/SHA-256 comparison, hard-link/APFS clone accounting, changed-file fail-closed behavior, one protected keeper per group, default-zero explicit review, recovery-first Trash, cancellable visible scanning state and bounded 10k performance evidence are retained. The unsafe legacy hash cache remains disabled and is a Post-V1 optimization. Local #1/#2 keyboard/VoiceOver acceptance is complete; current hardened candidate idle navigation was observed, not a new complete native duplicate scan/mutation acceptance. Distribution-signed Sandbox/TCC and supported-environment gates remain open."
+    },
+    {
+      "id": "similar-images",
+      "state": "blocked",
+      "reason": "Selected-folder permission/preflight UX, separate dHash/Hamming comparison, identity/digest-checked opaque reads and bounded verified thumbnails, a visible protected keeper, default-zero selection, cancellable progress, confirmation, actual recoverable Trash, and outside-scope immutability are implemented. Native additional public-photo evidence covers 12 images in four families: 12 same-family pairs found, zero missed, zero cross-family false matches, and 54 cross-family pairs separated; saved-grant rescan retained membership. This bounded sample is not a general accuracy guarantee. Local #1/#2 integrated, appearance and keyboard/VoiceOver acceptance are complete within their scope. Current hardened candidate idle navigation is not a new scan/mutation acceptance. Supported environments and distribution-signed Sandbox/TCC remain open; similar images never auto-select or auto-delete."
+    },
+    {
+      "id": "downloads-cleanup",
+      "state": "blocked",
+      "reason": "Selected-folder Downloads classification, protected exclusions, explicit zero-default review, frozen confirmation and recoverable Trash with per-item receipts are implemented. U4 synthetic native Cancel/one-file receipt return and integrated content-role scanning with separate totals are verified. Local #1/#2 shared acceptance is complete; hardened candidate idle navigation is not new mutation evidence. Supported-environment and distribution-signing gates remain open."
+    },
+    {
+      "id": "ios-backups",
+      "state": "deferred",
+      "reason": "iOS backup cleanup is not an App Store V1 dependency and is unavailable in the guide's current reference set."
+    },
+    {
+      "id": "permissions",
+      "state": "blocked",
+      "reason": "Selected-folder bookmarks, opaque Rust authority, distinct access failures, and fail-closed mutation checks have focused/local native evidence. Smart Care role-policy restore no longer silently revokes a shared bookmark. New Library and Content fixture grants were explicitly selected by the user and exercised through U4 native integration, not injected or copied. Shipping requires fresh-account/read-only/unmounted supported-environment checks and distribution-signed Sandbox/TCC evidence."
+    },
+    {
+      "id": "configuration",
+      "state": "blocked",
+      "reason": "App-container settings preserve capability and permission truth. Owner selected paid download without IAP/subscription (ADR0002); no fake purchased state or proprietary activation is introduced. Local #1/#2 and candidate settings evidence do not establish actual App Store purchase/distribution acceptance."
+    },
+    {
+      "id": "process-monitor",
+      "state": "blocked",
+      "reason": "Performance shows bounded CPU/RAM rankings; the opt-in Menu Bar remains observation-only. U5 public Dispatch pressure observation has explicit awaiting/unavailable/invalid states, generation guards and focused tests. User-authorized OS-simulated Warning then Normal was observed through the real signed sandbox app and UI; natural resource pressure and native Critical delivery were not observed. No RAM-derived substitution or product process-control action. Local #1/#2 accessibility and hardened candidate live metric observation are complete within their scope. Supported environments and distribution-signed gates remain open."
+    },
+    {
+      "id": "connected-devices",
+      "state": "deferred",
+      "reason": "Connected-device monitoring is not required for the approved App Store V1 scope."
+    },
+    {
+      "id": "scheduler",
+      "state": "deferred",
+      "reason": "Automatic cleanup and persistent scheduling are outside App Store V1."
+    },
+    {
+      "id": "photo-junk",
+      "state": "deferred",
+      "reason": "Photos library cache deletion is not a V1 dependency; Similar Images provides the approved image value."
+    },
+    {
+      "id": "music-junk",
+      "state": "deferred",
+      "reason": "Music and device-backup cleanup are outside the approved App Store V1 scope."
+    },
+    {
+      "id": "app-reset",
+      "state": "deferred",
+      "reason": "Broad application reset is outside App Store V1 and risks shared or user-owned data."
+    },
+    {
+      "id": "platform-control",
+      "state": "blocked",
+      "reason": "Current App Store universal library, generated binding parity, optimized local/ordinary Release compilation, minimal Sandbox entitlements and local artifact inventory are verified within local scope. Actual Archive, Apple Distribution, supported devices and App Review remain open; the local-candidate marker is rejected by default shipping artifact validation."
+    }
+  ]
+}

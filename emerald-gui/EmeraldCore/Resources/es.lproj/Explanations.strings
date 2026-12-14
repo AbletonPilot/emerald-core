@@ -1,0 +1,207 @@
+/* App Caches explanations shown on this Mac, translated for Emerald Core. The English text in
+   explanations.json (Purge, MIT, © 2026 Jithin Sabu, commit 7ef6695) is the key and the fallback;
+   matching rules and safety tags stay in explanations.json. */
+
+/* adprivacyd */
+"Apple Ad Privacy" = "Privacidad publicitaria de Apple";
+"This is temporary data used by Apple's privacy-focused advertising system. Deleting it is safe and has no effect on your apps or personal data." = "Datos temporales del sistema publicitario de Apple centrado en la privacidad. Eliminarlos es seguro y no afecta a tus apps ni a tus datos personales.";
+
+/* akd */
+"Apple Key Service" = "Servicio de claves de Apple";
+"This is used by the Apple background service that handles authentication and security keys. Deleting it can prompt you to re-authenticate." = "Lo usa el servicio en segundo plano de Apple que gestiona la autenticación y las claves de seguridad. Eliminarlo puede pedirte que te autentiques de nuevo.";
+
+/* amp-library-agent */
+"Apple Music Library" = "Biblioteca de Apple Music";
+"Temporary data for your Apple Music library. Nothing is lost, but Apple Music may take a while to rebuild your library view." = "Datos temporales de tu biblioteca de Apple Music. No se pierde nada, pero Apple Music puede tardar en reconstruir la vista de la biblioteca.";
+
+/* amsaccountsd */
+"App Store Accounts" = "Cuentas del App Store";
+"This supports the App Store's sign-in and account system. Deleting it can prompt you to sign in to the App Store again." = "Da soporte al inicio de sesión y las cuentas del App Store. Eliminarlo puede pedirte que vuelvas a iniciar sesión en el App Store.";
+
+/* amsengagementd */
+"App Store Notifications" = "Notificaciones del App Store";
+"This folder stores temporary data related to App Store recommendations and notifications. It is completely safe to delete and will be rebuilt automatically." = "Carpeta con datos temporales de recomendaciones y notificaciones del App Store. Eliminarla es totalmente seguro; se reconstruye automáticamente.";
+
+/* apple-media-services */
+"Apple Media Services" = "Servicios multimedia de Apple";
+"Temporary data for the App Store, Apple TV and Apple Music. Safe to delete; these services rebuild it as needed." = "Datos temporales del App Store, Apple TV y Apple Music. Se pueden eliminar sin riesgo; estos servicios los reconstruyen cuando hace falta.";
+
+/* apple-python-cache */
+"Apple Python Cache" = "Caché de Python de Apple";
+"Compiled files for the Python that comes with the macOS developer tools. Safe to delete; Python recreates them when it next runs." = "Archivos compilados del Python que incluyen las herramientas de desarrollo de macOS. Se pueden eliminar sin riesgo; Python los recrea la próxima vez que se ejecuta.";
+
+/* appleaccountd */
+"Apple ID Service" = "Servicio de Apple ID";
+"This is used by the service that manages your Apple ID on your Mac. Deleting it can prompt you to sign in to your Apple ID again." = "Lo usa el servicio que gestiona tu Apple ID en el Mac. Eliminarlo puede pedirte que vuelvas a iniciar sesión con tu Apple ID.";
+
+/* appstoreagent */
+"App Store Agent" = "Agente del App Store";
+"This contains temporary files used by the App Store to manage downloads and updates in the background. It is safe to delete and will be recreated automatically." = "Archivos temporales con los que el App Store gestiona descargas y actualizaciones en segundo plano. Se pueden eliminar sin riesgo; se recrean automáticamente.";
+
+/* authentication-services */
+"Sign In with Apple" = "Iniciar sesión con Apple";
+"This supports the 'Sign in with Apple' feature used by apps and websites. Deleting it can sign you out and require signing in again." = "Da soporte a la función «Iniciar sesión con Apple» de apps y sitios web. Eliminarlo puede cerrar tu sesión y obligarte a iniciarla de nuevo.";
+
+/* businessservicesd */
+"Apple Business Services" = "Servicios empresariales de Apple";
+"This holds temporary data for Apple's business and organisation account features. It is safe to delete and will be regenerated automatically." = "Datos temporales de las cuentas empresariales y de organización de Apple. Se pueden eliminar sin riesgo; se regeneran automáticamente.";
+
+/* cache-delete */
+"System Cache Manager" = "Gestor de caché del sistema";
+"This is a folder used by macOS itself to manage and clean up other temporary files. It is safe to delete." = "Carpeta que usa el propio macOS para gestionar y limpiar otros archivos temporales. Se puede eliminar sin riesgo.";
+
+/* chrome */
+"Google Chrome" = "Google Chrome";
+"Google Chrome's temporary browsing data, such as website caches and previews. Websites may load a little slower until Chrome rebuilds it." = "Datos de navegación temporales de Google Chrome, como cachés y vistas previas de sitios. Los sitios pueden cargar algo más lento hasta que Chrome los reconstruya.";
+
+/* chrono */
+"Widgets Cache" = "Caché de widgets";
+"Saved snapshots of your desktop and Notification Center widgets. Safe to delete; widgets draw themselves again and may look blank for a moment until they do." = "Instantáneas guardadas de tus widgets del escritorio y del centro de notificaciones. Se pueden eliminar sin riesgo; los widgets se vuelven a dibujar y pueden verse vacíos un momento.";
+
+/* claude-cli-cache */
+"Claude Code Logs" = "Registros de Claude Code";
+"Logs that Claude Code writes for its MCP servers, one folder per project. Safe to delete; new logs are written as you use it." = "Registros que Claude Code escribe para sus servidores MCP, una carpeta por proyecto. Se pueden eliminar sin riesgo; se escriben registros nuevos al usarlo.";
+
+/* cleanmymac */
+"CleanMyMac" = "CleanMyMac";
+"Temporary files stored by CleanMyMac itself. Safe to delete and CleanMyMac will rebuild them automatically." = "Archivos temporales que guarda el propio CleanMyMac. Se pueden eliminar sin riesgo; CleanMyMac los reconstruye automáticamente.";
+
+/* cloud-telemetry */
+"Apple Usage Reports" = "Informes de uso de Apple";
+"This stores temporary data that Apple uses for anonymous usage analytics. Deleting it is completely safe and causes no issues." = "Datos temporales que Apple usa para análisis de uso anónimos. Eliminarlos es totalmente seguro y no causa problemas.";
+
+/* cloudkit */
+"iCloud Data Sync" = "Sincronización con iCloud";
+"Data your Mac uses to sync with iCloud. Nothing is lost from iCloud, but apps must sync again afterwards, which can take time on a slow connection." = "Datos que tu Mac usa para sincronizar con iCloud. No se pierde nada en iCloud, pero las apps deben volver a sincronizar, lo que puede tardar con una conexión lenta.";
+
+/* container-managerd */
+"App Sandbox Manager" = "Gestor del entorno aislado";
+"Used by the macOS service that manages each app's private storage. Usually safe to delete, but some apps may need to set their storage up again." = "Lo usa el servicio de macOS que gestiona el almacenamiento privado de cada app. Normalmente se puede eliminar sin riesgo, pero algunas apps quizá deban volver a configurarlo.";
+
+/* crashreports */
+"Crash Reports" = "Informes de fallos";
+"Records of app crashes saved by macOS. Safe to delete. These are only useful if you are reporting a bug to an app developer." = "Registros de fallos de apps guardados por macOS. Se pueden eliminar sin riesgo. Solo sirven si informas de un error al desarrollador de una app.";
+
+/* dataaccessd */
+"Contacts & Calendar Sync" = "Sincronización de Contactos y Calendario";
+"Used by the service that syncs your contacts and calendars. Nothing is lost, but your Mac downloads them again and they may be missing briefly." = "Lo usa el servicio que sincroniza tus contactos y calendarios. No se pierde nada, pero el Mac los vuelve a descargar y pueden faltar un momento.";
+
+/* dictionary-services */
+"Dictionary Cache" = "Caché del Diccionario";
+"Temporary data for the macOS Dictionary and Look Up. Safe to delete; it is rebuilt the next time you look up a word." = "Datos temporales del Diccionario de macOS y de Consultar. Se pueden eliminar sin riesgo; se reconstruyen la próxima vez que consultes una palabra.";
+
+/* duetexpertd */
+"Siri Intelligence Engine" = "Motor de inteligencia de Siri";
+"Apple's on-device intelligence that powers Siri Suggestions and app predictions. Deleting it resets what it has learned about how you use your Mac." = "La inteligencia de Apple en el dispositivo que impulsa las sugerencias de Siri y las predicciones de apps. Eliminarlo restablece lo que ha aprendido sobre cómo usas el Mac.";
+
+/* e5bundlecache */
+"Apple ML Model Cache" = "Caché de modelos de ML de Apple";
+"Compiled machine learning models that macOS features such as Photos and Live Text use. macOS compiles them again when needed, using some processor time." = "Modelos de aprendizaje automático compilados que usan funciones de macOS como Fotos y Texto en vivo. macOS los vuelve a compilar cuando hace falta, usando tiempo de procesador.";
+
+/* feature-access-agent */
+"Feature Permissions" = "Permisos de funciones";
+"This temporary folder helps macOS manage which features and capabilities apps are allowed to use. It is safe to delete and will be rebuilt automatically." = "Carpeta temporal que ayuda a macOS a gestionar qué funciones pueden usar las apps. Se puede eliminar sin riesgo; se reconstruye automáticamente.";
+
+/* feedbacklogger */
+"Apple Feedback Logger" = "Registro de comentarios de Apple";
+"This stores temporary logs that are sent to Apple as diagnostic feedback. Deleting it is completely safe." = "Registros temporales que se envían a Apple como diagnóstico. Eliminarlos es totalmente seguro.";
+
+/* figma-agent */
+"Figma Desktop Agent" = "Agente de escritorio de Figma";
+"This stores temporary data for Figma's background helper that enables font access and desktop features. It is safe to delete." = "Datos temporales del asistente en segundo plano de Figma para el acceso a tipos de letra y funciones de escritorio. Se pueden eliminar sin riesgo.";
+
+/* firefox */
+"Firefox Browser" = "Navegador Firefox";
+"Temporary browsing data stored by Firefox. Deleting it is safe but websites may load a little slower until Firefox rebuilds the cache." = "Datos de navegación temporales que guarda Firefox. Se pueden eliminar sin riesgo, pero los sitios pueden cargar algo más lento hasta que Firefox reconstruya la caché.";
+
+/* gamed */
+"Game Center Service" = "Servicio Game Center";
+"This stores temporary data for Apple's Game Center, which manages game scores and achievements. It is safe to delete and will be rebuilt automatically." = "Datos temporales de Game Center de Apple, que gestiona puntuaciones y logros. Se pueden eliminar sin riesgo; se reconstruyen automáticamente.";
+
+/* gamekit */
+"GameKit Framework" = "Framework GameKit";
+"This stores temporary data for Apple's gaming framework used by game apps. It is safe to delete and will be rebuilt when a game app is next opened." = "Datos temporales del framework de juegos de Apple que usan las apps de juegos. Se pueden eliminar sin riesgo; se reconstruyen al abrir de nuevo un juego.";
+
+/* geoanalyticsd */
+"Location Analytics" = "Análisis de ubicación";
+"This is temporary data used by Apple's location analytics system. Deleting it is completely safe and has no effect on Maps or other apps." = "Datos temporales del sistema de análisis de ubicación de Apple. Eliminarlos es totalmente seguro y no afecta a Mapas ni a otras apps.";
+
+/* helpd */
+"macOS Help System" = "Sistema de ayuda de macOS";
+"This stores temporary data for the built-in macOS Help viewer. It is safe to delete and the Help system will rebuild it when next opened." = "Datos temporales del visor de ayuda integrado de macOS. Se pueden eliminar sin riesgo; el sistema de ayuda los reconstruye al abrirse de nuevo.";
+
+/* homed */
+"Apple Home & HomeKit" = "Casa y HomeKit de Apple";
+"Temporary data for the Home app and your connected smart home devices. Nothing is unpaired, but the Home app may be slow or incomplete until it re-syncs." = "Datos temporales de la app Casa y tus dispositivos domésticos conectados. No se desvincula nada, pero Casa puede ir lenta o incompleta hasta que se vuelva a sincronizar.";
+
+/* itunes */
+"iTunes & Apple Music" = "iTunes y Apple Music";
+"Temporary data from iTunes and Apple Music, including artwork and media previews. Nothing is lost, but artwork is re-downloaded as you browse." = "Datos temporales de iTunes y Apple Music, incluidas portadas y vistas previas. No se pierde nada, pero las portadas se vuelven a descargar al navegar.";
+
+/* managedappdistribution */
+"Managed App Service" = "Servicio de apps gestionadas";
+"This is used by a background service that helps distribute and manage apps, typically in business or school environments. It is safe to delete." = "Lo usa un servicio en segundo plano que distribuye y gestiona apps, normalmente en empresas o centros educativos. Se puede eliminar sin riesgo.";
+
+/* maps-tile-cache */
+"Apple Maps Tile Cache" = "Caché de mosaicos de Mapas";
+"Map tiles and place data that Apple Maps has downloaded. Nothing is lost, but Maps downloads them again as you browse, which is slower and uses data." = "Mosaicos de mapa y datos de lugares que ha descargado Mapas de Apple. No se pierde nada, pero Mapas los vuelve a descargar al navegar, más lento y usando datos.";
+
+/* notion */
+"Notion" = "Notion";
+"Temporary files stored by the Notion app. Safe to delete and Notion will rebuild them when you next open it." = "Archivos temporales que guarda la app Notion. Se pueden eliminar sin riesgo; Notion los reconstruye la próxima vez que lo abras.";
+
+/* nsurlsessiond */
+"Background Downloads" = "Descargas en segundo plano";
+"This holds state for apps that download content in the background. Deleting it can interrupt downloads in progress, which then have to start over." = "Guarda el estado de las apps que descargan contenido en segundo plano. Eliminarlo puede interrumpir descargas en curso, que tendrán que empezar de nuevo.";
+
+/* parsecd */
+"Siri Knowledge Engine" = "Motor de conocimiento de Siri";
+"Used by a background Apple service that helps Siri and Spotlight understand natural language. Safe to delete; it is rebuilt automatically." = "Lo usa un servicio en segundo plano de Apple que ayuda a Siri y Spotlight a entender el lenguaje natural. Se puede eliminar sin riesgo; se reconstruye automáticamente.";
+
+/* passd */
+"Apple Wallet Passes" = "Pases de Apple Wallet";
+"Temporary data for passes in Apple Wallet, such as boarding passes and loyalty cards. Safe to delete, but Wallet may need to re-sync them." = "Datos temporales de los pases de Apple Wallet, como tarjetas de embarque y de fidelización. Se pueden eliminar sin riesgo, pero Wallet quizá deba volver a sincronizarlos.";
+
+/* proactive-eventtracker */
+"Siri Suggestions Data" = "Datos de sugerencias de Siri";
+"This is what Siri Suggestions has learned about your habits and routines. Deleting it resets those personalised suggestions until Siri learns them again." = "Lo que las sugerencias de Siri han aprendido de tus hábitos y rutinas. Eliminarlo restablece esas sugerencias personalizadas hasta que Siri las vuelva a aprender.";
+
+/* remindd */
+"Reminders Service" = "Servicio Recordatorios";
+"This is temporary data used by the Reminders app in the background. Deleting it is safe but the Reminders app may need a moment to reload when next opened." = "Datos temporales que usa la app Recordatorios en segundo plano. Se pueden eliminar sin riesgo, pero Recordatorios puede tardar un momento en recargar al abrirse.";
+
+/* safari */
+"Safari Browser" = "Navegador Safari";
+"Safari's temporary browsing data, such as website previews and recent page data. Websites may load a little slower until it rebuilds." = "Datos de navegación temporales de Safari, como vistas previas de sitios y páginas recientes. Los sitios pueden cargar algo más lento hasta que se reconstruyan.";
+
+/* sentry */
+"Sentry Error Reports" = "Informes de errores de Sentry";
+"This stores temporary error and crash reports collected by Sentry, a tool used by developers to track app issues. It is safe to delete." = "Informes temporales de errores y fallos recogidos por Sentry, una herramienta para que los desarrolladores sigan problemas de apps. Se pueden eliminar sin riesgo.";
+
+/* siri-tts */
+"Siri Voice Data" = "Datos de voz de Siri";
+"This stores temporary voice and speech data used by Siri to speak responses. It is safe to delete and Siri will rebuild it automatically." = "Datos de voz temporales que Siri usa para pronunciar respuestas. Se pueden eliminar sin riesgo; Siri los reconstruye automáticamente.";
+
+/* spotlight */
+"Spotlight Search" = "Búsqueda de Spotlight";
+"The index Spotlight uses to search your Mac. Nothing is lost, but search is slow or incomplete until macOS rebuilds the index, which can take a while." = "El índice que Spotlight usa para buscar en el Mac. No se pierde nada, pero la búsqueda es lenta o incompleta hasta que macOS reconstruye el índice, lo que puede tardar.";
+
+/* storekitagent */
+"In-App Purchase Service" = "Servicio de compras integradas";
+"Temporary data for in-app purchases and App Store transactions. Nothing is lost, but apps may ask you to restore purchases or sign in again." = "Datos temporales de compras integradas y transacciones del App Store. No se pierde nada, pero las apps pueden pedirte que restaures compras o vuelvas a iniciar sesión.";
+
+/* tipsd */
+"macOS Tips App" = "App Consejos de macOS";
+"This stores temporary data for the Tips app that shows you helpful macOS features. It is completely safe to delete." = "Datos temporales de la app Consejos, que muestra funciones útiles de macOS. Eliminarlos es totalmente seguro.";
+
+/* translation */
+"Translation Service" = "Servicio de traducción";
+"This stores temporary data used by macOS's built-in translation feature. It is safe to delete and the translation service will rebuild it as needed." = "Datos temporales de la función de traducción integrada de macOS. Se pueden eliminar sin riesgo; el servicio los reconstruye cuando hace falta.";
+
+/* xcode-app */
+"Xcode" = "Xcode";
+"Temporary files stored by Xcode, Apple's developer tool. Safe to delete and Xcode will rebuild them the next time it runs." = "Archivos temporales que guarda Xcode, la herramienta de desarrollo de Apple. Se pueden eliminar sin riesgo; Xcode los reconstruye la próxima vez que se abra.";
+
+/* zed */
+"Zed Editor Cache" = "Caché del editor Zed";
+"Temporary files stored by the Zed code editor. Safe to delete and will be recreated when you open Zed again." = "Archivos temporales que guarda el editor de código Zed. Se pueden eliminar sin riesgo; se recrean al volver a abrir Zed.";

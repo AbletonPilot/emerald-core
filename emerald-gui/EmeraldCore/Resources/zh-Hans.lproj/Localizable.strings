@@ -1,0 +1,3910 @@
+/* ==========================================================================
+   Emerald Core — English (Base) Localization
+   Localizable.strings — en
+
+   Copyright © 2026 Emerald Core. All rights reserved.
+   ========================================================================== */
+
+/* ===========================
+   MARK: — App Identity
+   =========================== */
+
+"app.name" = "Emerald Core";
+"app.description" = "提供设备端清理审核、恶意软件扫描、存储分析、重复文件和只读性能信息。";
+"app.description.about" = "通过UniFFI桥接Rust引擎的沙盒Mac工具。";
+"app.copyright" = "© 2026 Emerald Core。版权所有。";
+
+/* ===========================
+   MARK: — Onboarding
+   =========================== */
+
+/* Welcome Step */
+"Welcome to Emerald Core" = "欢迎使用 Emerald Core";
+"Get Started" = "开始使用";
+
+/* Feature Cards */
+"Clean" = "清洁";
+"Remove junk files & free space" = "移除垃圾文件和释放空间";
+"Protect" = "保护";
+"Detect malware & privacy threats" = "检测恶意软件和隐私威胁";
+"Speed" = "加速";
+
+/* Ready Step */
+"You're All Set!" = "一切就绪！";
+"Start Using Emerald Core" = "开始使用 Emerald Core";
+
+/* Permission Summary */
+"Granted" = "已授予";
+"Skipped" = "已跳过";
+
+/* Step Names */
+"onboarding.step.welcome" = "欢迎";
+"onboarding.step.ready" = "就绪";
+
+/* ===========================
+   MARK: — Permissions
+   =========================== */
+
+"Permission Granted" = "权限已授予";
+"Permission Required" = "需要权限";
+"Skip for Now" = "暂时跳过";
+"Continue" = "继续";
+"Open System Settings" = "打开系统设置";
+"Grant Access" = "授予访问权限";
+"Refresh Permissions" = "刷新权限";
+
+/* ===========================
+   MARK: — Sidebar Navigation
+   =========================== */
+
+/* Group Headers */
+"sidebar.cluster.leftovers" = "残留";
+"sidebar.cluster.clutter" = "杂物";
+"sidebar.cluster.malware" = "恶意软件";
+"sidebar.cluster.privacySuite" = "隐私";
+"sidebar.cluster.extensionsSuite" = "扩展";
+"sidebar.cluster.bigFiles" = "大文件";
+"sidebar.group.cleanup" = "清洁";
+"sidebar.group.protection" = "保护";
+"sidebar.group.speed" = "加速";
+"sidebar.group.monitor" = "监控";
+"sidebar.group.activity" = "活动";
+"sidebar.group.applications" = "应用程序";
+"sidebar.group.files" = "文件";
+"sidebar.section.clean" = "清理";
+"sidebar.section.review" = "检查";
+"sidebar.section.protect" = "保护";
+"sidebar.section.tools" = "工具";
+
+/* Section Items */
+"sidebar.item.tips" = "建议";
+"sidebar.item.systemJunk" = "系统垃圾";
+"sidebar.item.devJunk" = "开发垃圾";
+"sidebar.item.mailAttachments" = "邮件附件";
+"sidebar.item.trashBins" = "废纸篓";
+"sidebar.item.brokenLoginItems" = "损坏的登录项";
+"sidebar.item.brokenPreferences" = "损坏的偏好设置";
+"sidebar.item.malwareRemoval" = "恶意软件移除";
+"sidebar.item.privacy" = "浏览器隐私";
+"sidebar.item.privacyTraces" = "隐私痕迹";
+"sidebar.item.malwareFeed" = "恶意软件源";
+"sidebar.item.optimization" = "优化";
+"sidebar.item.maintenance" = "维护";
+"sidebar.item.startupItems" = "启动项";
+"sidebar.item.batteryHealth" = "电池健康";
+"sidebar.item.networkMonitor" = "网络监控";
+"sidebar.item.activityLog" = "活动日志";
+"sidebar.item.uninstaller" = "卸载";
+"sidebar.item.updater" = "应用更新";
+"sidebar.item.extensions" = "应用扩展";
+"sidebar.item.systemExtensions" = "系统扩展";
+"sidebar.item.spaceLens" = "Space Lens";
+"sidebar.item.largeOldFiles" = "大文件和旧文件";
+"sidebar.item.shredder" = "文件粉碎";
+"sidebar.item.cloudCleanup" = "云清洁";
+"sidebar.item.duplicates" = "重复文件";
+"sidebar.item.similarImages" = "相似图片";
+"sidebar.item.downloadsCleanup" = "下载清理";
+"sidebar.item.iosBackups" = "iOS 备份";
+"sidebar.item.realtimeProtection" = "实时保护";
+"sidebar.item.screenshots" = "截图";
+"sidebar.item.installers" = "安装程序";
+"sidebar.item.universalBinaries" = "通用二进制";
+
+/* Installers screen */
+"installers.title" = "安装程序";
+"installers.status.idle" = "移除已安装应用的安装程序文件。";
+"installers.status.scanning" = "正在扫描下载文件夹中的安装程序…";
+"installers.status.found" = "%1$d 个已安装应用的安装程序 · 可回收 %2$@";
+"installers.status.cleaning" = "正在永久删除…";
+"installers.status.completed" = "已永久删除 %@";
+"installers.scan" = "扫描安装程序";
+"installers.scanAgain" = "再次扫描";
+"installers.clean" = "永久删除";
+"installers.selectInstalled" = "选择已安装";
+"installers.deselectAll" = "取消全选";
+"installers.selected" = "已选择 %@";
+"installers.badge.installed" = "已安装 %@";
+"installers.badge.notFound" = "找不到应用 — 如仍需要，请保留";
+"installers.empty.title" = "没有安装程序";
+"installers.empty.message" = "在下载文件夹中未找到 .dmg / .pkg 安装程序文件。";
+"installers.completed.title" = "安装程序已清除";
+"installers.completed.failed" = "%d 项无法永久删除，仍保留在磁盘上。";
+"installers.tryAgain" = "重试";
+"installers.confirm.title" = "永久删除安装程序？";
+"installers.confirm.message" = "%1$d 个安装程序（%2$@）将不经过废纸篓而被永久删除。只有与已安装应用匹配的安装程序才符合条件。";
+"installers.confirm.notInstalledWarning" = "某些选定的安装程序没有对应的已安装应用，因此将被保留。";
+"installers.confirm.clean" = "永久删除";
+
+/* Universal Binaries screen */
+"universalBinaries.title" = "通用二进制";
+"universalBinaries.status.idle" = "通过移除通用应用中未使用的架构来回收空间。";
+"universalBinaries.status.scanning" = "正在扫描已安装应用中的通用二进制…";
+"universalBinaries.status.found" = "%1$d 个通用二进制 · 可回收 %2$@";
+"universalBinaries.status.thinning" = "正在精简二进制…";
+"universalBinaries.status.completed" = "已精简 %1$d 个应用 · 已回收 %2$@";
+"universalBinaries.scan" = "扫描通用二进制";
+"universalBinaries.scanAgain" = "再次扫描";
+"universalBinaries.thin" = "精简二进制";
+"universalBinaries.selectAll" = "全选";
+"universalBinaries.deselectAll" = "取消全选";
+"universalBinaries.selected" = "已选择 %@";
+"universalBinaries.badge.removes" = "移除 %@";
+"universalBinaries.empty.title" = "没有可精简项";
+"universalBinaries.empty.message" = "未找到具有可移除架构的通用应用。";
+"universalBinaries.empty.allHardened" = "找到了 %d 个通用应用，但它们都使用了强化运行时，无法安全精简。";
+"universalBinaries.skipped" = "%d 个应用使用了强化运行时，无法精简。";
+"universalBinaries.completed.title" = "二进制已精简";
+"universalBinaries.completed.skipped" = "已跳过 %d 个应用（例如，无法重新签名的强化运行时应用）。";
+"universalBinaries.tryAgain" = "重试";
+"universalBinaries.confirm.title" = "精简选定的二进制？";
+"universalBinaries.confirm.message" = "%1$d 个应用（%2$@）将被精简并重新签名。这是不可逆的转换，仅在验证后替换原文件；任何内容都不会移至废纸篓。强化运行时应用会自动跳过。";
+"universalBinaries.confirm.thin" = "精简二进制";
+
+/* System Extensions screen */
+"systemExtensions.title" = "系统扩展";
+"systemExtensions.status.idle" = "查看 Mac 上安装的 DriverKit、网络和端点安全扩展。";
+"systemExtensions.status.scanning" = "正在扫描系统扩展…";
+"systemExtensions.status.found" = "%1$d 个扩展 · %2$d 个可以停用";
+"systemExtensions.scan" = "扫描系统扩展";
+"systemExtensions.scanAgain" = "再次扫描";
+"systemExtensions.deactivate" = "停用";
+"systemExtensions.vendorManaged" = "由供应商管理 — 通过其应用移除";
+"systemExtensions.noTeam" = "无团队 ID";
+"systemExtensions.badge.active" = "活跃";
+"systemExtensions.badge.inactive" = "非活跃";
+"systemExtensions.badge.protected" = "受保护";
+"systemExtensions.category.endpointSecurity" = "端点安全";
+"systemExtensions.category.networkExtension" = "网络扩展";
+"systemExtensions.category.driverExtension" = "驱动扩展";
+"systemExtensions.category.other" = "其他";
+"systemExtensions.empty.title" = "没有系统扩展";
+"systemExtensions.empty.message" = "没有安装第三方系统扩展。";
+"systemExtensions.tryAgain" = "重试";
+"systemExtensions.confirm.title" = "停用此系统扩展？";
+"systemExtensions.confirm.message" = "停用\"%@\"可能会禁用它提供的 VPN、内容过滤器或驱动程序。系统会要求您输入管理员密码。可以通过重新安装其应用来重新启用它。";
+"systemExtensions.confirm.deactivate" = "停用";
+"systemExtensions.error.title" = "无法停用";
+
+/* Screenshots screen */
+"screenshots.title" = "截图";
+"screenshots.review.detail" = "检查所选文件夹中名称符合截屏模式的文件。截屏可能是个人内容，不会自动选择。文件名不能证明文件可安全移除。";
+"screenshots.review.category" = "截屏文件名匹配";
+"screenshots.status.idle" = "清除桌面和截图文件夹中的杂乱截图。";
+"screenshots.status.scanning" = "正在扫描截图…";
+"screenshots.status.found" = "%1$d 个截图 · %2$@";
+"screenshots.status.cleaning" = "正在移至废纸篓…";
+"screenshots.status.completed" = "已将 %@ 移至废纸篓";
+"screenshots.scan" = "扫描截图";
+"screenshots.scanAgain" = "再次扫描";
+"screenshots.clean" = "移至废纸篓";
+"screenshots.selectAll" = "全选";
+"screenshots.deselectAll" = "取消全选";
+"screenshots.selected" = "已选择 %@";
+"screenshots.empty.title" = "没有截图";
+"screenshots.empty.message" = "您的桌面和截图文件夹中没有截图。";
+"screenshots.completed.title" = "截图已清除";
+"screenshots.completed.failed" = "%d 项无法移动，仍然留在磁盘上。";
+"screenshots.tryAgain" = "重试";
+"screenshots.confirm.title" = "将截图移至废纸篓？";
+"screenshots.confirm.message" = "%1$d 个截图（%2$@）将被移至废纸篓。您可以在清空废纸篓前从那里恢复它们。";
+"screenshots.confirm.clean" = "移至废纸篓";
+"screenshots.age.today" = "今天";
+"screenshots.age.days" = "%llu 天前";
+
+/* Dev Junk screen */
+"devjunk.title" = "开发垃圾";
+"devjunk.chooseAndScan" = "选择文件夹并扫描";
+"devjunk.scope.manage" = "管理文件夹";
+"devjunk.selectedSafety" = "清理前请退出开发工具。缓存会立即删除，重新生成或下载需要时间。标记为“请先确认”的项目会移到废纸篓。";
+"devjunk.scope.libraryMissing" = "尚未选择 Library。请选择要扫描的 Library 文件夹。";
+"devjunk.scope.unscanned" = "仅检查所选文件夹。未授权的其他缓存文件夹不会被扫描。";
+"devjunk.scope.notScanned" = "未扫描 — 请选择此缓存文件夹";
+"devjunk.scope.viaHome" = "通过主文件夹访问权限检查";
+"devjunk.scope.remove" = "移除";
+"devjunk.category.xcode-derived-data" = "Xcode Derived Data 缓存";
+"devjunk.category.xcode-device-support" = "Xcode Device Support 缓存";
+"devjunk.category.core-simulator-cache" = "CoreSimulator 缓存";
+"devjunk.category.cocoapods" = "CocoaPods 缓存";
+"devjunk.category.swift-pm" = "Swift Package Manager 缓存";
+"devjunk.category.npm-cache" = "npm 缓存";
+"devjunk.category.yarn-cache" = "Yarn 缓存";
+"devjunk.category.pnpm-store" = "pnpm 缓存";
+"devjunk.category.bun-cache" = "Bun 缓存";
+"devjunk.category.cargo-registry" = "Cargo 注册表缓存";
+"devjunk.category.go-build-cache" = "Go build 缓存";
+"devjunk.category.go-mod-cache" = "Go modules 缓存";
+"devjunk.category.gradle-cache" = "Gradle 缓存";
+"devjunk.category.jetbrains-cache" = "JetBrains 缓存";
+"devjunk.status.idle" = "检查所选文件夹中的开发工具缓存。";
+"devjunk.status.scanning" = "正在扫描开发工具缓存…";
+"devjunk.scanAgain" = "再次扫描";
+"devjunk.selectAll" = "全选";
+"devjunk.deselectAll" = "取消全选";
+"devjunk.selected" = "已选择 %@";
+
+/* Broken Login Items screen (detection only — removal is user-driven in System Settings) */
+"brokenlogin.title" = "损坏的登录项";
+"brokenlogin.status.idle" = "查找已删除应用遗留的登录项和后台服务。";
+"brokenlogin.status.scanning" = "正在扫描登录项…";
+"brokenlogin.status.found" = "%1$d 个损坏 · 已检查 %2$d 个登录项";
+"brokenlogin.scan" = "扫描登录项";
+"brokenlogin.scanAgain" = "再次扫描";
+"brokenlogin.empty.title" = "没有损坏的登录项";
+"brokenlogin.empty.message" = "所有 %d 个登录项都指向仍然存在的应用。";
+"brokenlogin.tryAgain" = "重试";
+"brokenlogin.banner" = "这些项指向不存在的应用。在系统设置 → 通用 → 登录项中移除它们。";
+"brokenlogin.openSettings" = "打开登录项设置";
+"brokenlogin.enabled" = "已启用";
+"brokenlogin.disabled" = "已禁用";
+"brokenlogin.missing" = "缺失：%@";
+
+/* Broken Preferences screen */
+"brokenprefs.title" = "损坏的偏好设置";
+"brokenprefs.status.idle" = "查找损坏的偏好设置文件；移除一个文件让应用重新生成干净的副本。";
+"brokenprefs.status.scanning" = "正在检查偏好设置文件…";
+"brokenprefs.status.cleaning" = "正在永久删除…";
+"brokenprefs.status.completed" = "已回收 %@";
+"brokenprefs.scan" = "扫描偏好设置";
+"brokenprefs.scanAgain" = "再次扫描";
+"brokenprefs.clean" = "永久删除";
+"brokenprefs.selectAll" = "全选";
+"brokenprefs.deselectAll" = "取消全选";
+"brokenprefs.selected" = "已选择 %@";
+"brokenprefs.empty.title" = "没有损坏的偏好设置";
+"brokenprefs.empty.message" = "您的所有偏好设置文件都是有效的。";
+"brokenprefs.completed.title" = "偏好设置已修复";
+"brokenprefs.tryAgain" = "重试";
+"brokenprefs.confirm.title" = "永久删除选定的偏好设置？";
+"brokenprefs.confirm.message" = "%1$d 个文件（%2$@）将不经过废纸篓而被永久删除。下次启动时，每个应用都会从其默认值重新生成一个干净的副本。";
+"brokenprefs.confirm.delete" = "永久删除";
+
+/* iOS Backups screen */
+"iosbackups.title" = "iOS 备份";
+"iosbackups.status.idle" = "查找本地 iPhone 和 iPad 备份。它们可能达到数十 GB，从不自动清理。";
+"iosbackups.status.scanning" = "正在扫描设备备份…";
+"iosbackups.status.found" = "%1$d 个备份 · 可回收 %2$@";
+"iosbackups.status.cleaning" = "正在移至废纸篓…";
+"iosbackups.status.completed" = "已回收 %@";
+"iosbackups.scan" = "扫描备份";
+"iosbackups.scanAgain" = "再次扫描";
+"iosbackups.clean" = "移除已选项";
+"iosbackups.selectStale" = "选择较旧";
+"iosbackups.deselectAll" = "取消全选";
+"iosbackups.selected" = "已选择 %@";
+"iosbackups.protectionNote" = "每台设备的最新备份将保留为还原点，且不会被“选择较旧项”选中。";
+"iosbackups.unknownDevice" = "未知设备";
+"iosbackups.iosVersion" = "iOS %@";
+"iosbackups.date.unknown" = "备份（日期未知）";
+"iosbackups.badge.latest" = "最新";
+"iosbackups.empty.title" = "没有设备备份";
+"iosbackups.empty.message" = "未找到本地 iPhone 或 iPad 备份。";
+"iosbackups.completed.title" = "备份已移除";
+"iosbackups.tryAgain" = "重试";
+"iosbackups.confirm.title" = "将选定的备份移至废纸篓？";
+"iosbackups.confirm.message" = "%1$d 个备份（%2$@）将被移至废纸篓。备份是不可替代的 — 在清空废纸篓前从废纸篓中恢复它。";
+"iosbackups.confirm.latestWarning" = "您的选择包括设备最近的备份 — 其最新的还原点。";
+"iosbackups.confirm.delete" = "移至废纸篓";
+
+/* ===========================
+   MARK: — Settings
+   =========================== */
+
+/* Tab Labels */
+"General" = "通用";
+"Permissions" = "权限";
+"Schedule" = "计划";
+"About" = "关于";
+
+/* General Tab */
+"Appearance" = "外观";
+"Theme" = "主题";
+"Launch at login" = "登录时启动";
+"Show menu bar icon" = "显示菜单栏图标";
+"Enable notifications" = "启用通知";
+"Global Shortcut" = "全局快捷键";
+
+/* Appearance Modes */
+"appearance.system" = "系统";
+"appearance.light" = "浅色";
+"appearance.dark" = "深色";
+
+/* Schedule Tab */
+"Enable Automatic Cleanup" = "启用自动清洁";
+"Scheduled Cleanup" = "计划清洁";
+"Frequency" = "频率";
+"Run at" = "运行时间";
+"Apply Schedule" = "应用计划";
+"Automatically clean system junk on a regular schedule using macOS launchd." = "使用 macOS launchd 按定期计划自动清洁系统垃圾。";
+"Schedule Error" = "计划错误";
+"schedule.status.nextRun" = "下次运行：%1$@ 在 %2$@";
+"schedule.status.scheduled" = "已计划：%1$@ 在 %2$@";
+"schedule.status.disabled" = "自动清洁已禁用";
+"schedule.error.disable" = "禁用计划程序失败：%@";
+"schedule.error.apply" = "应用计划失败：%@";
+
+/* Schedule Frequencies */
+"schedule.daily" = "每天";
+"schedule.weekly" = "每周";
+"schedule.monthly" = "每月";
+
+/* About Tab */
+"Emerald Core" = "Emerald Core";
+"Engine" = "引擎";
+"Rust (UniFFI)" = "Rust（UniFFI）";
+"Architecture" = "架构";
+"macOS" = "macOS";
+
+/* App Menu */
+"Check for Updates..." = "检查更新…";
+"Toggle Menu Bar Popover" = "切换菜单栏弹出窗口";
+
+/* ===========================
+   MARK: — Common actions
+   =========================== */
+
+"Analyzing your system..." = "正在分析您的系统…";
+"Cancel" = "取消";
+"Cancel scan" = "取消扫描";
+"Scan Again" = "再次扫描";
+"Copy" = "复制";
+
+/* Axis Names */
+
+/* ===========================
+   MARK: — System Junk
+   =========================== */
+
+"System Junk" = "系统垃圾";
+"Select All" = "全选";
+"Select all files" = "选择所有文件";
+"Deselect all files" = "取消选择所有文件";
+
+/* ===========================
+   MARK: — Mail Attachments
+   =========================== */
+
+"Mail Attachments" = "邮件附件";
+"Subject:" = "主题:";
+"Date:" = "日期:";
+"Mail" = "邮件";
+
+/* ===========================
+   MARK: — Trash Bins
+   =========================== */
+
+"Trash Bins" = "废纸篓";
+"Scan your system to find trash bins across all volumes" = "扫描系统以查找所有卷中的废纸篓";
+"Scanning for trash bins..." = "正在扫描废纸篓...";
+"Scanning all volumes for trash bins..." = "正在扫描所有卷中的废纸篓...";
+"Scan Trash" = "扫描废纸篓";
+"All Clean!" = "全部清理!";
+"No files found in any trash bins." = "未在任何废纸篓中找到文件。";
+"All bins will be emptied" = "所有废纸篓将被清空";
+"Empty All Trash" = "清空所有废纸篓";
+"Empty Trash" = "清空废纸篓";
+"Trash" = "废纸篓";
+"Emptying trash bins..." = "正在清空废纸篓...";
+"Trash Emptied" = "废纸篓已清空";
+"User Trash" = "用户废纸篓";
+
+/* ===========================
+   MARK: — Malware Removal
+   =========================== */
+
+"Malware Removal" = "恶意软件清除";
+"Choose a folder to scan for threats" = "选择要扫描威胁的文件夹";
+"Only the selected folder will be scanned" = "只会扫描所选文件夹";
+"Scanning selected folder for threats..." = "正在扫描所选文件夹中的威胁...";
+"Scanning the selected folder for threats..." = "正在扫描所选文件夹中的威胁...";
+"The selected folder could not be scanned" = "无法扫描所选文件夹";
+"No threats were detected in the selected folder" = "所选文件夹中未检测到威胁";
+"Quarantining selected threats..." = "正在隔离所选威胁...";
+"Your Mac is clean — no threats detected" = "您的 Mac 是安全的 — 未检测到威胁";
+"Removing selected threats..." = "正在删除选定的威胁...";
+"Review detected threats" = "查看检测到的威胁";
+"Scan for Threats" = "扫描威胁";
+"Initializing scan..." = "正在初始化扫描...";
+"No Threats Found" = "未发现威胁";
+"Quarantine" = "隔离";
+"Delete" = "删除";
+"Threats" = "威胁";
+"Watching" = "监控";
+"Files Scanned" = "已扫描文件";
+"Duration" = "时间";
+
+/* Scan Depth Options */
+"Quick Scan" = "快速扫描";
+"Checks Downloads and LaunchAgents — fastest option for routine checks" = "检查下载和启动代理 — 最快的常规检查选项";
+"Normal Scan" = "标准扫描";
+"Adds Applications and user directories — recommended for regular use" = "添加应用程序和用户目录 — 推荐用于定期使用";
+"Deep Scan" = "深度扫描";
+"Thorough scan of all system paths including caches, extensions, and binaries" = "对所有系统路径的彻底扫描，包括缓存、扩展和二进制文件";
+
+/* ===========================
+   MARK: — Privacy
+   =========================== */
+
+"Privacy" = "隐私";
+"Scan your browsers for history, cookies, cache, and other privacy-sensitive data" = "扫描您的浏览器以获取历史记录、Cookie、缓存和其他隐私敏感数据";
+"Checking installed browsers for privacy data..." = "正在检查已安装的浏览器的隐私数据...";
+"Scan Browsers" = "扫描浏览器";
+"Scanning browsers..." = "正在扫描浏览器...";
+"No Browser Data Found" = "未找到浏览器数据";
+"No installed browsers with privacy-sensitive data were detected." = "未检测到具有隐私敏感数据的已安装浏览器。";
+"Browsers" = "浏览器";
+"Total Data" = "总数据";
+"Data Paths" = "数据路径";
+"Privacy Data Cleaned" = "隐私数据已清理";
+"Cleanup Partially Complete" = "清理部分完成";
+"Cleaned" = "已清理";
+"Freed" = "已释放";
+"Failed" = "失败";
+
+/* Privacy Info */
+"What gets cleaned" = "清理内容";
+"Browsing history and session data" = "浏览历史和会话数据";
+"Cookies and local storage" = "Cookie 和本地存储";
+"Browser cache and code cache" = "浏览器缓存和代码缓存";
+"Multi-profile support (Chrome, Edge, Brave, Arc, Opera)" = "多个配置文件支持（Chrome、Edge、Brave、Arc、Opera）";
+
+/* ===========================
+   MARK: — Threat Row
+   =========================== */
+
+"Reveal in Finder" = "在 Finder 中显示";
+"Full Path" = "完整路径";
+"Description" = "描述";
+"Category" = "类别";
+"Severity" = "严重程度";
+"Move to Trash" = "移至废纸篓";
+"Delete Permanently" = "永久删除";
+"Copy Path" = "复制路径";
+"Deselect" = "取消选择";
+"Select" = "选择";
+
+/* ===========================
+   MARK: — Speed Optimization
+   =========================== */
+
+"Speed Optimization" = "速度优化";
+"Diagnose your Mac's performance and get optimization recommendations" = "诊断 Mac 的性能并获取优化建议";
+"Analyzing system performance..." = "正在分析系统性能...";
+"Your Mac is running at peak performance" = "您的 Mac 以最佳性能运行";
+"Applying optimizations..." = "正在应用优化...";
+"Review optimization recommendations" = "查看优化建议";
+"Diagnose Performance" = "诊断性能";
+"Diagnose Again" = "再次诊断";
+"No Optimizations Needed" = "无需优化";
+"Optimizations Complete" = "优化完成";
+"Optimization Partially Complete" = "优化部分完成";
+"Completed" = "已完成";
+
+/* Speed Info */
+"What gets checked" = "检查内容";
+"Memory usage and available RAM" = "内存使用和可用 RAM";
+"Disk space and storage health" = "磁盘空间和存储健康状况";
+"DNS cache and network resolution" = "DNS 缓存和网络解析";
+"System maintenance schedule" = "系统维护计划";
+"Time Machine snapshot management" = "Time Machine 快照管理";
+
+/* ===========================
+   MARK: — Maintenance
+   =========================== */
+
+"Maintenance" = "维护";
+"Keep your Mac in top shape with routine maintenance tasks" = "通过日常维护任务保持 Mac 处于最佳状态";
+"Running maintenance tasks..." = "正在运行维护任务...";
+"System Maintenance" = "系统维护";
+"Regular maintenance keeps your Mac running smoothly by cleaning logs, rebuilding indexes, and verifying system integrity. Some tasks require administrator privileges." = "定期维护可以清理日志、重建索引和验证系统完整性，使 Mac 流畅运行。某些任务需要管理员权限。";
+"Preparing maintenance tasks..." = "正在准备维护任务...";
+"Maintenance Complete" = "维护完成";
+"Maintenance Partially Complete" = "维护部分完成";
+"Done" = "完成";
+"Run Again" = "再次运行";
+
+/* ===========================
+   MARK: — Startup Items
+   =========================== */
+
+"Startup Items" = "启动项";
+"Manage apps and services that launch when you log in" = "管理您登录时启动的应用程序和服务";
+"Scanning startup items..." = "正在扫描启动项...";
+"No startup items found" = "未找到启动项";
+"Scan Startup Items" = "扫描启动项";
+
+/* Startup Info */
+"About Startup Items" = "关于启动项";
+"Startup items are apps and services that automatically launch when you log in. Disabling unnecessary items can speed up your boot time and reduce background resource usage." = "启动项是您登录时自动启动的应用程序和服务。禁用不必要的项目可以加快启动时间并减少后台资源使用。";
+"Login Items" = "登录项";
+"Apps from System Settings" = "来自系统设置的应用程序";
+"Launch Agents" = "启动代理";
+"Per-user background services" = "每个用户的后台服务";
+"Launch Daemons" = "启动守护程序";
+"System-wide services" = "系统范围的服务";
+"Scanning launch agents, daemons, and login items..." = "正在扫描启动代理、守护程序和登录项...";
+
+/* Startup Stats */
+"Enabled" = "启用";
+"Disabled" = "禁用";
+"Agents" = "代理";
+"Daemons" = "守护程序";
+"Login" = "登录";
+"Search by name or path..." = "按名称或路径搜索...";
+"All" = "全部";
+"No items match your filter" = "没有项目与您的筛选器匹配";
+"Clear Search" = "清除搜索";
+
+/* Category Filters */
+"Safari" = "Safari";
+"Spotlight" = "Spotlight";
+"QuickLook" = "QuickLook";
+"Internet" = "互联网";
+"Pref Panes" = "偏好设置面板";
+"Chrome" = "Chrome";
+"Firefox" = "Firefox";
+
+/* ===========================
+   MARK: — Recommendation Row
+   =========================== */
+
+"Collapse details" = "折叠详情";
+"Expand details" = "展开详情";
+"Copy Details" = "复制详情";
+"Priority" = "优先级";
+"Expected Improvement" = "预期改进";
+"Action" = "操作";
+
+/* Action Descriptions */
+"Free system memory (requires admin)" = "释放系统内存（需要管理员）";
+"Clear DNS resolver cache" = "清除 DNS 解析器缓存";
+"Run daily maintenance scripts (requires admin)" = "运行每日维护脚本（需要管理员）";
+"Run weekly maintenance scripts (requires admin)" = "运行每周维护脚本（需要管理员）";
+"Run monthly maintenance scripts (requires admin)" = "运行每月维护脚本（需要管理员）";
+"Rebuild Spotlight search index (requires admin)" = "重建 Spotlight 搜索索引（需要管理员）";
+"Rebuild Mail.app envelope index" = "重建 Mail.app 信封索引";
+"Verify and repair disk volume" = "验证和修复磁盘卷";
+"Remove old local Time Machine snapshots (requires admin)" = "删除旧的本地 Time Machine 快照（需要管理员）";
+"Rebuild application Launch Services database" = "重建应用程序 Launch Services 数据库";
+
+/* ===========================
+   MARK: — Uninstaller
+   =========================== */
+
+"Uninstaller" = "卸载器";
+"Completely remove apps and their leftover files" = "完全删除应用程序及其残留文件";
+"Scanning installed applications…" = "正在扫描已安装的应用程序…";
+"No applications found" = "未找到应用程序";
+"Scan Applications" = "扫描应用程序";
+
+/* Uninstaller Info */
+"About Uninstaller" = "关于卸载器";
+"macOS apps leave behind caches, preferences, and support files when dragged to Trash. Uninstaller finds and removes everything cleanly." = "macOS 应用程序被拖到废纸篓时会留下缓存、偏好设置和支持文件。卸载器会查找并完全删除所有文件。";
+"Complete Removal" = "完全删除";
+"App + all leftover files" = "应用程序 + 所有残留文件";
+"Safe Delete" = "安全删除";
+"Moves to Trash first" = "首先移至废纸篓";
+"Scanning /Applications and ~/Applications…" = "正在扫描 /Applications 和 ~/Applications…";
+"Total" = "总计";
+"Size" = "大小";
+"> 500 MB" = "> 500 MB";
+"100–500 MB" = "100–500 MB";
+"< 100 MB" = "< 100 MB";
+"Search by name or bundle ID…" = "按名称或 bundle ID 搜索…";
+"Uninstall" = "卸载";
+"Clear search" = "清除搜索";
+"Rescan" = "重新扫描";
+"Uninstall App Only" = "仅卸载应用程序";
+"Uninstall and Remove Leftovers" = "卸载并删除残留文件";
+"Dismiss result" = "关闭结果";
+
+/* ===========================
+   MARK: — Updater
+   =========================== */
+
+"Updater" = "更新器";
+"Check for available app updates across all sources" = "检查所有来源中的可用应用程序更新";
+"Checking Homebrew, Mac App Store, and Sparkle feeds…" = "正在检查 Homebrew、Mac App Store 和 Sparkle 源…";
+"All apps are up to date" = "所有应用程序都是最新的";
+"Check for Updates" = "检查更新";
+
+/* Updater Info */
+"About Updater" = "关于更新器";
+"Keep your apps current with the latest versions. Emerald checks Homebrew Cask, the Mac App Store, and Sparkle-powered in-app updaters." = "保持您的应用程序为最新版本。Emerald 检查 Homebrew Cask、Mac App Store 和 Sparkle 驱动的应用内更新器。";
+"Homebrew Cask" = "Homebrew Cask";
+"CLI-installed apps" = "CLI 安装的应用程序";
+"Mac App Store" = "Mac App Store";
+"Official store apps" = "官方商店应用程序";
+"Sparkle" = "Sparkle";
+"Self-updating apps" = "自更新应用程序";
+"Checking Homebrew, Mac App Store, and Sparkle…" = "正在检查 Homebrew、Mac App Store 和 Sparkle…";
+"Updates" = "更新";
+"Homebrew" = "Homebrew";
+"App Store" = "App Store";
+"Scan Time" = "扫描时间";
+"Search by app name…" = "按应用程序名称搜索…";
+"No updates match your filter" = "没有更新与您的筛选器匹配";
+"Recheck" = "重新检查";
+"Update All" = "全部更新";
+"Updating…" = "正在更新…";
+"Update Complete" = "更新完成";
+
+/* ===========================
+   MARK: — Extensions
+   =========================== */
+
+"Extensions" = "扩展";
+"Discover and manage macOS extensions" = "发现和管理 macOS 扩展";
+"Scanning for extensions…" = "正在扫描扩展…";
+"Scan failed" = "扫描失败";
+"Scan Extensions" = "扫描扩展";
+
+/* Extensions Info */
+"What are Extensions?" = "什么是扩展？";
+"Safari & Browser Extensions" = "Safari 和浏览器扩展";
+"Web extensions for Safari, Chrome, Brave, Edge, Opera, Arc, and Firefox" = "Safari、Chrome、Brave、Edge、Opera、Arc 和 Firefox 的网络扩展";
+"Spotlight & QuickLook Plugins" = "Spotlight 和 QuickLook 插件";
+"File indexing importers and preview generators for Finder" = "Finder 的文件索引导入器和预览生成器";
+"System Plugins & Preference Panes" = "系统插件和偏好设置面板";
+"Internet plugins, preference pane panels, and legacy add-ons" = "互联网插件、偏好设置面板和旧版加载项";
+"Checking Safari, Spotlight, QuickLook, Internet Plugins, Preference Panes, Chrome, and Firefox" = "正在检查 Safari、Spotlight、QuickLook、互联网插件、偏好设置面板、Chrome 和 Firefox";
+"Remove" = "删除";
+
+/* ===========================
+   MARK: — Space Lens
+   =========================== */
+
+"Space Lens" = "空间镜";
+"Visualize disk usage and find what's taking up space" = "可视化磁盘使用情况并找出占用空间的内容";
+"Analyze Home Folder" = "分析主文件夹";
+"Analyzing disk usage…" = "正在分析磁盘使用情况…";
+"This may take a moment for large directories" = "对于大型目录可能需要一段时间";
+
+/* Space Lens Info */
+"Interactive Treemap" = "交互式树状图";
+"See folder sizes as proportional colored blocks" = "查看文件夹大小为按比例着色的块";
+"Drill-Down Navigation" = "下钻导航";
+"Click any folder to explore its contents" = "单击任何文件夹以浏览其内容";
+"Quick Cleanup" = "快速清理";
+"Delete space-hogging folders directly" = "直接删除占用空间的文件夹";
+
+/* Space Lens View Options */
+"View" = "视图";
+"Treemap" = "树状图";
+"List" = "列表";
+"Search folders…" = "搜索文件夹…";
+"Total Size" = "总大小";
+"Items" = "项";
+"Files" = "文件";
+"Folders" = "文件夹";
+"Back" = "返回";
+"No items found" = "未找到项";
+"Try adjusting your search" = "尝试调整搜索";
+"Analysis Failed" = "分析失败";
+
+/* ===========================
+   MARK: — Large & Old Files
+   =========================== */
+
+"Large & Old Files" = "大文件和旧文件";
+"Find files wasting space — large, unused, or both" = "查找浪费空间的文件 — 大文件、未使用或两者";
+
+/* Filter Modes */
+"Large Files" = "大文件";
+"Detect files exceeding your size threshold" = "检测超过您的大小阈值的文件";
+"Old Files" = "旧文件";
+"Find files you haven't accessed in months or years" = "查找您数月或数年未访问的文件";
+"Large & Old" = "大文件和旧文件";
+"Pinpoint space hogs that are also gathering dust" = "找出占用空间并积累灰尘的文件";
+"Min Size" = "最小大小";
+"Min Age" = "最小年龄";
+"Minimum Size" = "最小大小";
+"Minimum Age" = "最小年龄";
+"Checking Documents, Downloads, Desktop, Movies, Music, Pictures" = "正在检查文档、下载、桌面、电影、音乐、图片";
+"Filter" = "筛选";
+"Sort" = "排序";
+"Search files…" = "搜索文件…";
+"Update failed" = "更新失败";
+
+/* ===========================
+   MARK: — Shredder
+   =========================== */
+
+"Shredder" = "粉碎机";
+"Drop files here to shred" = "将文件拖至此处进行粉碎";
+"or" = "或";
+"Browse Files…" = "浏览文件…";
+"Drop more files to add" = "拖动更多文件以添加";
+
+/* Shredder Info */
+"Multi-Pass Overwrite" = "多次覆盖";
+"Overwrites data with random patterns, zeros, and ones" = "使用随机模式、零和一进行数据覆盖";
+
+/* Security Levels */
+"Quick" = "快速";
+"1 pass — Fast, basic overwrite" = "1 次 — 快速、基本覆盖";
+"Standard" = "标准";
+"3 passes — Random + zeros + ones (recommended)" = "3 次 — 随机 + 零 + 一（推荐）";
+"Military" = "军事";
+"Paranoid" = "偏执";
+
+/* Shredder Warnings */
+"APFS/SSD Limitation" = "APFS/SSD 限制";
+"Security Level" = "安全级别";
+
+/* ===========================
+   MARK: — Cloud Cleanup
+   =========================== */
+
+"Cloud Cleanup" = "云清理";
+"Scan cloud storage to find large and old files consuming local disk space" = "扫描云存储以查找占用本地磁盘空间的大文件和旧文件";
+"Scan Cloud Storage" = "扫描云存储";
+"Scanning Cloud Storage…" = "正在扫描云存储…";
+"Detecting providers and analyzing files" = "检测提供商并分析文件";
+
+/* Cloud Providers */
+"iCloud Drive" = "iCloud 云盘";
+"Google Drive" = "Google Drive";
+"OneDrive" = "OneDrive";
+"Dropbox" = "Dropbox";
+"Eviction supported" = "支持驱逐";
+"Scan only" = "仅扫描";
+
+/* Cloud Info */
+"Multi-Provider Scan" = "多云存储扫描";
+"Detects iCloud, Google Drive, OneDrive, and Dropbox" = "检测 iCloud、Google Drive、OneDrive 和 Dropbox";
+"iCloud Eviction" = "iCloud 本地化释放";
+"Free local space — files stay safely in the cloud" = "释放本地空间——文件安全保存在云端";
+"Non-iCloud Providers" = "其他云存储";
+"Scan results only — manage via their native apps" = "仅显示扫描结果——通过官方应用管理";
+
+/* ===========================
+   MARK: — Duplicates
+   =========================== */
+
+"Duplicates" = "重复文件";
+"Find and remove duplicate files to free up space" = "查找并删除重复文件以释放空间";
+"Find Duplicate Files" = "查找重复文件";
+"Scans your home directory for files with identical content\nusing SHA-256 hashing for accuracy." = "使用 SHA-256 哈希扫描主文件夹中内容相同的文件。";
+"Scan for Duplicates" = "扫描重复文件";
+"Scanning for duplicates…" = "正在扫描重复文件…";
+"Comparing file sizes and computing SHA-256 hashes" = "正在比较文件大小和计算 SHA-256 哈希";
+"No Duplicates Found" = "未找到重复文件";
+"Your files are well organized — no duplicate content detected." = "文件整理有序——未检测到重复内容。";
+
+/* Duplicates Info */
+"SHA-256 Hashing" = "SHA-256 哈希";
+"Cryptographic accuracy" = "密码学精确度";
+"Two-Phase Scan" = "两阶段扫描";
+"Size → hash pipeline" = "大小 → 哈希管道";
+"Auto-Recommend" = "自动推荐";
+"Best file per group" = "每组最优文件";
+"Minimum file size:" = "最小文件大小：";
+
+/* Duplicates Stats */
+"Groups" = "组";
+"Wasted" = "浪费";
+"Selected" = "已选中";
+"File Count" = "文件数";
+"Name" = "名称";
+"Select All Duplicates" = "选择所有重复文件";
+"Deselect All" = "取消全选";
+"Delete Duplicate Files" = "删除重复文件";
+
+/* ===========================
+   MARK: — Menu Bar
+   =========================== */
+
+"Settings" = "设置";
+"Scan" = "扫描";
+"Free Memory" = "释放内存";
+"Storage" = "存储";
+"Free Up" = "清理";
+"Memory" = "内存";
+"Battery" = "电池";
+"CPU" = "CPU";
+"Wi-Fi" = "Wi-Fi";
+"Test" = "测试";
+"Devices" = "设备";
+"System is clean" = "系统已清理";
+"Open" = "打开";
+"No devices" = "无设备";
+"connected" = "已连接";
+"Disconnected" = "未连接";
+"Connected" = "已连接";
+"Not Scanned" = "未扫描";
+"Protected" = "受保护";
+"Files will remain safely in iCloud and can be re-downloaded anytime." = "文件将安全保留在 iCloud 中，可随时重新下载。";
+"The file will remain safely in iCloud and can be re-downloaded anytime." = "文件将安全保留在 iCloud 中，可随时重新下载。";
+
+/* ===========================
+   MARK: — Components (Shared)
+   =========================== */
+
+/* EmeraldButton States */
+"Clean Selected" = "清理已选项";
+"View Details" = "查看详情";
+
+/* ScanCleanFlowView */
+"Scan your system to find items for cleanup" = "扫描系统以查找清理项目";
+"Scanning..." = "正在扫描…";
+"Review the results and select items to clean" = "查看结果并选择要清理的项目";
+"Cleaning selected items..." = "正在清理已选项…";
+"This will permanently remove the selected files. This action cannot be undone." = "这将永久删除所选文件。此操作无法撤销。";
+"Cleaning up..." = "正在清理…";
+"Try Again" = "重试";
+
+/* CleanupResultView */
+"Cleanup Complete" = "清理完成";
+"Files Removed" = "已删除文件";
+"Space Freed" = "已释放空间";
+"Space Reclaimed" = "已回收空间";
+
+/* Misc */
+"OK" = "好的";
+"common.revealInFinder" = "在 Finder 中显示";
+"common.copyPath" = "复制路径";
+"common.scanAgain" = "重新扫描";
+"resultBar.sameSettings" = "使用相同设置";
+"resultBar.changeSettings" = "更改设置";
+"resultBar.noneSelected" = "未选择任何项目";
+"resultBar.action.delete" = "删除 (%d)";
+"resultBar.action.trash" = "移到废纸篓 (%d)";
+"resultBar.action.clean" = "清理 (%d)";
+"common.tryAgain" = "重试";
+"common.errorOccurred" = "发生错误";
+"common.rescan" = "重新扫描";
+"common.selectAll" = "全选";
+"common.deselectAll" = "取消全选";
+"common.freed" = "已释放";
+"common.errors.title" = "错误（%d）：";
+"common.errors.more" = "… 及其他 %d 项";
+"common.completed.title" = "清理完成";
+"common.completed.titlePartial" = "清理部分完成";
+"common.a11y.expand" = "展开详细信息";
+"common.a11y.collapse" = "收起详细信息";
+"common.clearSearch" = "清除搜索";
+"common.dismissResult" = "关闭结果";
+"common.copyBundleId" = "复制 Bundle ID";
+"common.appStore" = "App Store";
+"common.uninstall" = "卸载";
+"common.shownCount" = "显示 %1$d/%2$d";
+"Coming soon" = "即将推出";
+"privacy" = "隐私";
+"category" = "类别";
+
+/* ===========================
+   MARK: — Interpolated Format Strings
+   =========================== */
+
+/* Shared Patterns */
+"%lld of %lld selected" = "已选中 %lld/%lld";
+"%lld of %lld shown" = "显示 %lld/%lld";
+"%lld selected" = "已选中 %lld";
+"%lld files" = "%lld 个文件";
+
+/* System Junk */
+"%lld files in %lld categories" = "%lld 个文件，共 %lld 类";
+
+/* Mail Attachments */
+"%lld attachments found" = "发现 %lld 个附件";
+
+/* Trash Bins */
+"trashbins.status.found" = "发现 %lld 个废纸篓，共 %llu 个文件";
+"trashbins.status.freed" = "删除 %2$llu 项后释放了 %1$@";
+"This will permanently delete %llu files (%@) from %lld trash bins. This action cannot be undone." = "这将从 %3$lld 个废纸篓中永久删除 %1$llu 个文件（%2$@）。此操作无法撤销。";
+"%llu files in %lld trash bins" = "%2$lld 个废纸篓中有 %1$llu 个文件";
+"%llu files" = "%llu 个文件";
+
+/* Menu Bar */
+"Clean up to %@" = "清理至 %@";
+
+/* Privacy */
+"%lld of %lld selected (%@)" = "已选中 %lld/%lld（%@）";
+"privacy.clean.button" = "清理 %lld 个浏览器";
+"privacy.clean.button.singular" = "清理 %lld 个浏览器";
+
+/* Extensions */
+"Are you sure you want to remove \"%@\"? It will be moved to Trash." = "确定要移除 \"%@\" 吗？它将被移到废纸篓。";
+
+/* Uninstaller */
+"No apps match \"%@\"" = "没有与 \"%@\" 匹配的应用";
+"%@ removed" = "已删除 %@";
+"uninstaller.result.removed" = "已删除 %@";
+"uninstaller.result.freed" = "已释放 %@，清理了 %llu 个剩余文件";
+"uninstaller.result.freed.singular" = "已释放 %@，清理了 %llu 个剩余文件";
+"uninstaller.confirm.message" = "“%@”（%@）及所选关联文件将被永久删除。此操作无法撤销，也无法从废纸篓恢复。";
+
+/* Uninstaller — filters */
+"uninstaller.filter.all" = "全部";
+"uninstaller.filter.vendor" = "开发者";
+"uninstaller.filter.unused" = "未使用";
+"uninstaller.filter.unsigned" = "未签名";
+"uninstaller.filter.appstore" = "App Store";
+"uninstaller.filter.classifying" = "正在分类…";
+"uninstaller.vendor.unknown" = "未知开发者";
+"uninstaller.empty.search" = "没有与“%@”匹配的应用";
+"uninstaller.empty.filter" = "此筛选器下无应用";
+
+/* Updater */
+"updater.result.summary" = "成功 %llu 个，跳过 %llu 个，失败 %llu 个";
+"uninstaller.title" = "卸载程序";
+"uninstaller.about.title" = "关于卸载程序";
+"uninstaller.about.desc" = "macOS 应用被拖至废纸篓时会留下缓存、偏好设置和支持文件。卸载程序可找到并彻底删除这些文件。";
+"uninstaller.scanning" = "正在扫描 /Applications 和 ~/Applications…";
+"uninstaller.confirm.appFallback" = "应用";
+"uninstaller.status.idle" = "彻底删除应用及其剩余文件";
+"uninstaller.status.scanning" = "正在扫描已安装的应用…";
+"uninstaller.status.empty" = "未找到应用";
+"uninstaller.status.loaded" = "发现 %1$d 个应用 — 共 %2$@ 大小";
+"uninstaller.status.loaded.singular" = "发现 %1$d 个应用 — 共 %2$@ 大小";
+"uninstaller.scanButton" = "扫描应用";
+"uninstaller.feature.completeRemoval.title" = "彻底删除";
+"uninstaller.feature.completeRemoval.desc" = "应用 + 所有剩余文件";
+"uninstaller.feature.deepScan.title" = "深度扫描";
+"uninstaller.feature.deepScan.desc" = "12+ 个剩余位置";
+"uninstaller.feature.safeDelete.title" = "确认后删除";
+"uninstaller.feature.safeDelete.desc" = "确认后永久删除";
+"uninstaller.stat.total" = "总计";
+"uninstaller.stat.size" = "大小";
+"uninstaller.rescan" = "重新扫描";
+"uninstaller.error.scanFailed" = "应用扫描失败";
+"uninstaller.error.uninstallFailed" = "卸载 %1$@ 失败：%2$@";
+"uninstaller.search.placeholder" = "按名称或 Bundle ID 搜索…";
+"uninstaller.sort.a11y" = "按 %@ 排序";
+"uninstaller.result.a11y" = "卸载完成：已删除 %1$@，释放了 %2$@";
+"uninstaller.action.withLeftovers" = "卸载并删除剩余文件";
+"uninstaller.action.appOnly" = "仅卸载应用";
+"uninstaller.sort.sizeDescending" = "最大优先";
+"uninstaller.sort.sizeAscending" = "最小优先";
+"uninstaller.sort.nameAscending" = "名称 A→Z";
+"uninstaller.sort.nameDescending" = "名称 Z→A";
+"updater.title" = "更新程序";
+"updater.about.title" = "关于更新程序";
+"updater.about.desc" = "保持应用为最新版本。Emerald 检查 Homebrew Cask、Mac App Store 和 Sparkle 驱动的应用内更新。";
+"updater.checking" = "正在检查 Homebrew、Mac App Store 和 Sparkle…";
+"updater.status.idle" = "检查所有来源中的可用应用更新";
+"updater.status.scanning" = "正在检查 Homebrew、Mac App Store 和 Sparkle 源…";
+"updater.status.loaded" = "有 %d 个更新";
+"updater.status.loaded.singular" = "有 %d 个更新";
+"updater.checkButton" = "检查更新";
+"updater.source.homebrew.desc" = "CLI 安装的应用";
+"updater.source.appStore.desc" = "官方商店应用";
+"updater.source.sparkle.desc" = "自我更新的应用";
+"updater.stat.updates" = "更新";
+"updater.stat.scanTime" = "扫描时间";
+"updater.recheck" = "重新检查";
+"updater.updateAll" = "全部更新";
+"updater.error.checkFailed" = "检查更新失败";
+"updater.version.unknown" = "未知";
+"updater.version.available" = "可用";
+"updater.search.placeholder" = "按应用名称搜索…";
+"updater.empty.upToDate" = "所有应用都已是最新版本";
+"updater.empty.filter" = "没有与筛选器匹配的更新";
+"updater.completed.title" = "更新完成";
+"updater.detectionAvailable" = "更新检测可用";
+"updater.filter.all" = "全部";
+"updater.filter.a11y" = "%1$@ 筛选器，%2$d 项";
+"extensions.filter.a11y" = "%1$@ 筛选器，%2$d 个扩展";
+"updater.update" = "更新";
+"updater.updateApp" = "更新 %@";
+"updater.updating" = "正在更新…";
+"updater.updated" = "已更新";
+"updater.skipped" = "已跳过";
+"updater.failed" = "失败";
+"updater.officialHandoff" = "由 App Store 管理";
+"updater.openAppStore" = "打开 App Store";
+"updater.status.officialHandoffs" = "有可用的官方更新选项";
+"updater.stat.officialHandoffs" = "商店管理";
+"updater.osUpdate.available" = "有可用的 macOS 更新";
+"updater.osUpdate.openSettings" = "打开软件更新";
+"updater.osUpdate.restartRequired" = "需要重新启动";
+"updater.osUpdate.restartUnknown" = "无法获取重新启动信息";
+"applications.title" = "应用";
+"applications.scanning" = "正在扫描应用…";
+"applications.leftovers.more" = "… 及其他 %d 项";
+"applications.search.placeholder" = "搜索应用…";
+"applications.sort" = "排序";
+"applications.sort.sizeDescending" = "大小 ↓";
+"applications.sort.sizeAscending" = "大小 ↑";
+"applications.sort.nameAscending" = "名称 A–Z";
+"applications.sort.nameDescending" = "名称 Z–A";
+"applications.appRow.a11yHint" = "双击展开详情。Option + 点击以卸载。";
+"applications.appStore.a11y" = "从 App Store 下载";
+"applications.scanningLeftovers" = "正在扫描剩余文件…";
+"applications.noLeftovers" = "未检测到剩余文件";
+"applications.uninstallApp" = "卸载 %@";
+
+/* Duplicates */
+"This will move %lld duplicate files (%@) to Trash. The recommended \"best\" file in each group will be preserved." = "这将把 %lld 个重复文件（%@）移到废纸篓。每组中推荐的\"最佳\"文件将被保留。";
+"%lld files selected (%@)" = "已选中 %lld 个文件（%@）";
+"duplicates.deleted" = "已删除 %lld 个文件";
+"duplicates.freed" = "已释放 %@";
+"duplicates.title" = "重复文件";
+"duplicates.subtitle" = "查找并删除重复文件以释放空间";
+"duplicates.scan" = "查找重复文件";
+"duplicates.idle.detail" = "使用 SHA-256 哈希扫描主文件夹中内容相同的文件。";
+"duplicates.minSize" = "最小文件大小：";
+"duplicates.workspace.scope.minimum.all" = "比较除空文件外所有大小的文件。";
+"duplicates.minSize.all" = "所有大小";
+"duplicates.criterion.all" = "已比较所有大小的文件";
+"duplicates.scan.stopped" = "扫描已停止。未做任何更改。";
+"duplicates.criterion" = "已比较 %@ 及以上的文件";
+"duplicates.workspace.subtitle" = "在所选文件夹中查找内容相同的文件，保留一个副本，并检查每个移除项。";
+"duplicates.workspace.scope.title" = "本次扫描检查的内容";
+"duplicates.workspace.scope.selectedFolder.title" = "所选文件夹";
+"duplicates.workspace.scope.selectedFolder.none" = "未选择文件夹";
+"duplicates.workspace.scope.staged.title" = "分阶段内容比较";
+"duplicates.workspace.scope.staged.detail" = "先比较大小和快速指纹，再仅对可能匹配的文件计算 SHA-256。";
+"duplicates.workspace.scope.minimum.title" = "最小文件大小";
+"duplicates.workspace.scope.minimum.detail" = "小于 %@ 的文件将被跳过。";
+"duplicates.workspace.safety.title" = "继续之前";
+"duplicates.workspace.safety.keeper.title" = "始终保留一份";
+"duplicates.workspace.safety.keeper.detail" = "每组中有一份副本会显示，但无法选择。";
+"duplicates.workspace.safety.selection.title" = "由你选择每个副本";
+"duplicates.workspace.safety.selection.detail" = "结果默认不选择任何项目，只有你选择的副本才会进入检查。";
+"duplicates.workspace.safety.trash.title" = "可以放回原处";
+"duplicates.workspace.safety.trash.detail" = "确认的副本会移到废纸篓，因此可以恢复。";
+"duplicates.workspace.workflow.title" = "从文件夹到清理";
+"duplicates.workspace.workflow.choose.title" = "选择文件夹";
+"duplicates.workspace.workflow.choose.detail" = "使用标准 macOS 文件夹选择器授予可撤销的访问权限。";
+"duplicates.workspace.workflow.compare.title" = "比较完全相同的文件";
+"duplicates.workspace.workflow.compare.detail" = "查看每组副本。每组始终保留一份。";
+"duplicates.workspace.workflow.review.title" = "检查并移到废纸篓";
+"duplicates.workspace.workflow.review.detail" = "选择副本、检查准确列表，然后确认移到废纸篓。";
+"duplicates.workspace.status.ready" = "可以扫描";
+"duplicates.workspace.status.chooseFolder" = "选择文件夹";
+"duplicates.workspace.status.stale" = "请重新选择文件夹";
+"duplicates.workspace.status.stale.detail" = "此文件夹的访问权限已过期。请重新选择。";
+"duplicates.workspace.status.denied" = "需要文件夹访问权限";
+"duplicates.workspace.status.denied.detail" = "未授予文件夹访问权限。";
+"duplicates.workspace.status.unavailable" = "无法访问文件夹";
+"duplicates.workspace.status.unavailable.detail" = "Emerald Core 无法恢复文件夹访问权限。";
+"duplicates.workspace.settings.title" = "扫描设置";
+"duplicates.workspace.settings.detail" = "选择你允许访问的文件夹和要比较的最小文件大小。";
+"duplicates.scanButton" = "扫描重复文件";
+"duplicates.scanning.title" = "正在扫描重复文件…";
+"duplicates.scanning.detail" = "正在比较文件大小和计算 SHA-256 哈希";
+"duplicates.empty.title" = "未找到重复文件";
+"duplicates.empty.message" = "未找到 %@ 及以上的相同文件。较小的文件未进行比较。";
+"duplicates.summary.groups" = "组";
+"duplicates.summary.files" = "文件";
+"duplicates.summary.wasted" = "浪费";
+"duplicates.summary.selected" = "已选中";
+"duplicates.summary.scanTime" = "扫描时间";
+"duplicates.results.heading" = "检查重复副本";
+"duplicates.results.detail" = "每组保留一个副本。先选择要保留的副本，再只选择要移走的副本。";
+"duplicates.summary.logical" = "多余副本占用的空间";
+"duplicates.summary.capacityAfterCleanup" = "清理后测量物理容量";
+"duplicates.results.selectedLogical" = "已选择 %1$lld 个 · %2$@";
+"duplicates.results.noneSelected" = "未选择任何项目 — 请选择副本以继续。";
+"duplicates.results.reviewTrash" = "检查移到废纸篓（%lld）";
+"duplicates.cleaning.detail" = "移到废纸篓前，正在重新检查每个所选文件";
+"duplicates.group.logicalSize" = "多余副本：%@";
+"duplicates.capacity.measured" = "磁盘实测：将释放 %@。";
+"duplicates.capacity.upTo" = "磁盘实测：最多可释放 %@";
+"duplicates.capacity.afterCleanup" = "物理容量会在移到废纸篓后测量；APFS 克隆可能共享存储空间。";
+"duplicates.selected" = "已选中 %1$lld 个文件（%2$@）";
+"duplicates.reviewDelete" = "查看并删除 %lld";
+"duplicates.deleting.title" = "正在删除重复文件…";
+"duplicates.deleting.detail" = "正在删除选定的文件 — 请勿关闭应用";
+"duplicates.sort.size" = "大小";
+"duplicates.sort.count" = "文件数";
+"duplicates.sort.name" = "名称";
+"duplicates.group.copies" = "%1$lld 个副本 · 各 %2$@";
+"duplicates.group.a11y" = "%1$@，%2$lld 个副本，浪费了 %3$@";
+"duplicates.preview.title" = "移到废纸篓前检查副本";
+"duplicates.preview.subtitle" = "%1$lld 个文件 · %2$@ 将移至废纸篓";
+"duplicates.preview.footer" = "文件移至废纸篓后可从那里恢复。";
+"duplicates.preview.confirm" = "把 %lld 个移至废纸篓";
+"Errors (%lld):" = "错误（%lld）：";
+"… and %lld more" = "… 及其他 %lld 项";
+
+/* Error Patterns */
+"errors.occurred" = "发生了 %lld 个错误";
+"errors.occurred.singular" = "发生了 %lld 个错误";
+
+/* App Row */
+"approw.leftovers" = "%lld 个剩余文件（%@）";
+"approw.leftovers.singular" = "%lld 个剩余文件（%@）";
+"approw.leftover.files" = "%lld 个剩余文件 — %@";
+"approw.leftover.files.singular" = "%lld 个剩余文件 — %@";
+
+/* App Row — classification badges & details */
+"approw.badge.unsigned" = "未签名";
+"approw.badge.adhoc" = "临时";
+"approw.badge.unused" = "未使用";
+"approw.detail.vendor" = "开发者";
+"approw.detail.bundleId" = "Bundle ID";
+"approw.detail.location" = "位置";
+"approw.detail.version" = "版本";
+"approw.detail.size" = "大小";
+"approw.detail.source" = "来源";
+"approw.source.direct" = "直接下载";
+"approw.a11y.leftovers" = "%1$d 个剩余文件，%2$@";
+"approw.feedback.copied" = "Bundle ID 已复制到剪贴板";
+"approw.feedback.copyFailed" = "无法将 Bundle ID 复制到剪贴板";
+"approw.feedback.missing" = "应用不再存在于 %@";
+"approw.leftover.scanFailed" = "剩余文件扫描失败：%@";
+"approw.detail.signature" = "签名";
+"approw.detail.lastUsed" = "上次使用";
+"approw.signature.trusted" = "Apple / Developer ID";
+"approw.signature.adhoc" = "临时 / 自签名";
+"approw.signature.unsigned" = "未签名";
+"approw.signature.unknown" = "未知";
+"approw.lastUsed.never" = "从未打开";
+"approw.lastUsed.today" = "今天";
+"approw.lastUsed.days" = "%llu 天前";
+
+/* Maintenance */
+"maintenance.confirm.title" = "运行 %lld 个维护任务？";
+"maintenance.confirm.title.singular" = "运行 %lld 个维护任务？";
+"maintenance.confirm.single" = "运行 %@？";
+
+/* Speed */
+"Optimize %lld" = "优化 %lld";
+"Delete %lld Files" = "删除 %lld 个文件";
+"Delete %lld Duplicates" = "删除 %lld 个重复文件";
+
+/* ===========================
+   MARK: — Status & Confirmation (Format Strings)
+   =========================== */
+
+/* Trash Bins Status */
+"trashbins.status.idle" = "扫描系统以查找所有卷中的废纸篓";
+"trashbins.status.scanning" = "正在扫描废纸篓…";
+"trashbins.status.emptying" = "正在清空废纸篓…";
+"trashbins.status.emptied" = "废纸篓已清空";
+"trashbins.status.error" = "发生错误";
+
+/* Speed View Status & Confirm */
+"speed.status.available" = "有 %lld 个优化可用";
+"speed.status.available.singular" = "有 %lld 个优化可用";
+"speed.status.all_completed" = "所有 %lld 个优化已成功完成";
+"speed.status.all_completed.singular" = "所有 %lld 个优化已成功完成";
+"speed.confirm.title" = "运行 %lld 个优化？";
+"speed.confirm.title.singular" = "运行 %lld 个优化？";
+"speed.confirm.message" = "这将执行 %lld 个优化。某些操作可能需要管理员权限，并可能暂时影响系统响应速度。";
+"speed.confirm.message.singular" = "这将执行 %lld 个优化。某些操作可能需要管理员权限，并可能暂时影响系统响应速度。";
+"speed.confirm.single" = "运行“%@”？";
+"speed.confirm.single.message" = "这将执行“%@”。某些操作可能需要管理员权限，并可能暂时影响系统响应速度。";
+
+/* Malware View Status */
+"malware.status.threats_found" = "发现 %lld 个威胁";
+"malware.status.threats_found.singular" = "发现 %lld 个威胁";
+"malware.status.all_removed" = "已隔离 %lld 个选定威胁";
+"malware.status.all_removed.singular" = "已隔离 %lld 个选定威胁";
+"malware.depth.label" = "扫描深度";
+"malware.depth.quick" = "快速";
+"malware.depth.normal" = "标准";
+"malware.depth.deep" = "深度";
+"malware.depth.quick.title" = "快速扫描";
+"malware.depth.normal.title" = "标准扫描";
+"malware.depth.deep.title" = "深度扫描";
+"malware.depth.quick.detail" = "检查下载和启动代理 — 日常检查的最快选择";
+"malware.depth.normal.detail" = "添加应用和用户目录 — 推荐用于日常使用";
+"malware.depth.deep.detail" = "彻底扫描所有系统路径，包括缓存、扩展和二进制文件";
+
+/* Privacy Confirm */
+"privacy.confirm.clean_single" = "清理 %@ 数据？";
+"privacy.confirm.title" = "清理 %lld 个浏览器？";
+"privacy.confirm.title.singular" = "清理 %lld 个浏览器？";
+"privacy.confirm.message" = "这将永久删除来自 %2$lld 个浏览器的 %1$@ 的浏览历史、Cookie、缓存和本地存储。此操作无法撤销。";
+"privacy.confirm.message.singular" = "这将永久删除来自 %2$@ 的 %1$@ 的浏览历史、Cookie、缓存和本地存储。此操作无法撤销。";
+
+/* Privacy Traces screen */
+"privacytraces.title" = "隐私痕迹";
+"privacytraces.status.idle" = "清除最近活动的痕迹：最近项目列表、信息预览缓存和聊天应用缓存。";
+"privacytraces.status.scanning" = "正在扫描隐私痕迹…";
+"privacytraces.status.found" = "%1$d 项 · 可回收 %2$@";
+"privacytraces.status.cleaning" = "正在永久删除…";
+"privacytraces.status.completed" = "已回收 %@";
+"privacytraces.scan" = "扫描痕迹";
+"privacytraces.scanAgain" = "重新扫描";
+"privacytraces.clean" = "永久删除";
+"privacytraces.selectAll" = "全选";
+"privacytraces.deselectAll" = "取消全选";
+"privacytraces.selected" = "已选中 %@";
+"privacytraces.empty.title" = "未发现隐私跟踪";
+"privacytraces.empty.message" = "未发现要清除的最近项列表或应用缓存。";
+"privacytraces.completed.title" = "跟踪已清除";
+"privacytraces.tryAgain" = "重试";
+"privacytraces.confirm.title" = "永久删除选中的跟踪？";
+"privacytraces.confirm.message" = "%1$d项（%2$@）将不经过废纸篓而被永久删除。macOS 和应用会自动重建这些内容。";
+"privacytraces.confirm.delete" = "永久删除";
+"privacytraces.category.recent_items" = "最近项";
+"privacytraces.category.recent_items.desc" = "最近文档、应用和服务器列表";
+"privacytraces.category.messages_cache" = "信息缓存";
+"privacytraces.category.messages_cache.desc" = "附件预览缩略图（不包括您的对话内容）";
+"privacytraces.category.app_caches" = "应用缓存";
+"privacytraces.category.app_caches.desc" = "Slack 和 Discord 缓存（下次启动时重建）";
+
+/* Malware Feed screen */
+"malwareFeed.title" = "恶意软件数据库";
+"malware.definitions.title" = "威胁定义";
+"malwareFeed.subtitle" = "用于检测恶意软件的 YARA 规则。内置规则始终随应用程序提供；签名数据库提供新的检测。";
+"malwareFeed.loading" = "检查规则数据库…";
+"malwareFeed.source.builtin" = "内置定义";
+"malwareFeed.source.feed" = "签名数据库 · v%d";
+"malwareFeed.rules" = "%@ 条规则已激活";
+"malwareFeed.badge.verified" = "已验证";
+"malwareFeed.badge.builtin" = "内置";
+"malwareFeed.updated" = "构建于 %@";
+"malwareFeed.checkUpdates" = "检查更新";
+"malwareFeed.checking" = "检查中…";
+"malwareFeed.revert" = "恢复为内置";
+"malwareFeed.banner.updated" = "规则数据库已更新至最新签名版本。";
+"malwareFeed.banner.reverted" = "已恢复为内置规则。";
+"malwareFeed.confirm.title" = "恢复为内置规则？";
+"malwareFeed.confirm.message" = "已安装的规则数据库将被移除，内置规则将接管。您可以随时再次检查更新。";
+
+/* Activity Log screen */
+"activity.title" = "活动日志";
+"activity.subtitle" = "Emerald 清理历史记录——随时间推移回收的空间和移除的项目。";
+"activity.loading" = "加载活动…";
+"activity.range.week" = "7 天";
+"activity.range.month" = "30 天";
+"activity.range.quarter" = "90 天";
+"activity.range.all" = "全部";
+"activity.metric.freed" = "释放的空间";
+"activity.metric.items" = "移除的项目";
+"activity.metric.events" = "清理次数";
+"activity.breakdown.title" = "按类别";
+"activity.breakdown.count" = "%@×";
+"activity.timeline.title" = "时间线";
+"activity.items" = "%@项";
+"activity.clear" = "清除历史";
+"activity.tryAgain" = "重试";
+"activity.empty.title" = "暂无活动";
+"activity.empty.message" = "您运行的清理活动将在此显示，包括回收的空间。";
+"activity.confirm.title" = "清除活动历史记录？";
+"activity.confirm.message" = "这将永久删除记录的清理历史。不会恢复任何内容或影响您的文件——仅删除日志。";
+"activity.confirm.clear" = "清除历史";
+"activity.kind.system_junk" = "系统垃圾";
+"activity.kind.trash_empty" = "废纸篓";
+"activity.kind.browser_privacy" = "浏览器隐私";
+"activity.kind.privacy_traces" = "隐私跟踪";
+"activity.kind.dev_junk" = "开发者垃圾";
+"activity.kind.broken_preferences" = "损坏的偏好设置";
+"activity.kind.mail_attachments" = "邮件附件";
+"activity.kind.app_uninstall" = "应用卸载";
+"activity.kind.app_reset" = "应用重置";
+"activity.kind.ios_backup" = "iOS 备份";
+"activity.kind.screenshots" = "屏幕截图";
+"activity.kind.installers" = "安装程序";
+"activity.kind.secure_shred" = "安全粉碎";
+"activity.kind.cloud_evict" = "云端清理";
+"activity.kind.other" = "其他";
+
+/* Extensions screen */
+"extensions.title" = "扩展";
+"extensions.subtitle.idle" = "发现和管理 macOS 扩展";
+"extensions.subtitle.scanning" = "扫描扩展中…";
+"extensions.subtitle.found" = "找到 %1$d 个扩展 · %2$@";
+"extensions.subtitle.error" = "扫描失败";
+"extensions.rescan" = "重新扫描";
+"extensions.scan" = "扫描扩展";
+"extensions.scanning.detail" = "检查 Safari、Spotlight、QuickLook、Internet 插件、偏好设置窗格、Chrome 和 Firefox";
+"extensions.info.title" = "什么是扩展？";
+"extensions.info.browser.title" = "Safari 和浏览器扩展";
+"extensions.info.browser.desc" = "Safari、Chrome、Brave、Edge、Opera、Arc 和 Firefox 的网络扩展";
+"extensions.info.spotlight.title" = "Spotlight 和 QuickLook 插件";
+"extensions.info.spotlight.desc" = "用于 Finder 的文件索引导入程序和预览生成器";
+"extensions.info.system.title" = "系统插件和偏好设置窗格";
+"extensions.info.system.desc" = "Internet 插件、偏好设置窗格面板和旧版附加项";
+"extensions.summary.total" = "总计";
+"extensions.summary.size" = "大小";
+"extensions.summary.user" = "用户";
+"extensions.summary.system" = "系统";
+"extensions.search.placeholder" = "搜索扩展…";
+"extensions.search.results" = "%d 个结果";
+"extensions.empty.title" = "未找到扩展";
+"extensions.empty.search" = "尝试其他搜索词";
+"extensions.empty.category" = "此类别中没有扩展";
+"extensions.error.title" = "扫描失败";
+"extensions.tryAgain" = "重试";
+"extensions.remove.title" = "移除扩展";
+"extensions.remove.message" = "确定要移除“%@”吗？它将被移到废纸篓。";
+"extensions.badge.system" = "系统";
+"extensions.row.remove.help" = "移除扩展";
+"extensions.row.copyBundleId" = "复制 Bundle ID";
+"extensions.row.copyPath" = "复制路径";
+"extensions.row.revealInFinder" = "在 Finder 中显示";
+"extensions.tab.all" = "全部";
+"extensions.tab.safari" = "Safari";
+"extensions.tab.spotlight" = "Spotlight";
+"extensions.tab.quickLook" = "QuickLook";
+"extensions.tab.internet" = "Internet";
+"extensions.tab.preferencePane" = "偏好设置";
+"extensions.tab.chrome" = "Chrome";
+"extensions.tab.firefox" = "Firefox";
+
+/* Downloads Cleanup screen */
+"downloads.title" = "下载清理";
+"downloads.subtitle" = "清理安装程序、压缩文件、不完整和旧下载";
+"downloads.confirm.title" = "清理下载";
+"downloads.confirm.delete" = "删除 %d 个文件";
+"downloads.card.installers" = "安装程序";
+"downloads.card.archives" = "压缩文件";
+"downloads.card.incomplete" = "不完整";
+"downloads.card.duplicates" = "重复项";
+"downloads.card.old" = "旧文件";
+"downloads.card.old.subtitle" = "未触及 > N 天";
+"downloads.oldThreshold" = "“旧文件”阈值：";
+"downloads.days" = "%d天";
+"downloads.allowFolder" = "允许访问下载文件夹";
+"downloads.age.oneYear" = "1 年";
+"downloads.confirm.message" = "这将把 %1$d 个文件（%2$@）移到废纸篓。";
+"downloads.scan" = "清理下载";
+"downloads.idle.detail" = "选择文件夹以检查安装程序、归档残留、不完整下载、重复项和旧文件。";
+"downloads.partial.message" = "有些文件无法检查。只检查了下面列出的文件。";
+"downloads.scanButton" = "扫描下载";
+"downloads.scanning.title" = "扫描下载文件夹…";
+"downloads.scanning.detail" = "按类别、年龄和重复模式分析文件";
+"downloads.scanning.progress" = "已检查 %llu 个项目";
+"downloads.empty.title" = "下载文件夹已清理";
+"downloads.empty.message" = "未发现安装程序、压缩文件、不完整下载或陈旧文件。";
+"downloads.cleaning.detail" = "正在移除选定的文件——不要关闭应用";
+"downloads.completed.deleted" = "%d 个文件已删除";
+"downloads.sort.size" = "大小";
+"downloads.sort.age" = "年龄";
+"downloads.sort.category" = "类别";
+"downloads.category.all" = "全部";
+"downloads.category.installer" = "安装程序";
+"downloads.category.archive" = "压缩文件";
+"downloads.category.incomplete" = "不完整";
+"downloads.category.duplicate" = "重复项";
+"downloads.category.old" = "旧";
+
+/* Similar Images screen */
+"similarImages.title" = "相似图片";
+"similarImages.subtitle" = "使用感知哈希查找视觉上相似的图像";
+"similarImages.confirm.delete" = "删除 %d 张图像";
+"similarImages.confirm.message" = "这将把 %1$d 张相似图像（%2$@）移到废纸篓。每组中分辨率最高的图像将被保留。";
+"similarImages.scan" = "查找相似图像";
+"similarImages.scanButton" = "扫描相似图像";
+"similarImages.confirm.title" = "将相似图像移到废纸篓";
+"similarImages.results.title" = "检查相似照片";
+"similarImages.results.detail" = "比较每组相似照片。每组中最好的照片始终保留。";
+"similarImages.results.potentialTrash" = "可移到废纸篓的潜在大小";
+"similarImages.results.capacityAfterTrash" = "清空废纸篓后才会释放存储空间";
+"similarImages.results.noneSelected" = "未选择图像";
+"similarImages.results.reviewTrash" = "检查 %lld 张图像";
+"similarImages.results.reviewTrash.one" = "检查 %lld 张图像";
+"similarImages.preview.title" = "移到废纸篓前检查图像";
+"similarImages.preview.subtitle" = "%1$lld 张图像 · %2$@ 将移到废纸篓";
+"similarImages.preview.subtitle.one" = "%1$lld 张图像 · %2$@ 将移到废纸篓";
+"similarImages.a11y.deselect" = "取消选择图像";
+"similarImages.a11y.selectForTrash" = "选择图像以检查移到废纸篓";
+"similarImages.threshold.veryStrict" = "非常严格";
+"similarImages.threshold.strict" = "严格";
+"similarImages.threshold.balanced" = "均衡";
+"similarImages.threshold.permissive" = "宽松";
+"similarImages.threshold.veryPermissive" = "非常宽松";
+"similarImages.scan.cancelled" = "已取消相似图像扫描";
+"similarImages.scan.failed" = "无法完成相似图像扫描";
+"similarImages.error.scan.title" = "无法完成照片扫描";
+"similarImages.error.scan.detail" = "请确认可以访问文件夹和照片，然后再次扫描。";
+"similarImages.error.keeper.title" = "无法更改要保留的照片";
+"similarImages.error.keeper.detail" = "照片或文件夹的状态可能已发生变化。请再次扫描，然后选择要保留的照片。";
+"similarImages.error.cleanup.title" = "无法完成清理";
+"similarImages.error.cleanup.detail" = "请再次扫描以查看最新结果，然后选择要移除的照片。";
+"similarImages.scanIssues.partial.title" = "部分图像无法检查";
+"similarImages.scanIssues.allFailed.title" = "扫描无法检查任何图像";
+"similarImages.scanIssues.summary" = "已检查 %1$llu 个 · %2$llu 个无法检查";
+"similarImages.scanIssues.disclosure" = "显示问题详情";
+"similarImages.scanIssues.more" = "另有 %llu 个问题未显示";
+"similarImages.scanIssues.rescan" = "重新扫描";
+"similarImages.scanIssues.reason.readFailed" = "无法读取此图像。";
+"similarImages.scanIssues.reason.changedOrUnavailable" = "此图像已更改或不可用。";
+"similarImages.scanIssues.reason.decodeFailed" = "无法解码此图像。";
+"similarImages.allImagesFailed.title" = "没有可检查的图像";
+"similarImages.allImagesFailed.message" = "扫描至少检查一个图像后才能进行审查。";
+"similarImages.partialEmpty.title" = "已检查的图像中没有相似图像";
+"similarImages.partialEmpty.message" = "在可检查的图像中未找到近似重复项。";
+"similarImages.scanLimit.title" = "已达到扫描上限";
+"similarImages.scanLimit.summary" = "已处理 %1$llu 个 · 上限 %2$llu 个";
+"similarImages.scanLimit.instruction" = "请选择较小的文件夹，以扫描所有符合条件的图像。";
+"similarImages.scanLimit.chooseFolder" = "选择较小的文件夹";
+"similarImages.scanLimit.empty.message" = "在达到扫描上限前检查的图像中未找到近似重复项。";
+"similarImages.info.hash.title" = "感知哈希";
+"similarImages.info.hash.subtitle" = "dHash 算法";
+"similarImages.info.visual.title" = "视觉相似性";
+"similarImages.info.visual.subtitle" = "不仅仅是精确匹配";
+"similarImages.info.keep.title" = "保留最大的";
+"similarImages.info.keep.subtitle" = "自动选择最佳";
+"similarImages.idle.detail" = "仅扫描您选择的文件夹，并使用感知哈希（dHash）\n查找视觉上相似的近似重复图像。";
+"similarImages.threshold.label" = "相似性阈值：";
+"similarImages.threshold.hint" = "较低 = 更严格的匹配，较高 = 更宽松";
+"similarImages.scanning.title" = "扫描相似图像中…";
+"similarImages.scanning.detail" = "计算感知哈希并比较图像";
+"similarImages.empty.title" = "未找到相似图像";
+"similarImages.empty.message" = "在所选文件夹中未找到视觉上相似的图片。";
+"similarImages.empty.photosApp" = "“照片”App 中的照片请在“照片”中整理。";
+"scanNote.mediaLibraries" = "“照片”、“音乐”和“视频”资料库由各自的 App 管理，此处不检查。";
+"storage.consentGuarded" = "macOS 保护的 App 数据 — 未检查";
+"applications.related.otherAppsNotice" = "macOS 可能会询问能否访问其他 App 的数据。允许后即可找到此 App 的残留数据。";
+"similarImages.scanAgain" = "再次扫描";
+"similarImages.selected" = "已选择 %1$d 张图像（%2$@）";
+"similarImages.selected.one" = "已选择 %1$d 张图像（%2$@）";
+"similarImages.deleting.detail" = "正在移动已检查的图像——不要关闭应用";
+"similarImages.completed.deleted" = "%d 张图像已删除";
+"similarImages.completed.freed" = "已释放";
+"similarImages.errors.title" = "错误（%d）：";
+"similarImages.errors.more" = "… 及其他 %d 项";
+"similarImages.error.title" = "扫描失败";
+"similarImages.tryAgain" = "重试";
+"similarImages.group.count" = "%d张相似图像";
+"similarImages.badge.keep" = "保留";
+"similarImages.a11y.group" = "%1$@，%2$d张相似图像，最多可释放 %3$@";
+"similarImages.a11y.keep" = "建议保留";
+"similarImages.a11y.selected" = "选中要删除";
+"similarImages.a11y.similar" = "相似图像";
+"similarImages.a11y.image" = "%1$@, %2$@, %3$@, %4$@";
+"similarImages.summary.groups" = "组";
+"similarImages.summary.images" = "图像";
+"similarImages.summary.selected" = "已选择";
+"similarImages.summary.scanTime" = "扫描时间";
+"similarImages.completed.title" = "清理完成";
+"similarImages.completed.titlePartial" = "清理部分完成";
+"similarImages.sort.recoverable" = "可释放空间";
+"similarImages.sort.count" = "图像数量";
+"similarImages.sort.totalSize" = "总大小";
+"similarImages.workspace.subtitle" = "比较所选文件夹中的照片，保留最佳图像，并逐项检查要移除的内容。";
+"similarImages.workspace.scope.title" = "此扫描检查的内容";
+"similarImages.workspace.scope.selectedFolder.title" = "所选文件夹";
+"similarImages.workspace.scope.selectedFolder.none" = "未选择文件夹";
+"similarImages.workspace.scope.comparison.title" = "感知比较";
+"similarImages.workspace.scope.comparison.detail" = "按视觉结构查找调整大小或轻度编辑的版本，而不仅是逐字节相同的副本。";
+"similarImages.workspace.scope.threshold.title" = "相似度距离";
+"similarImages.workspace.scope.threshold.detail" = "相似度距离为 %1$lld/%2$lld。数值越低，匹配越严格。";
+"similarImages.workspace.safety.title" = "继续之前";
+"similarImages.workspace.safety.keeper.title" = "始终保留一张照片";
+"similarImages.workspace.safety.keeper.detail" = "每组中最好的照片会显示，但无法选择。";
+"similarImages.workspace.safety.selection.title" = "逐张选择图像";
+"similarImages.workspace.safety.selection.detail" = "结果开始时不会选择任何内容。只有你选择的图像才会进入检查。";
+"similarImages.workspace.safety.trash.title" = "可以放回原处";
+"similarImages.workspace.safety.trash.detail" = "确认的图像会移到废纸篓，以便恢复。";
+"similarImages.workspace.workflow.title" = "从文件夹到清理";
+"similarImages.workspace.workflow.choose.title" = "选择文件夹";
+"similarImages.workspace.workflow.choose.detail" = "使用标准 macOS 文件夹选择器授予可撤销的访问权限。";
+"similarImages.workspace.workflow.compare.title" = "比较相似照片";
+"similarImages.workspace.workflow.compare.detail" = "查看每组相似照片。每组始终保留一张。";
+"similarImages.workspace.workflow.review.title" = "检查并移到废纸篓";
+"similarImages.workspace.workflow.review.detail" = "选择图像，检查确切数量，然后确认将它们移到废纸篓。";
+"similarImages.workspace.status.ready" = "可以扫描";
+"similarImages.workspace.status.stale" = "请重新选择文件夹";
+"similarImages.workspace.status.stale.detail" = "此文件夹的访问权限已过期。请重新选择。";
+"similarImages.workspace.status.denied" = "需要文件夹访问权限";
+"similarImages.workspace.status.denied.detail" = "未授予文件夹访问权限。";
+"similarImages.workspace.status.unavailable" = "文件夹访问不可用";
+"similarImages.workspace.status.unavailable.detail" = "Emerald Core 无法恢复文件夹访问权限。";
+"similarImages.workspace.status.chooseFolder" = "选择文件夹";
+"similarImages.workspace.settings.title" = "扫描设置";
+"similarImages.workspace.settings.detail" = "选择你允许访问的文件夹，以及照片需要多相似。";
+
+/* Large & Old Files screen */
+"largeOldFiles.title" = "大文件和旧文件";
+"largeOldFiles.subtitle" = "查找浪费空间的文件——大文件、未使用的文件或两者";
+"largeOldFiles.info.large.title" = "大文件";
+"largeOldFiles.info.large.desc" = "检测超过大小阈值的文件";
+"largeOldFiles.info.old.title" = "旧文件";
+"largeOldFiles.info.old.desc" = "查找您数月或数年未访问的文件";
+"largeOldFiles.info.combined.title" = "组合过滤";
+"largeOldFiles.info.combined.desc" = "精确定位也在堆积灰尘的空间占用者";
+"largeOldFiles.filterMode" = "过滤模式";
+"largeOldFiles.filter" = "过滤";
+"largeOldFiles.minSize" = "最小大小";
+"largeOldFiles.minSizeFull" = "最小大小";
+"largeOldFiles.minAge" = "最小年龄";
+"largeOldFiles.minAgeFull" = "最小年龄";
+"largeOldFiles.scan" = "扫描文件";
+"largeOldFiles.scanning.title" = "扫描%@中…";
+"largeOldFiles.scanning.detail" = "检查文档、下载、桌面、电影、音乐、图片";
+"largeOldFiles.search.placeholder" = "搜索文件…";
+"largeOldFiles.moveToTrash" = "移到废纸篓";
+"largeOldFiles.deleteSelected" = "检查移到废纸篓";
+"largeOldFiles.summary.totalSize" = "总大小";
+"largeOldFiles.summary.filesFound" = "找到的文件";
+"largeOldFiles.summary.avgSize" = "平均大小";
+"largeOldFiles.summary.avgAge" = "平均年龄";
+"largeOldFiles.selected" = "已选择 %d 个";
+"largeOldFiles.empty.title" = "未找到文件";
+"largeOldFiles.empty.titleSearch" = "未找到匹配的文件";
+"largeOldFiles.empty.threshold" = "尝试降低大小或年龄阈值";
+"largeOldFiles.empty.search" = "尝试调整搜索";
+"largeOldFiles.confirm.single.title" = "删除“%@”？";
+"largeOldFiles.confirm.selected.title" = "删除%d个文件？";
+"largeOldFiles.confirm.single.message" = "这将把“%1$@”(%2$@) 移到废纸篓。";
+"largeOldFiles.confirm.selected.message" = "这将把 %1$d 个文件（%2$@）移到废纸篓。";
+"largeOldFiles.filterMode.large" = "大文件";
+"largeOldFiles.filterMode.old" = "旧文件";
+"largeOldFiles.filterMode.both" = "大文件和旧文件";
+"largeOldFiles.sortMode.size" = "大小";
+"largeOldFiles.sortMode.age" = "年龄";
+"largeOldFiles.sortMode.name" = "名称";
+"largeFiles.category.all" = "全部";
+"largeFiles.category.video" = "视频";
+"largeFiles.category.audio" = "音频";
+"largeFiles.category.image" = "图像";
+"largeFiles.category.pdf" = "PDF";
+"largeFiles.category.archive" = "归档";
+"largeFiles.category.document" = "文稿";
+"largeFiles.category.aiModel" = "AI 模型";
+"largeFiles.category.other" = "其他";
+"settings.tab.exclusions" = "排除列表";
+"exclusions.explanation" = "你排除的项目，Emerald Core 不会列出、清理或移动。排除一个文件夹会保护其中的所有内容。";
+"exclusions.scope" = "不会出现在大型和旧文件、重复文件、存储空间、开发者垃圾和系统垃圾的结果中。即使是排除前已选中的项目，Emerald Core 的每次清理也都会拒绝。";
+"exclusions.access" = "排除项目不会给 Emerald Core 新的访问权限。";
+"exclusions.add" = "添加文件或文件夹…";
+"exclusions.list" = "已排除的项目";
+"exclusions.empty" = "没有排除的项目。";
+"exclusions.remove.explanation" = "移除排除只会删除规则。项目保持原位，并可能再次出现在扫描结果中。";
+"exclusions.spaceLensOnly" = "在保存路径之前于存储空间中排除：仅限该文件夹";
+"exclusions.remove.help" = "移除 %@ 的排除。项目本身保持不变。";
+"exclusions.remove.a11y" = "移除 %@ 的排除";
+"exclusions.added.on" = "添加于 %@";
+"exclusions.state.found" = "存在";
+"exclusions.state.missing" = "未找到 — 在你移除之前规则一直有效";
+"exclusions.state.unreadable" = "无法检查";
+"exclusions.state.outside" = "在已保存文件夹之外 — 规则仍然有效";
+"exclusions.panel.prompt" = "排除";
+"exclusions.panel.message" = "你选择的项目，Emerald Core 不会列出、清理或移动。";
+"exclusions.message.unreadable" = "无法读取排除列表，在可以读取之前无法进行清理。";
+"exclusions.message.saveFailed" = "无法保存排除。没有排除任何项目。";
+"exclusions.message.added" = "已排除 %ld 项。";
+"exclusions.message.covered" = "已被排除的文件夹涵盖。";
+"exclusions.message.already" = "已经排除。";
+"exclusions.message.removeFailed" = "无法移除排除。";
+"exclusions.message.removed" = "已不再排除：%@。项目本身未被改动。";
+"largeOldFiles.exclude.file" = "排除此文件";
+"largeOldFiles.exclude.folder" = "排除文件夹“%@”";
+"largeOldFiles.exclude.done" = "已排除 %@。它不会被列出或清理。";
+"largeOldFiles.excluded.notice" = "%llu 个已排除的项目未显示。可在“设置 › 排除列表”中管理。";
+"duplicates.protected.git" = "在 Git 项目中";
+"duplicates.protected.git.detail" = "属于 Git 项目。移除它会改变项目，因此不会作为可移除项提供。";
+"duplicates.protected.app" = "应用使用的文件";
+"duplicates.protected.app.detail" = "这是应用使用的文件。删除可能导致应用无法正常工作，因此不提供移除。";
+"duplicates.appManaged.title" = "应用使用的文件 — 删除可能导致应用出错（%ld 组）";
+"largeOldFiles.appManaged.group" = "应用使用的文件 — 删除可能导致应用出错（%ld 个）";
+"duplicates.appManaged.note" = "Library 文件夹中的副本是应用使用的文件，会保留。";
+"duplicates.result.noneMovable" = "没有可移走的副本";
+"duplicates.apfsNote" = "在 APFS 上共享存储的副本释放的空间小于其大小，因此可用空间的增加可能少于此值。";
+"duplicates.library.notice" = "Library 文件夹中多为应用数据，大部分副本会受到保护。";
+"largeFiles.kind.restoreImage" = "恢复映像";
+"largeFiles.kind.restoreImage.detail" = "macOS 恢复映像。仅在设置 Mac、设备或虚拟机时需要，设置完成后可以移除。";
+"largeFiles.kind.unfinishedDownload" = "未完成的下载";
+"largeFiles.kind.unfinishedDownload.detail" = "未完成的下载，当前无法打开。除非仍在下载，否则可以移除。";
+"largeFiles.size.any" = "任意大小";
+"largeFiles.size.over" = "大于 %@";
+"largeFiles.size.a11y" = "大小过滤";
+"largeFiles.age.any" = "上次使用：任何时间";
+"largeFiles.age.month1" = "上次使用超过 1 个月";
+"largeFiles.age.months3" = "上次使用超过 3 个月";
+"largeFiles.age.months6" = "上次使用超过 6 个月";
+"largeFiles.age.year1" = "上次使用超过 1 年";
+"largeFiles.age.a11y" = "上次使用过滤";
+"largeOldFiles.sort.largest" = "从大到小";
+"largeOldFiles.sort.smallest" = "从小到大";
+"largeOldFiles.sort.newest" = "最新优先";
+"largeOldFiles.sort.oldest" = "最旧优先";
+"largeOldFiles.sort.name" = "名称（A 到 Z）";
+"largeOldFiles.lastUsed" = "上次使用：%@";
+"largeOldFiles.action.quickLook" = "快速查看";
+"largeOldFiles.action.reveal" = "在访达中显示";
+"largeOldFiles.action.copyPath" = "拷贝路径";
+"largeOldFiles.action.copied" = "路径已拷贝。";
+"largeOldFiles.action.changed" = "此文件在扫描后已被移动或更改，因此无法再选择。重新扫描以查看当前状态。";
+"largeOldFiles.action.rescan" = "此结果已过期。重新扫描以预览或定位文件。";
+"largeOldFiles.action.unsupported" = "无法预览此文件。";
+"largeOldFiles.action.failed" = "无法完成此操作。";
+"largeOldFiles.badge.hardLink" = "硬链接";
+"largeOldFiles.badge.hardLink.detail" = "另一个名称保留着相同的数据，因此将此文件移到废纸篓不会释放空间。";
+"largeOldFiles.badge.changed" = "扫描后已更改";
+"largeOldFiles.findDuplicates" = "查找重复项";
+"largeOldFiles.findDuplicates.help" = "用重复文件工具在此文件夹中查找完全相同的副本。";
+"largeOldFiles.selected.hidden" = "当前过滤隐藏了 %ld 个";
+"largeOldFiles.skipped.title" = "未列出";
+"largeOldFiles.skipped.modelStore" = "模型存储。有些模型由多个必须放在一起的文件组成，或与其他模型共用文件，请在下载它们的应用中移除模型。";
+"largeOldFiles.skipped.cloudCount" = "%llu 个仅在云端的文件";
+"largeOldFiles.skipped.cloud" = "它们不占用此 Mac 的空间，移到废纸篓会从所有设备上移除。";
+"largeOldFiles.a11y.scanFor" = "扫描%@";
+"largeOldFiles.a11y.minSize" = "最小文件大小：%@";
+"largeOldFiles.a11y.minAge" = "最小文件年龄：%@";
+"largeOldFiles.a11y.rescan" = "重新扫描";
+"largeOldFiles.a11y.deleteSelected" = "检查移到废纸篓的%1$d个选定文件，%2$@";
+
+/* Shredder screen */
+"shredder.title" = "粉碎机";
+"shredder.subtitle" = "永久删除文件，并可选择覆盖写入";
+"shredder.confirm.title" = "永久销毁 %d 个文件？";
+"shredder.confirm.shred" = "粉碎 %d 个文件";
+"shredder.dropzone.title" = "将文件拖到此处以粉碎";
+"shredder.dropzone.or" = "或";
+"shredder.dropzone.browse" = "浏览文件…";
+"shredder.dropzone.more" = "拖放更多文件以添加";
+"shredder.dropzone.a11y" = "文件拖放区";
+"shredder.apfs.title" = "APFS/SSD 限制";
+"shredder.apfs.desc" = "在 APFS 和 SSD 上，写时复制与磨损均衡意味着无法保证覆盖每个物理副本。FileVault 可降低暴露风险，但不保证物理擦除。";
+"shredder.deletionMode" = "删除方式";
+"shredder.info.permanent.title" = "默认永久删除";
+"shredder.info.permanent.description" = "删除文件而不移入废纸篓";
+"shredder.info.overwrite.title" = "可选覆盖写入";
+"shredder.info.overwrite.description" = "选择安全删除时，在删除前写入数据模式";
+"shredder.info.limit.title" = "APFS/SSD 限制";
+"shredder.info.limit.description" = "在现代存储设备上，覆盖写入无法保证擦除每个物理副本";
+"shredder.confirm.permanent.message" = "永久删除 %1$d 个文件（%2$@）且不移入废纸篓？此操作无法撤销。";
+"shredder.confirm.secure.message" = "覆盖 %1$d 个文件（%2$@）%3$d 遍后永久删除？在 APFS 和 SSD 上，部分物理副本可能不会被擦除。此操作无法撤销。";
+"shredder.securityLevel" = "安全等级";
+"shredder.passes" = "%d 遍";
+"shredder.level.a11y" = "%@安全";
+"shredder.summary.files" = "文件";
+"shredder.summary.totalSize" = "总大小";
+"shredder.summary.passes" = "遍数";
+"shredder.summary.security" = "安全";
+"shredder.filesQueued" = "%d 个文件排队中";
+"shredder.removeAll" = "全部移除";
+"shredder.row.remove.a11y" = "从粉碎队列中移除%@";
+"shredder.clearAll" = "全部清除";
+"shredder.a11y.shred" = "粉碎%1$d个文件，%2$@";
+"shredder.shredding.title" = "粉碎文件中…";
+"shredder.filesSize" = "%1$d 个文件 · %2$@";
+"shredder.shredding.detail" = "用 %2$@ 安全等级的 %1$d 遍覆盖";
+"shredder.shredding.warning" = "粉碎期间不要关闭应用";
+"shredder.cancelShredding" = "取消粉碎";
+"shredder.completed.title" = "粉碎完成";
+"shredder.completed.titleErrors" = "粉碎完成，但有错误";
+"shredder.completed.destroyed" = "%d 个文件已永久销毁";
+"shredder.result.filesShredded" = "已粉碎文件";
+"shredder.result.securityLevel" = "安全等级";
+"shredder.result.securityValue" = "%1$@（%2$d遍）";
+"shredder.errors.count" = "%d 个错误";
+"shredder.shredMore" = "粉碎更多文件";
+"shredder.failed" = "粉碎失败";
+"shredder.securityLevel.quick" = "快速";
+"shredder.securityLevel.standard" = "标准";
+"shredder.securityLevel.military" = "7 遍";
+"shredder.securityLevel.paranoid" = "35 遍";
+"shredder.securityDesc.quick" = "1 遍——快速、基本覆盖";
+"shredder.securityDesc.standard" = "3 遍——随机 + 零 + 一（推荐）";
+"shredder.securityDesc.military" = "7 遍——重复覆盖写入模式";
+"shredder.securityDesc.paranoid" = "35 遍——传统 Gutmann 遍数";
+
+/* Space Lens screen */
+"spaceLens.title" = "Space Lens";
+"spaceLens.subtitle" = "可视化磁盘使用并找出占用空间的内容";
+"spaceLens.analyze" = "分析个人目录";
+"spaceLens.analyzing.title" = "分析磁盘使用中…";
+"spaceLens.analyzing.detail" = "大型目录可能需要较长时间";
+"spaceLens.view" = "查看";
+"spaceLens.search.placeholder" = "搜索文件和文件夹…";
+"spaceLens.back" = "返回";
+"spaceLens.open" = "打开";
+"spaceLens.moveToTrash" = "移到废纸篓";
+"spaceLens.confirm.title" = "删除“%@”？";
+"spaceLens.confirm.message" = "这将把“%1$@”(%2$@) 移到废纸篓。";
+"spaceLens.empty.title" = "未找到项目";
+"spaceLens.empty.search" = "尝试调整搜索";
+"spaceLens.failed" = "无法读取此文件夹";
+"storage.failed.title" = "扫描未能完成";
+"storage.failed.detail" = "未做任何更改。请重试，或选择更小的文件夹。";
+"spaceLens.viewMode.treemap" = "树形图";
+"spaceLens.viewMode.list" = "列表";
+"spaceLens.row.a11yHint" = "双击打开，使用上下文菜单获取更多选项";
+
+/* Maintenance Confirm (extended) */
+"maintenance.confirm.message" = "这将执行%lld个维护任务。";
+"maintenance.confirm.message.singular" = "这将执行“%@”。";
+"maintenance.admin.note" = " %lld个任务需要管理员权限。";
+"maintenance.admin.note.singular" = " %lld个任务需要管理员权限。";
+"maintenance.admin.suffix" = " 此操作需要管理员权限。";
+
+/* Uninstaller Confirm */
+"uninstaller.confirm.title" = "卸载“%@”？";
+
+/* Cloud Cleanup */
+"cloud.confirm.title" = "释放 %lld 个文件？";
+"cloud.confirm.title.singular" = "释放 %lld 个文件？";
+"cloud.confirm.message" = "这将从本地存储中移除 %lld 个 iCloud 文件。这些文件将安全保留在 iCloud 中，可以随时重新下载。";
+"cloud.confirm.message.singular" = "这将从本地存储中移除 %lld 个 iCloud 文件。此文件将安全保留在 iCloud 中，可以随时重新下载。";
+"cloud.selected" = "%lld 个文件 · %@";
+"cloud.selected.singular" = "%lld 个文件 · %@";
+"cloud.result" = "%lld 个文件已移除，%@ 已释放";
+"cloud.result.singular" = "%lld 个文件已移除，%@ 已释放";
+"cloud.errors" = "%lld 个错误";
+"cloud.errors.singular" = "%lld 个错误";
+"cloud.title" = "云端清理";
+"cloud.subtitle" = "扫描云存储以查找占用本地磁盘空间的大文件和旧文件";
+"cloud.scan" = "扫描云存储";
+"cloud.evictionSupported" = "支持移除";
+"cloud.scanOnly" = "仅扫描";
+"cloud.scanning.title" = "扫描云存储中…";
+"cloud.scanning.detail" = "检测提供商并分析文件";
+"cloud.scanning.hint" = "这可能需要一些时间，具体取决于云文件的数量";
+"cloud.freeUpSpace" = "释放空间";
+"cloud.evictionInfo.title" = "iCloud 移除";
+"cloud.evictionInfo.desc" = "移除仅删除本地副本。文件保留在 iCloud 中，可以重新下载。非 iCloud 提供商仅限扫描。";
+"cloud.badge.eviction" = "移除";
+"cloud.badge.scanOnly" = "仅扫描";
+"cloud.provider.empty" = "未为此提供商找到大文件或旧文件";
+"cloud.tab" = "%1$@（%2$lld 个）";
+"cloud.tab.large" = "大文件";
+"cloud.tab.old" = "旧文件";
+"cloud.noProviders.title" = "未检测到云提供商";
+"cloud.noProviders.message" = "安装 iCloud Drive、Google Drive、OneDrive 或 Dropbox 以使用云端清理";
+"cloud.evicting.title" = "移除 iCloud 文件中…";
+"cloud.evicting.detail" = "释放本地磁盘空间，同时保留云中的文件";
+"cloud.evicting.hint" = "文件可从iCloud重新下载";
+"cloud.completed.title" = "移除完成";
+"cloud.completed.titleErrors" = "移除完成，但有错误";
+"cloud.result.filesEvicted" = "已移除文件";
+"cloud.result.spaceFreed" = "释放的空间";
+"cloud.result.cloudStatus" = "云端状态";
+"cloud.result.remainValue" = "文件保留在 iCloud 中";
+"cloud.failed" = "云扫描失败";
+
+/* Menu Bar Devices */
+"menubar.devices" = "%lld 个设备";
+"menubar.devices.singular" = "%lld 个设备";
+
+/* Applications — All Apps tab */
+"applications.tab.allApps" = "所有应用";
+"applications.tab.updates" = "更新";
+"applications.tab.uninstall" = "卸载";
+"applications.tab.extensions" = "扩展";
+"applications.workspace.tab.inventory" = "应用清单";
+"applications.workspace.subtitle" = "查看已安装应用、占用空间、相关文件和更新来源。";
+"applications.workspace.capability.title" = "移除操作由你掌控";
+"applications.workspace.capability.detail" = "Emerald Core 会检查应用及其找到的相关文件。移除应用时会打开访达，且不会把这一转交算作清理完成。";
+"applications.workspace.capability.status" = "转到访达";
+"applications.workspace.badge.manual" = "手动";
+"applications.workspace.badge.manual.a11y" = "需要在访达中移除";
+"applications.workspace.action.reveal" = "在访达中显示";
+"applications.workspace.selection.finderHint" = "选择仅用于检查更新；请在访达中逐个移除应用。";
+"applications.workspace.updates.title" = "转到官方更新";
+"applications.workspace.updates.detail" = "Emerald Core 不会自行安装更新。请在 App Store 或应用自带的更新程序中继续。";
+"applications.workspace.updates.count" = "%lld 个可用";
+"applications.workspace.updates.empty.title" = "未发现应用内更新转交项";
+"applications.workspace.updates.empty.detail" = "App Store 更新由 Apple 检查。请使用上方的“打开 App Store”检查商店管理的应用。";
+"applications.workspace.updates.version" = "%1$@ → %2$@";
+"applications.workspace.updates.open" = "打开 App Store";
+"applications.feedback.finderRemovalRequired" = "Emerald Core 无法直接移除应用。请在访达中显示应用，然后自行将其移到废纸篓。";
+"applications.overview.totalApps" = "应用";
+"applications.overview.diskUsage" = "磁盘使用";
+"applications.overview.updates" = "应用内更新";
+"applications.overview.lastCheck" = "最后检查";
+"applications.overview.lastCheck.never" = "从不";
+"applications.context.showDetails" = "显示详细信息…";
+"applications.context.copyBundleId" = "复制 Bundle ID";
+"applications.context.revealInFinder" = "在 Finder 中显示";
+"applications.a11y.openDetails" = "打开%@的详细信息";
+"applications.a11y.openDetails.action" = "打开详细信息";
+"applications.confirm.uninstall.title" = "卸载%@？";
+"applications.confirm.uninstall.message" = "%@（%@）及所选残留文件将被永久删除。此操作无法撤销。";
+"applications.confirm.uninstall.messageFallback" = "%@将被移除（%@大约）。正在解析完整大小和剩余数量…";
+"applications.confirm.uninstall.messagePreview" = "%@ 将被移除。%@ 将在 %lld 个残留文件中释放。";
+"applications.confirm.uninstall.warningsHeader" = "警告：";
+"applications.confirm.uninstall.trash" = "项目将被永久删除。确认后无法恢复。";
+"applications.confirm.uninstall.permanent" = "项目将被永久移除。确认后无法恢复。";
+
+/* Settings — Uninstall section */
+"settings.uninstall.section" = "卸载";
+"settings.tab.general" = "通用";
+"settings.tab.permissions" = "权限";
+"settings.tab.schedule" = "日程";
+"settings.tab.about" = "关于";
+"settings.section.appearance" = "外观";
+"settings.section.general" = "通用";
+"settings.section.schedule" = "日程";
+"settings.theme" = "主题";
+"settings.general.launchAtLogin" = "登录时启动";
+"settings.general.showMenuBar" = "显示菜单栏图标";
+"settings.general.globalShortcut" = "全局快捷键";
+"settings.general.globalShortcut.a11y" = "全局快捷键：Control Option Command E 切换菜单栏弹窗";
+"settings.permissions.grant" = "授予访问权限";
+"settings.permissions.refresh" = "刷新权限";
+"settings.about.description" = "提供设备端清理审核、所选文件夹恶意软件扫描、存储分析、重复文件和只读性能信息。";
+"settings.about.engine" = "引擎";
+"settings.about.architecture" = "架构";
+"settings.schedule.enable" = "启用自动清理";
+"settings.schedule.title" = "定时清理";
+"settings.schedule.description" = "使用 macOS launchd 按计划自动清理系统垃圾文件。";
+"settings.schedule.frequency" = "频率";
+"settings.schedule.dayOfWeek" = "星期几";
+"settings.schedule.dayOfMonth" = "每月的哪一天";
+"settings.schedule.runAt" = "运行时间";
+"settings.schedule.hour" = "小时";
+"settings.schedule.minute" = "分钟";
+"settings.schedule.wake" = "在定时运行时唤醒 Mac";
+"settings.schedule.wakeHint" = "如果 Mac 在定时时间处于睡眠状态，launchd 会唤醒它以进行清理。在便携式设备上会消耗额外电量。";
+"settings.schedule.apply" = "应用计划";
+"settings.schedule.errorTitle" = "计划错误";
+"settings.uninstall.useTrash" = "永久卸载";
+"settings.uninstall.useTrash.descriptionOn" = "确认后，已移除的应用及所选残留文件将被永久删除。";
+"settings.uninstall.useTrash.descriptionOff" = "已删除的应用程序及其残留文件将被永久删除。无法恢复。";
+
+/* Applications: uninstall confirmation and feedback */
+"applications.confirm.uninstall.action" = "卸载并删除残留文件";
+"applications.confirm.cancel" = "取消";
+"applications.feedback.updated" = "%@ 已成功更新";
+"applications.feedback.updateFailed" = "更新 %@ 失败：%@";
+"applications.feedback.uninstalled" = "%@ 已删除 — 释放 %@";
+"applications.feedback.uninstallFailed" = "卸载 %@ 失败：%@";
+"applications.feedback.listFailed" = "列出已安装的应用程序失败：%@";
+"applications.toolbar.select" = "选择";
+"applications.toolbar.done" = "完成";
+"applications.filter.all" = "全部";
+"applications.filter.unused" = "未使用";
+"applications.filter.unused.help" = "过去 180 天内未打开的应用。新安装的应用不计入。";
+"applications.context.select" = "选择";
+"applications.context.deselect" = "取消选择";
+"applications.a11y.enterSelection" = "进入选择模式";
+"applications.a11y.exitSelection" = "退出选择模式";
+"applications.a11y.select" = "选择 %@";
+"applications.a11y.deselect" = "取消选择 %@";
+"applications.a11y.bulkUpdateHint" = "更新所有选定的待更新应用程序";
+"applications.a11y.bulkUninstallHint" = "卸载所有选定的应用程序并删除其残留文件";
+"applications.bulk.selectedCount" = "已选择 %lld 个 · %@";
+"applications.bulk.selectAll" = "全选";
+"applications.bulk.clear" = "清除";
+"applications.bulk.updateSelected" = "更新 %lld 个";
+"applications.bulk.uninstallSelected" = "卸载 %lld 个";
+"applications.bulk.uninstall.title" = "卸载 %lld 个应用程序？";
+"applications.bulk.uninstall.message" = "%lld 个应用程序（共 %@ 大小）及所选残留文件将被永久删除。此操作无法撤销。";
+"applications.bulk.uninstall.messageFallback" = "%lld 个应用程序将被删除（约 %@）。正在解析完整大小和残留文件数量…";
+"applications.bulk.uninstall.messagePreview" = "%lld 个应用程序和 %lld 个残留文件将被删除。将释放 %@。";
+"applications.bulk.uninstall.warnings" = "检测到 %lld 个警告（例如当前正在运行的应用）。";
+"applications.bulk.uninstall.action" = "卸载所有选定项";
+"applications.bulk.updateSuccess" = "%lld 个应用程序已成功更新";
+"applications.bulk.updatePartial" = "%lld 个已更新，%lld 个失败（例如 %@）";
+"applications.bulk.uninstallSuccess" = "%lld 个应用程序已删除 — 释放 %@";
+"applications.bulk.uninstallPartial" = "%lld 个已删除，%lld 个失败——释放 %@";
+"applications.bulk.uninstallFailed" = "批量卸载失败：%@";
+
+/* App Detail Sheet */
+"appDetail.a11y.title" = "%@ 的详情";
+"appDetail.a11y.close" = "关闭详情";
+"appDetail.a11y.copyField" = "复制 %@";
+"appDetail.a11y.openHint" = "启动应用程序";
+"appDetail.a11y.revealHint" = "在 Finder 中显示应用程序包";
+"appDetail.a11y.updateHint" = "安装可用的更新";
+"appDetail.a11y.uninstallHint" = "卸载应用程序及其残留文件";
+"appDetail.section.details" = "详情";
+"appDetail.section.actions" = "操作";
+"appDetail.field.bundleId" = "Bundle ID";
+"appDetail.field.location" = "位置";
+"appDetail.field.version" = "版本";
+"appDetail.field.size" = "大小";
+"appDetail.field.installed" = "已安装";
+"appDetail.field.source" = "来源";
+"appDetail.installed.unknown" = "未知";
+"appDetail.source.appStore" = "App Store";
+"appDetail.source.direct" = "直接下载";
+"appDetail.badge.appStore" = "App Store";
+"appDetail.badge.updateAvailable" = "更新";
+"appDetail.update.title" = "有可用的更新";
+"appDetail.update.versions" = "%@ → %@（通过 %@）";
+"appDetail.update.source.brew" = "Homebrew Cask";
+"appDetail.update.source.mas" = "Mac App Store";
+"appDetail.update.source.sparkle" = "Sparkle";
+"appDetail.action.open" = "打开";
+"appDetail.action.reveal" = "在 Finder 中显示";
+"appDetail.action.update" = "更新";
+"appDetail.action.updating" = "正在更新…";
+"appDetail.action.uninstall" = "卸载";
+"appDetail.action.uninstalling" = "正在卸载…";
+"appDetail.action.reset" = "重置";
+"appDetail.action.copy" = "复制";
+"appDetail.action.done" = "完成";
+"appDetail.feedback.copied" = "已复制到剪贴板";
+"appDetail.feedback.copyFailed" = "无法复制到剪贴板";
+"appDetail.error.appMissing" = "%@ 不再位于其之前的位置";
+"appDetail.a11y.resetHint" = "将应用重置为首次启动状态，保留应用程序本身";
+
+/* App Reset */
+"appReset.title" = "重置应用";
+"appReset.subtitle" = "将 %@ 恢复为首次启动状态";
+"appReset.status.scanning" = "正在扫描可重置的状态…";
+"appReset.status.resetting" = "正在永久移除选定的状态…";
+"appReset.selected" = "已选择 %1$d / %2$d 项";
+"appReset.selectAll" = "全选";
+"appReset.deselectAll" = "全部取消选择";
+"appReset.trashNote" = "所选状态将被永久删除，无法从废纸篓恢复。应用程序本身会被保留。";
+"appReset.badge.optIn" = "选择加入";
+"appReset.empty.title" = "没有可重置的内容";
+"appReset.empty.message" = "此应用没有可清除的缓存、偏好设置或支持文件。";
+"appReset.category.caches" = "缓存";
+"appReset.category.caches.desc" = "临时缓存和网络存储 — 下次启动时重新生成。";
+"appReset.category.saved_state" = "已保存的状态";
+"appReset.category.saved_state.desc" = "已保存的窗口和最近文件列表。";
+"appReset.category.logs" = "日志";
+"appReset.category.logs.desc" = "诊断日志文件。";
+"appReset.category.preferences" = "偏好设置";
+"appReset.category.preferences.desc" = "设置和登录 — 将应用重置为默认状态。";
+"appReset.category.user_data" = "用户数据";
+"appReset.category.user_data.desc" = "容器和应用支持 — 可能包含您的文档。";
+"appReset.action.reset" = "重置";
+"appReset.action.done" = "关闭";
+"appReset.tryAgain" = "重试";
+"appReset.confirm.title" = "重置此应用？";
+"appReset.confirm.reset" = "永久删除";
+"appReset.confirm.message" = "%2$@ 的 %1$d 项状态（%3$@）将被永久删除。此操作无法撤销。";
+"appReset.confirm.sensitive" = "您的选择包括偏好设置或用户数据；设置和文档可能会被永久删除，且无法从废纸篓恢复。";
+"appReset.completed.title" = "重置完成";
+"appReset.completed.message" = "%1$d 项已永久删除，已回收 %2$@。";
+"appReset.a11y.title" = "重置 %@";
+"appReset.a11y.close" = "关闭";
+
+/* Time Formatting */
+"time.years" = "%lld 年";
+"time.years.singular" = "1 年";
+"time.months" = "%lld 个月";
+"time.months.singular" = "1 个月";
+"time.weeks" = "%lld 周";
+"time.weeks.singular" = "1 周";
+"time.days" = "%lld 天";
+"time.days.singular" = "1 天";
+
+// MARK: Tips screen
+"tips.title" = "提示";
+"tips.loading" = "正在分析您的系统…";
+"tips.empty.title" = "全部正常";
+"tips.empty.body" = "现在没有优化建议 — 您的 Mac 看起来很健康。";
+"tips.error.title" = "无法生成提示";
+"tips.error.retry" = "重试";
+"tips.section.health" = "系统健康";
+"tips.health.subtitle" = "基于内存、磁盘、启动和维护状态的总体评分。";
+"tips.count" = "%d 个建议";
+"tips.score.denominator" = "/ 100";
+"tips.action.copy" = "复制";
+"tips.action.copied" = "已复制";
+"tips.priority.critical" = "严重";
+"tips.priority.high" = "高";
+"tips.priority.medium" = "中";
+"tips.priority.low" = "低";
+"tips.category.memory" = "内存";
+"tips.category.diskSpace" = "磁盘空间";
+"tips.category.cleanup" = "清理";
+"tips.category.startup" = "启动";
+"tips.category.maintenance" = "维护";
+"tips.category.security" = "安全";
+"tips.category.battery" = "电池";
+"tips.category.network" = "网络";
+"tips.category.applications" = "应用";
+
+// MARK: Network Monitor screen
+"network.title" = "网络监测";
+"network.subtitle" = "实时跟踪上传和下载活动，并查看正在使用网络连接的 App。";
+"network.loading" = "正在读取网络活动…";
+"network.throughput.download" = "下载";
+"network.throughput.upload" = "上传";
+"network.section.throughput" = "吞吐量";
+"network.chart.collecting" = "正在收集样本…";
+"network.section.topProcesses" = "排名靠前的进程";
+"network.topProcesses.empty" = "未检测到网络活动。";
+"network.row.pidLabel" = "PID";
+
+/* Result export */
+"export.button" = "导出";
+"export.error.title" = "导出失败";
+
+// MARK: Battery Health screen
+"battery.title" = "电池健康状况";
+"battery.loading" = "正在读取电池信息…";
+"battery.unavailable.title" = "未检测到电池";
+"battery.unavailable.body" = "此 Mac 似乎没有内置电池。台式机 Mac 不报告循环计数或容量数据。";
+"battery.error.title" = "无法读取电池信息";
+"battery.error.retry" = "重试";
+"battery.section.health" = "电池健康状况";
+"battery.section.cycles" = "循环寿命";
+"battery.section.details" = "详情";
+"battery.health.subtitle" = "设计容量的";
+"battery.cycles.outOf" = "预期 %@ 的";
+"battery.cycles.remaining" = "剩余 %d 个循环";
+"battery.cycles.exceeded" = "超出预期循环计数 — 建议更换电池";
+"battery.status.charging" = "正在充电 — %d%%";
+"battery.status.discharging" = "使用电池 — %d%%";
+"battery.source.ac" = "已插入（交流电源）";
+"battery.source.battery" = "使用电池运行";
+"battery.detail.designCapacity" = "设计容量";
+"battery.detail.currentCapacity" = "当前最大容量";
+"battery.detail.temperature" = "温度";
+"battery.detail.condition" = "macOS 状态";
+"battery.rating.excellent" = "优秀";
+"battery.rating.good" = "良好";
+"battery.rating.fair" = "一般";
+"battery.rating.poor" = "较差";
+"battery.rating.serviceRecommended" = "建议更换";
+
+// MARK: Protection group (i18n)
+"common.dismiss" = "关闭";
+"common.preparing" = "正在准备…";
+"common.expandDetails" = "展开详情";
+"common.collapseDetails" = "折叠详情";
+"common.select" = "选择";
+"common.deselect" = "取消选择";
+"common.selectItem" = "选择 %@";
+"common.deselectItem" = "取消选择 %@";
+"common.copyPaths" = "复制路径";
+"common.pathCopied" = "路径已复制到剪贴板";
+"common.pathCopyFailed" = "无法复制路径到剪贴板";
+"realtime.title" = "实时保护";
+"realtime.subtitle.active" = "实时监测您的 Mac 以防威胁";
+"realtime.subtitle.inactive" = "启用以监视高风险目录中的恶意软件";
+"realtime.status.title" = "保护状态";
+"realtime.status.active" = "活跃 — 正在监测文件系统事件";
+"realtime.status.inactive" = "非活跃 — 没有文件被监测";
+"realtime.stats.title" = "统计信息";
+"realtime.stat.scanned" = "已扫描";
+"realtime.stat.threats" = "威胁";
+"realtime.stat.quarantined" = "已隔离";
+"realtime.stat.uptime" = "运行时间";
+"realtime.mini.eventsReceived" = "收到的事件";
+"realtime.mini.debounced" = "去抖动";
+"realtime.mini.rateLimited" = "速率限制";
+"realtime.mini.errors" = "错误";
+"realtime.watched.title" = "监测的目录";
+"realtime.eventLog.title" = "事件日志";
+"realtime.filter.label" = "筛选";
+"realtime.eventLog.clear" = "清除事件日志";
+"realtime.eventLog.empty" = "还没有事件";
+"realtime.eventLog.showing" = "显示前 100 个（共 %d 个事件）";
+"realtime.badge.threat" = "威胁";
+"realtime.badge.quarantined" = "已隔离";
+"realtime.badge.clean" = "清洁";
+"realtime.badge.error" = "错误";
+"realtime.badge.throttled" = "受限";
+"realtime.badge.started" = "开始";
+"realtime.badge.stopped" = "停止";
+"realtime.filter.all" = "全部";
+"realtime.filter.threats" = "威胁";
+"realtime.filter.errors" = "错误";
+"realtime.error.startFailed" = "启动失败：%@";
+"malware.title" = "恶意软件移除";
+"malware.scanButton" = "扫描威胁";
+"malware.progress.initializing" = "正在初始化扫描…";
+"malware.progress.removing" = "正在删除 %@…";
+"malware.progress.removing.title" = "正在删除威胁…";
+"malware.empty.title" = "未发现威胁";
+"malware.empty.detail" = "未发现威胁。扫描了 %1$d 个文件，耗时 %2$@";
+"malware.stat.threats" = "威胁";
+"malware.stat.filesScanned" = "已扫描文件";
+"malware.stat.duration" = "耗时";
+"malware.stat.removed" = "已隔离";
+"malware.stat.failed" = "失败";
+"malware.selectedCount" = "已选择 %1$d/%2$d";
+"malware.action.quarantineCount" = "隔离 %d 个";
+"malware.result.removed" = "选定威胁已隔离";
+"malware.result.partial" = "隔离部分完成";
+"malware.error.unexpected" = "发生意外错误";
+"malware.action.quarantine" = "隔离";
+"malware.confirm.quarantine.title" = "隔离 %d 个威胁？";
+"malware.confirm.quarantine.title.singular" = "隔离 %d 个威胁？";
+"malware.confirm.single.quarantine" = "“%@”将移至 Emerald 受保护的隔离存储空间。稍后可在“保护”的隔离列表中恢复。";
+"malware.confirm.single.path" = "%1$@\n  路径：%2$@";
+"malware.confirm.multi.quarantine" = "威胁将移至 Emerald 受保护的隔离存储空间。稍后可在“保护”的隔离列表中恢复。";
+"protection.fileDetails.unavailable" = "文件详细信息不可用";
+"malware.summary.removed" = "已隔离：%d";
+"malware.summary.failed" = "%d 个失败项";
+"privacy.title" = "隐私";
+"privacy.action.quitAndClean" = "退出并清理";
+"privacy.action.skipRunning" = "跳过正在运行的";
+"privacy.subtitle.idle" = "扫描您的浏览器以获取历史记录、cookie、缓存和其他隐私敏感数据";
+"privacy.status.scanning" = "正在检查已安装浏览器中的隐私数据…";
+"privacy.status.empty" = "未找到具有隐私数据的浏览器";
+"privacy.status.loaded" = "找到 %d 个浏览器 — 选择要清理的浏览器";
+"privacy.status.loaded.singular" = "找到 %d 个浏览器 — 选择要清理的浏览器";
+"privacy.status.selected" = "已选择 %1$d 个 — %2$@ 待清理";
+"privacy.status.cleaning" = "正在清理浏览器数据…";
+"privacy.status.cleaned" = "已清理 %1$d 个浏览器 — 释放 %2$@";
+"privacy.status.cleaned.singular" = "已清理 %1$d 个浏览器 — 释放 %2$@";
+"privacy.status.cleanedPartial" = "%1$d 个已清理，%2$d 个失败 — 释放 %3$@";
+"privacy.scanButton" = "扫描浏览器";
+"privacy.info.title" = "清理的内容";
+"privacy.info.history" = "浏览历史和会话数据";
+"privacy.info.cookies" = "Cookie 和本地存储";
+"privacy.info.cache" = "浏览器缓存和代码缓存";
+"privacy.info.profiles" = "多配置文件支持（Chrome、Edge、Brave、Arc、Opera）";
+"privacy.scanning.message" = "正在扫描浏览器…";
+"privacy.empty.title" = "未找到浏览器数据";
+"privacy.empty.message" = "未检测到具有隐私敏感数据的已安装浏览器。";
+"privacy.stat.browsers" = "浏览器";
+"privacy.stat.totalData" = "总数据";
+"privacy.stat.dataPaths" = "数据路径";
+"privacy.stat.cleaned" = "已清理";
+"privacy.stat.freed" = "已释放";
+"privacy.stat.failed" = "失败";
+"privacy.selectedCount" = "已选择 %1$d / %2$d（%3$@）";
+"privacy.result.cleaned" = "隐私数据已清理";
+"privacy.result.partial" = "清理部分完成";
+"privacy.pathCount" = "%d 个路径";
+"privacy.pathCount.singular" = "%d 个路径";
+"privacy.confirm.quitOne" = "退出 %@ 并清理？";
+"privacy.confirm.quitMany" = "退出 %d 个正在运行的浏览器并清理？";
+"privacy.confirm.running.singular" = "%@ 正在运行。Emerald 可以正常关闭它并继续。未保存的标签页和表单可能会丢失——选择 \"跳过正在运行的\" 仅清理已关闭的浏览器。";
+"privacy.confirm.running.plural" = "%@ 正在运行。Emerald 可以正常关闭它们并继续。未保存的标签页和表单可能会丢失——选择 \"跳过正在运行的\" 仅清理已关闭的浏览器。";
+"privacy.progress.cleaning" = "正在清理 %@…";
+"privacy.summary.cleaned" = "已清理 %d 个浏览器";
+"privacy.summary.freed" = "释放 %@";
+"privacy.summary.failed" = "%d 个失败";
+"browserRow.a11y" = "%1$@、%2$@、%3$d 个数据路径";
+"browserRow.pathCount" = "%d 个路径";
+"browserRow.pathCount.singular" = "%d 个路径";
+"browserRow.cleanData.a11y" = "清理 %@ 数据";
+"browserRow.clean" = "清理 %@";
+"browserRow.feedback.copied" = "已复制 %d 个路径到剪贴板";
+"browserRow.feedback.copied.singular" = "已复制 %d 个路径到剪贴板";
+"browserRow.feedback.copyFailed" = "无法复制路径到剪贴板";
+"browserRow.pathMissing" = "路径不再存在于 %@";
+"threatRow.a11yHint.selected" = "已选择删除。双击取消选择。";
+"threatRow.a11yHint.unselected" = "双击选择删除。";
+"threatRow.quarantine.a11y" = "隔离 %@";
+"threatRow.quarantine.help" = "隔离此威胁";
+"threatRow.detail.fullPath" = "完整路径";
+"threatRow.detail.description" = "描述";
+"threatRow.detail.category" = "类别";
+"threatRow.detail.severity" = "严重程度";
+"threatRow.a11y.severity" = "%@ 严重程度";
+"threatRow.a11y.at" = "在 %@";
+"threatRow.fileMissing" = "文件不再存在于 %@";
+
+// MARK: Monitor (i18n)
+"network.row.a11y" = "%1$@、下载 %2$@、上传 %3$@";
+
+// MARK: License + Onboarding + Permission (i18n)
+"common.continue" = "继续";
+"onboarding.step.progress" = "第 %1$d 步，共 %2$d 步";
+"onboarding.step.privacy" = "隐私";
+"onboarding.step.home" = "个人文件夹";
+"onboarding.home.title" = "允许一次个人文件夹";
+"onboarding.home.detail" = "之后每个工具都会从常用位置开始，不再询问。";
+"onboarding.home.button" = "允许个人文件夹…";
+"onboarding.home.skip" = "以后再说";
+"onboarding.home.macOSAsks" = "macOS 会就几个文件夹再询问一次。请点按“允许”。";
+"onboarding.home.granted" = "已允许个人文件夹。";
+"macPrivacy.blocked" = "macOS 阻止了 Emerald Core 访问您的%@文件夹，因此不会检查它。您可以在“系统设置”中允许。";
+"macPrivacy.openSettings" = "打开系统设置";
+"macPrivacy.folder.desktop" = "桌面";
+"macPrivacy.folder.documents" = "文稿";
+"macPrivacy.folder.downloads" = "下载";
+"settings.home.title" = "个人文件夹";
+"settings.home.remove" = "移除…";
+"settings.home.remove.title" = "要移除对个人文件夹的访问吗？";
+"settings.home.remove.message" = "所有工具都会受到影响。";
+"settings.home.remove.confirm" = "移除";
+"onboarding.welcome.title" = "欢迎使用 Emerald Core";
+"onboarding.welcome.subtitle" = "在一个专注的Mac工具中查看清理、恶意软件、存储、重复文件和性能信息。";
+"onboarding.getStarted" = "开始使用";
+"onboarding.feature.clean.title" = "确认后清理";
+"onboarding.feature.clean.desc" = "在任何项目移到废纸篓之前自行选择。";
+"onboarding.feature.protect.title" = "按需扫描";
+"onboarding.feature.protect.desc" = "仅扫描您选择的文件夹以查找已知威胁。";
+"onboarding.feature.insight.title" = "了解您的Mac";
+"onboarding.feature.insight.desc" = "无需夸大的维护操作，查看存储和只读资源信息。";
+"onboarding.privacy.title" = "您的Mac由您掌控";
+"onboarding.privacy.subtitle" = "Emerald Core无需请求广泛访问权限即可开始使用。";
+"onboarding.privacy.local.title" = "处理仅在这台Mac上进行";
+"onboarding.privacy.local.detail" = "所选文件的元数据、扫描结果和系统指标不会上传。";
+"onboarding.privacy.folder.title" = "仅在需要时选择文件夹";
+"onboarding.privacy.folder.detail" = "启动存储、重复文件或恶意软件扫描时，系统才会打开标准文件夹选择器。";
+"onboarding.privacy.review.title" = "审核每项文件操作";
+"onboarding.privacy.review.detail" = "不会自动删除。确认后，仅将符合条件的项目移到废纸篓或隔离区。";
+"onboarding.ready.title" = "准备好后即可开始";
+"onboarding.ready.subtitle" = "从概览开始。每个工具只在需要时才请求文件夹。";
+"onboarding.ready.noPermission" = "完成设置不需要文件夹访问权限。您可以随时在设置中查看或撤销已保存的访问。";
+"onboarding.back" = "返回";
+"onboarding.continue" = "继续";
+"onboarding.ready.button" = "开始使用";
+"onboarding.perm.granted" = "已授予";
+"onboarding.perm.skipped" = "已跳过";
+"onboarding.perm.a11y" = "%1$@: %2$@";
+"onboarding.perm.granted.a11y" = "已授予";
+"onboarding.perm.skipped.a11y" = "已跳过";
+"permission.status.granted" = "已授予权限";
+"permission.status.required" = "需要权限";
+"permission.status.a11y" = "%1$@: %2$@";
+"permission.status.granted.a11y" = "已授予";
+"permission.status.required.a11y" = "需要";
+"permission.capabilities.a11y" = "功能：%@";
+"permission.skipForNow" = "暂时跳过";
+"permission.skip.hint" = "跳过 %@ 权限并继续入门";
+"permission.continue.hint" = "前进到下一个入门步骤";
+"permission.openSettings" = "打开系统设置";
+"permission.openSettings.hint" = "打开 macOS 系统设置以授予 %@";
+
+/* App Store folder access */
+"settings.permissions.folderAccess" = "已允许的文件夹";
+"settings.permissions.savedAccess" = "已保存的文件夹访问";
+"settings.permissions.noAccessNeeded" = "打开Emerald Core无需文件夹访问权限。仅在需要扫描时添加相应文件夹。";
+"folderAccess.choose" = "选择文件夹";
+"folderAccess.panel.message" = "请选择 Emerald Core 要分析的文件夹。您可以随时撤销访问权限。";
+"folderAccess.panel.library" = "点按“选择文件夹”，让 Emerald Core 检查您的 Library 文件夹（%@）。请不要选择磁盘顶层的 Library 文件夹。";
+"folderAccess.panel.home" = "您的个人文件夹（%@）已打开。不要选择其中的任何项目，直接点按“选择文件夹”。";
+"onboarding.home.wrongFolder" = "您选择了“%@”。请选择您的个人文件夹（%@）：面板打开后，直接点按“选择文件夹”即可。";
+"folderAccess.panel.downloads" = "点按“选择文件夹”，让 Emerald Core 检查您的下载文件夹（%@）。";
+"folderAccess.explanation" = "Emerald Core 仅分析您明确选择的文件夹。";
+"folderAccess.scope" = "在 macOS 保护范围内，访问仅涵盖所选文件夹中的项目。";
+"folderAccess.deletion" = "不会自动删除任何内容。移到废纸篓前，您可以查看并确认项目。";
+"folderAccess.none" = "尚未选择文件夹。";
+"folderAccess.add" = "添加文件夹";
+"folderAccess.addEllipsis" = "添加文件夹…";
+"folderAccess.menu.home" = "个人文件夹（全部）";
+"folderAccess.menu.others" = "其他已存储的文件夹";
+"folderAccess.menu.outsideHome" = "个人文件夹以外的位置需通过“添加文件夹”允许";
+"folderAccess.reselect" = "重新选择";
+"folderAccess.revoke" = "撤销";
+"folderAccess.revoke.explanation" = "撤销只会移除 Emerald Core 保存的书签，不会删除文件。";
+"folderAccess.state.notRequested" = "尚未允许";
+"folderAccess.state.granted" = "已授予访问权限";
+"folderAccess.state.denied" = "访问被拒绝";
+"folderAccess.state.stale" = "请重新选择此文件夹";
+"folderAccess.state.unavailable" = "文件夹不可用";
+"folderAccess.error.required" = "需要文件夹访问权限。请重新选择文件夹后再试。";
+"folderAccess.error.denied" = "文件夹访问被拒绝。请重新选择文件夹后再试。";
+"folderAccess.error.stale" = "保存的文件夹访问权限已过期。请重新选择文件夹后再试。";
+"folderAccess.error.unavailable" = "文件夹访问不可用。请检查权限后再试。";
+"folderAccess.error.volumeUnavailable" = "所选文件夹或宗卷不可用。请重新连接后再次扫描。";
+"folderAccess.error.identityChanged" = "所选文件夹已更改。请重新选择并再次扫描。";
+"folderAccess.error.readOnly" = "所选文件夹为只读。若要移除项目，请选择可写文件夹。";
+"folderAccess.error.persistence" = "Emerald Core无法保存文件夹访问权限。请重新选择文件夹后再试。";
+"onboarding.folderAccess.title" = "由您决定 Emerald Core 可以查看的位置";
+"onboarding.folderAccess.explanation" = "无需广泛权限即可开始。使用存储、重复文件或恶意软件扫描时，只选择要检查的文件夹。";
+
+// MARK: MenuBar (i18n)
+"menubar.settings.a11y" = "设置";
+"menubar.action.scan" = "扫描";
+"menubar.action.freeMemory" = "释放内存";
+"menubar.section.protection" = "保护";
+"menubar.row.storage" = "存储";
+"menubar.action.freeUp" = "释放";
+"menubar.row.memory" = "内存";
+"menubar.row.battery" = "电池";
+"menubar.row.cpu" = "CPU";
+"menubar.row.wifi" = "Wi-Fi";
+"menubar.action.test" = "测试";
+"menubar.row.devices" = "设备";
+"menubar.dismissError.a11y" = "关闭错误";
+"menubar.cleanupTo" = "清理至 %@";
+"menubar.systemClean" = "系统已清理";
+"menubar.open" = "打开";
+"menubar.openMain.a11y" = "打开主窗口";
+"menubar.value.unknown" = "未知";
+"menubar.cpu.value" = "%1$d%% (%2$d 个核心)";
+"menubar.cpu.value.singular" = "%1$d%% (%2$d 个核心)";
+"menubar.value.free" = "%@ 可用";
+"menubar.memory.available" = "%@ 可用";
+"menubar.battery.none" = "无电池";
+"menubar.battery.charging" = "%@ ⚡ 充电中";
+"menubar.wifi.disconnected" = "已断开连接";
+"menubar.wifi.connected" = "已连接";
+"menubar.protection.notScanned" = "未扫描";
+"menubar.protection.threats" = "%d 个威胁";
+"menubar.protection.protected" = "已保护";
+"menubar.realtime.subtitle" = "%1$d 个路径 · %2$d 个事件 · 已扫描 %3$d 个";
+"menubar.realtime.subtitle.singular" = "%1$d 个路径 · %2$d 个事件 · 已扫描 %3$d 个";
+"menubar.realtime.start" = "开始";
+"menubar.realtime.stop" = "停止";
+"menubar.battery.health" = "健康度 %d%%";
+"menubar.battery.timeLeft" = "剩余 %1$d 小时 %2$d 分钟";
+"menubar.battery.minsLeft" = "剩余 %d 分钟";
+"menubar.error.realtimeStart" = "实时监控启动失败：%@";
+"menubar.error.scan" = "扫描失败：%@";
+"menubar.error.freeMemory" = "释放内存失败：%@";
+"menubar.error.storageScan" = "存储扫描失败：%@";
+"panel.a11y.inProgress" = "%@ 进行中";
+"quickAction.a11yHint" = "双击以运行 %@";
+"usage.storage.a11y" = "存储：已使用 %d%%";
+"usage.memory.a11y" = "内存：已使用 %d%%";
+
+// MARK: Cleanup — Mail/SystemJunk/TrashBins (i18n)
+"common.selectedCount" = "已选择 %d 项";
+"common.unexpectedError" = "发生了一个意外错误";
+"common.filesCount" = "%d 个文件";
+"common.filesCount.singular" = "%d 个文件";
+"common.a11y.doubleTapCollapse" = "双击以折叠";
+"common.a11y.doubleTapExpand" = "双击以展开";
+"mailAttachments.title" = "邮件附件";
+"mailAttachments.found" = "找到 %d 个附件";
+"mailAttachments.found.singular" = "找到 %d 个附件";
+"mailAttachments.a11y.selectAll" = "选择所有附件";
+"mailAttachments.a11y.deselectAll" = "取消选择所有附件";
+"mailAttachments.badge" = "邮件";
+"mailAttachments.row.a11yHint" = "邮件附件，%@";
+"systemJunk.title" = "系统垃圾";
+"systemJunk.preflight.subtitle" = "仅检查所选 Library 文件夹中的缓存和日志。不会扫描其他位置。";
+"systemJunk.preflight.scope.title" = "扫描内容";
+"systemJunk.preflight.scope.userCaches.title" = "用户缓存";
+"systemJunk.preflight.scope.userCaches.detail" = "仅检查 Library/Caches 中符合条件的文件。";
+"systemJunk.preflight.scope.userLogs.title" = "用户日志";
+"systemJunk.preflight.scope.userLogs.detail" = "仅检查 Library/Logs 中的普通文件。";
+"systemJunk.preflight.scope.library.title" = "Library 访问权限";
+"systemJunk.preflight.safety.title" = "继续之前";
+"systemJunk.preflight.safety.scan.title" = "仅读取";
+"systemJunk.preflight.safety.scan.detail" = "扫描不会更改任何文件。";
+"systemJunk.preflight.safety.review.title" = "先检查";
+"systemJunk.preflight.safety.review.detail" = "移除前可以检查项目并更改选择。";
+"systemJunk.preflight.safety.permanent.title" = "永久移除";
+"systemJunk.preflight.status.ready" = "准备扫描";
+"systemJunk.preflight.status.permission" = "需要 Library 访问权限";
+"systemJunk.preflight.status.detail" = "在检查结果并确认移除前，不会更改任何文件。";
+"systemJunk.preflight.workflow.title" = "从扫描到清理";
+"systemJunk.preflight.workflow.grant.title" = "选择 Library";
+"systemJunk.preflight.workflow.grant.detail" = "通过标准 macOS 文件夹选择器授予可撤销的访问权限。";
+"systemJunk.preflight.workflow.review.title" = "检查结果";
+"systemJunk.preflight.workflow.review.detail" = "查看大小和位置，然后选择要移除的项目。";
+"systemJunk.preflight.workflow.confirm.title" = "确认移除";
+"systemJunk.preflight.workflow.confirm.detail" = "在单独的确认步骤中批准准确的选择。";
+"systemJunk.summary" = "%2$d 个类别中的 %1$d 个文件";
+// System Junk: count-aware summary and coverage-aware empty review.
+"systemJunk.summary.singular" = "%2$d 个类别中的 %1$d 个文件";
+"systemJunk.summary.singleCategory" = "%2$d 个类别中的 %1$d 个文件";
+"systemJunk.review.empty.status" = "没有需要清理的项目。可重新扫描以检查新文件。";
+"systemJunk.review.empty.incomplete.status" = "请查看扫描限制，然后重新扫描。";
+"systemJunk.review.empty.incomplete.title" = "本次扫描未发现可供检查的项目";
+"systemJunk.review.empty.incomplete.detail" = "未能完整检查所选 Library。请先查看上方的扫描限制，再重新扫描。";
+
+"systemJunk.a11y.groupToggle" = "%1$@ 所有 %2$@ 个文件";
+"systemJunk.confirm.permanent" = "此清理会永久删除所选缓存和日志文件，且不会移入废纸篓。";
+"systemJunk.confirm.review" = "继续之前，请检查所选缓存和日志文件。";
+"systemJunk.confirm.trash" = "所选缓存和日志文件将移到废纸篓，并可在清空废纸篓前恢复。";
+"systemJunk.confirm.sheet.summary" = "已选择 %llu 项 · 共 %@";
+"systemJunk.confirm.sheet.summary.unavailable" = "已选择 %llu 项 · 大小未知";
+"systemJunk.confirm.sheet.trashNote" = "将文件移到废纸篓不会立即释放磁盘空间。清空废纸篓前可以恢复这些文件。";
+"library.folder.logs" = "日志";
+"library.folder.caches" = "缓存";
+"systemJunk.confirm.sheet.execute" = "移到废纸篓";
+"cleanupConfirm.title.delete" = "检查要删除的项目";
+"cleanupConfirm.title.trash" = "检查要移到废纸篓的项目";
+"cleanupConfirm.title.mixed" = "检查要清理的项目";
+"cleanupConfirm.section.delete" = "立即删除";
+"cleanupConfirm.section.trash" = "移到废纸篓";
+"cleanupConfirm.note.delete" = "将立即删除，且无法撤销。";
+"cleanupConfirm.execute.delete" = "删除";
+"cleanupConfirm.execute.mixed" = "清理";
+"appcaches.kept" = "保留 %llu 个项目（正在使用或属于应用数据）";
+"appcaches.kept.one" = "保留 1 个项目（正在使用或属于应用数据）";
+"appcaches.summary" = "%llu 个文件 · %@";
+"appcaches.summary.one" = "1 个文件 · %@";
+"appcaches.wholeFolder" = "清理其中的全部内容，文件夹本身保留。";
+"scanFlow.status.completed.mixed" = "已立即删除 %1$@，并将 %2$@ 移到废纸篓（%3$d 个项目）";
+"cleanupResult.stat.itemsCleaned" = "已清理的项目";
+"cleanupResult.stat.deletedAtOnce" = "立即删除的大小";
+"systemJunk.preflight.safety.removal.title" = "缓存和日志会立即删除";
+"systemJunk.preflight.safety.removal.detail" = "应用会重新生成这些项目，移到废纸篓并不会释放空间。标记为“请先确认”的项目会移到废纸篓。";
+"systemJunk.access.chooseLibrary" = "选择 Library";
+"systemJunk.access.invalidLibrary" = "“%1$@”不是您的 Library 文件夹。请选择 %2$@。";
+"systemJunk.access.notRequested" = "请选择 Library 文件夹以开始限定范围的检查。";
+"systemJunk.access.granted" = "已授予 Library 访问权限。仅检查 Caches 和 Logs。";
+"systemJunk.access.denied" = "Library 访问被拒绝。请重新选择文件夹以继续。";
+"systemJunk.access.stale" = "Library 访问已过期。请重新选择文件夹进行更新。";
+"systemJunk.access.unavailable" = "Library 不可用。请检查文件夹权限后重试。";
+"systemJunk.review.rescanRequired" = "这些结果无法清理。请恢复访问权限并重新扫描。";
+"systemJunk.review.itemsTitle" = "待检查项目";
+"systemJunk.review.empty.title" = "未发现可清理的垃圾";
+"systemJunk.review.empty.detail" = "所选 Library 中没有可安全列为移除候选的缓存或日志文件。";
+"systemJunk.category.userCache" = "用户缓存";
+"systemJunk.category.userLog" = "用户日志";
+"systemJunk.groupBy" = "结果分组";
+"systemJunk.groupBy.app" = "按应用";
+"systemJunk.groupBy.type" = "按类型";
+"appcaches.search" = "搜索应用或文件";
+"appcaches.filterEmpty" = "没有与此搜索或过滤条件匹配的应用。";
+"appcaches.unattributed" = "不属于单个应用";
+"appcaches.unattributed.detail" = "直接位于 Caches 或 Logs 中的文件可能由多个应用共用，因此不计为任何一个应用的缓存。移除前请检查。";
+"appcaches.unknown" = "Emerald 无法识别此文件夹。移除前请检查。";
+"appcaches.tier.safe" = "应用或开发工具会自动重新创建的已知缓存文件夹。";
+"appcaches.tier.checkFirst" = "此文件夹可能包含已同步或应用可见的数据。移除可能是安全的，但可能需要重新同步、重新索引或重新登录。";
+"appcaches.logs" = "应用写入的日志文件。应用运行不需要它们。";
+"appcaches.running" = "正在运行 — 请先退出";
+"appcaches.a11y.select" = "选择 %@ 的所有项目";
+"trashbins.title" = "废纸篓";
+"trashbins.confirm.title" = "清空所有废纸篓?";
+"trashbins.emptyAll" = "清空所有废纸篓";
+"trashbins.confirm.button" = "清空废纸篓";
+"trashbins.confirm.message" = "这将永久删除来自 %3$d 个废纸篓的 %1$d 个文件（%2$@）。此操作无法撤销。";
+"trashbins.scanButton" = "扫描废纸篓";
+"trashbins.scanning.message" = "正在扫描所有卷中的废纸篓…";
+"trashbins.empty.title" = "全部清理完毕！";
+"trashbins.empty.message" = "在任何废纸篓中都未找到文件。";
+"trashbins.summary" = "%2$d 个废纸篓中的 %1$d 个文件";
+"trashbins.allEmptied" = "所有废纸篓将被清空";
+"trashbins.badge" = "废纸篓";
+"trashbins.row.a11y" = "%1$@ 废纸篓，%2$d 个文件，%3$@";
+"trashbins.emptying.message" = "正在清空废纸篓…";
+"trashbins.completed.title" = "废纸篓已清空";
+"trashbins.volume.user" = "用户废纸篓";
+"trashbins.volume.default" = "废纸篓";
+
+// MARK: Speed group (i18n)
+"common.completed" = "已完成";
+"common.stat.freed" = "已释放";
+"common.failed" = "失败";
+"common.done" = "完成";
+"common.selectedOfCount" = "已选择 %1$d/%2$d";
+"common.clearSearchButton" = "清除搜索";
+"common.summary.freed" = "已释放 %@";
+"common.summary.failed" = "%d 个失败";
+"speedScore.excellent" = "优秀";
+"speedScore.good" = "良好";
+"speedScore.fair" = "中等";
+"speedScore.poor" = "差";
+"speedScore.critical" = "严重";
+"speed.title" = "速度优化";
+"speed.optimize.button" = "优化";
+"speed.diagnoseButton" = "诊断性能";
+"speed.analyzing" = "正在分析系统性能…";
+"speed.empty.title" = "无需优化";
+"speed.empty.detail" = "性能得分为 100 分中的 %1$d 分。无需优化。";
+"speed.score.a11y" = "性能得分：100 分中的 %1$d 分，%2$@";
+"speed.optimizeCount" = "优化 %d 项";
+"speed.preparing" = "正在准备优化…";
+"speed.running" = "正在运行 %@…";
+"speed.unknownAction" = "未知优化操作";
+"speed.completed.title" = "优化完成";
+"speed.completed.partial" = "优化部分完成";
+"speed.summary.completed" = "已完成 %d 项优化";
+"maintenance.title" = "维护";
+"maintenance.run.button" = "运行";
+"maintenance.subtitle.idle" = "通过定期维护任务保持您的 Mac 处于最佳状态";
+"maintenance.status.running" = "正在运行维护任务…";
+"maintenance.status.completed" = "所有 %d 个任务已成功完成";
+"maintenance.status.completed.singular" = "所有 %d 个任务已成功完成";
+"maintenance.status.partial" = "%1$d 个已完成，%2$d 个失败";
+"maintenance.info" = "定期维护通过清理日志、重建索引和验证系统完整性来保持您的 Mac 平稳运行。某些任务需要管理员权限。";
+"maintenance.runCount" = "运行 %d 项任务";
+"maintenance.runCount.singular" = "运行 %d 项任务";
+"maintenance.preparing" = "正在准备维护任务…";
+"maintenance.completed.title" = "维护完成";
+"maintenance.completed.partial" = "维护部分完成";
+"maintenance.summary.completed" = "已完成 %d 项维护任务";
+"maintenance.runTask" = "运行 %@";
+"maintenance.running" = "正在运行 %@…";
+"maintenance.admin" = "管理员";
+"maintenance.category.routine" = "定期";
+"maintenance.category.memory" = "内存";
+"maintenance.category.network" = "网络";
+"maintenance.category.index" = "索引";
+"maintenance.category.disk" = "磁盘";
+"maintenance.task.daily.title" = "日常维护";
+"maintenance.task.daily.desc" = "清理旧系统日志、临时缓存和过时文件";
+"maintenance.task.weekly.title" = "周维护";
+"maintenance.task.weekly.desc" = "删除旧的崩溃报告并验证系统卷完整性";
+"maintenance.task.monthly.title" = "月度维护";
+"maintenance.task.monthly.desc" = "审计下载文件夹、检查磁盘空间、验证库结构";
+"maintenance.task.freeRam.title" = "释放 RAM";
+"maintenance.task.freeRam.desc" = "清除无效内存以释放可用 RAM";
+"maintenance.task.flushDns.title" = "刷新 DNS 缓存";
+"maintenance.task.flushDns.desc" = "清除 DNS 解析器缓存并重新启动 mDNSResponder";
+"maintenance.task.reindexSpotlight.title" = "重新索引 Spotlight";
+"maintenance.task.reindexSpotlight.desc" = "重建 Spotlight 搜索索引以获得更快、更准确的结果";
+"maintenance.task.speedUpMail.title" = "加速邮件";
+"maintenance.task.speedUpMail.desc" = "重建 Mail.app 信件索引以提高性能";
+"maintenance.task.repairPermissions.title" = "修复磁盘权限";
+"maintenance.task.repairPermissions.desc" = "验证启动卷完整性并检查磁盘权限";
+"maintenance.task.thinTimeMachine.title" = "精简 Time Machine 快照";
+"maintenance.task.thinTimeMachine.desc" = "删除旧的本地 Time Machine 快照以释放磁盘空间";
+"maintenance.task.rebuildLaunchServices.title" = "重建启动服务";
+"maintenance.task.rebuildLaunchServices.desc" = "修复错误的默认应用、重复的“打开方式”条目和损坏的文件关联";
+"startup.subtitle.idle" = "管理登录时启动的应用和服务";
+"startup.status.fetching" = "正在获取启动项元数据…";
+"startup.status.scanning" = "正在扫描启动代理、守护程序和登录项…";
+"startup.status.empty" = "未找到启动项";
+"startup.status.loaded" = "找到 %1$d 项 — %2$d 项已启用，%3$d 项已禁用";
+"startup.status.loaded.singular" = "找到 %1$d 项 — %2$d 项已启用，%3$d 项已禁用";
+"startup.info" = "启动项是登录时自动启动的应用和服务。禁用不必要的项目可以加快启动时间并减少后台资源使用。";
+"startup.type.loginItems.desc" = "来自系统设置的应用";
+"startup.type.launchAgents.title" = "启动代理";
+"startup.type.launchAgents.desc" = "按用户的后台服务";
+"startup.type.launchDaemons.title" = "启动守护程序";
+"startup.type.launchDaemons.desc" = "系统范围的服务";
+"startup.stat.enabled" = "已启用";
+"startup.stat.disabled" = "已禁用";
+"startup.stat.agents" = "代理";
+"startup.stat.daemons" = "守护程序";
+"startup.stat.login" = "登录";
+"startup.search.placeholder" = "按名称或路径搜索…";
+"startup.empty.filter" = "没有项目匹配您的筛选条件";
+"startup.filter.all" = "全部";
+"startup.filter.launchAgents" = "启动代理";
+"startup.filter.launchDaemons" = "启动守护程序";
+"startup.filter.loginItems" = "登录项";
+"startup.disable" = "禁用";
+"startup.enable" = "启用";
+"startup.row.a11y" = "%1$@, %2$@, %3$@";
+"startup.state.enabled" = "已启用";
+"startup.state.disabled" = "已禁用";
+"startup.hint.disable" = "双击以禁用";
+"startup.hint.enable" = "双击以启用";
+"startup.badge.system" = "系统";
+"startup.type.loginItem" = "登录项";
+"startup.type.agent" = "代理";
+"startup.type.daemon" = "守护程序";
+"recommendation.a11y" = "%1$@，优先级 %2$@，%3$@";
+"recommendation.priority.a11y" = "%@ 优先级";
+"recommendation.run.a11y" = "运行 %@";
+"recommendation.detail.priority" = "优先级";
+"recommendation.detail.description" = "描述";
+"recommendation.detail.improvement" = "预期改进";
+"recommendation.detail.action" = "操作";
+"recommendation.action.freeUpRam" = "释放系统内存（需要管理员）";
+"recommendation.action.flushDnsCache" = "清除 DNS 解析器缓存";
+"recommendation.action.maintenanceDaily" = "运行日常维护脚本（需要管理员）";
+"recommendation.action.maintenanceWeekly" = "运行周维护脚本（需要管理员）";
+"recommendation.action.maintenanceMonthly" = "运行月度维护脚本（需要管理员）";
+"recommendation.action.reindexSpotlight" = "重建 Spotlight 搜索索引（需要管理员）";
+"recommendation.action.speedUpMail" = "重建 Mail.app 信件索引";
+"recommendation.action.repairDiskPermissions" = "验证并修复磁盘卷";
+"recommendation.action.thinTimeMachineSnapshots" = "删除旧的本地 Time Machine 快照（需要管理员）";
+"recommendation.action.rebuildLaunchServices" = "重建应用启动服务数据库";
+"battery.timeRemaining.hm" = "剩余 %1$d 小时 %2$d 分钟";
+"battery.timeRemaining.m" = "剩余 %d 分钟";
+"battery.a11y.charging" = "充电中，%d%%";
+"battery.a11y.percent" = "电池 %d%%";
+
+// MARK: Shared components + app menu (i18n)
+"common.delete" = "删除";
+"common.loading" = "加载中";
+"common.scan" = "扫描";
+"axis.status.good" = "良好";
+"axis.status.warning" = "警告";
+"axis.status.critical" = "严重";
+"axis.cleanup.trash" = "废纸篓：%@";
+"axis.cleanup.browser" = "浏览器：%@";
+"axis.cleanup.mail" = "%d 个邮件附件";
+"axis.cleanup.mail.singular" = "%d 个邮件附件";
+"axis.cleanup.none" = "未检测到垃圾";
+"axis.protection.scannedNoThreats" = "已扫描 %d 个文件 · 无威胁";
+"axis.protection.scannedStatus" = "已扫描 %1$d 个文件 · %2$@";
+"axis.protection.protected" = "已保护";
+"axis.protection.threats" = "%d 个威胁";
+"axis.protection.threats.singular" = "%d 个威胁";
+"axis.speed.optimal" = "系统运行最优";
+"axis.speed.recommendations" = "可用 %d 项优化";
+"axis.speed.recommendations.singular" = "可用 %d 项优化";
+"axis.files.duplicates" = "%d 个重复组";
+"axis.files.duplicates.singular" = "%d 个重复组";
+"axis.files.large" = "%d 个大文件";
+"axis.files.large.singular" = "%d 个大文件";
+"axis.files.similar" = "%d 个相似图像组";
+"axis.files.similar.singular" = "%d 个相似图像组";
+"axis.files.none" = "未检测到杂乱";
+"axis.files.clean" = "清理";
+"axis.a11y" = "%1$@: %2$@. %3$@. 状态：%4$@";
+"cleanupResult.title.default" = "清理完成";
+"cleanupResult.title.partial" = "部分清理完成";
+"cleanupResult.title.none" = "未能清理";
+"cleanupResult.stat.filesRemoved" = "已删除的项目";
+"cleanupResult.stat.itemsMovedToTrash" = "已移到废纸篓的项目";
+"cleanupResult.title.preview" = "清理预览";
+"cleanupResult.stat.wouldRemove" = "将移除";
+"cleanupResult.stat.dataWouldRemove" = "将移除的数据";
+"cleanupResult.stat.wouldTrash" = "将移到废纸篓";
+"cleanupResult.stat.previewNote" = "仅预览 — 未移除文件，也未测量可用容量。";
+"cleanupResult.stat.spaceFreed" = "已释放的空间";
+"cleanupResult.stat.logicalRemoved" = "已删除的大小";
+"cleanupResult.stat.availableCapacity" = "可用容量变化";
+"cleanupResult.stat.capacityUnavailable" = "无法测量可用容量";
+"cleanupResult.stat.readyToReclaim" = "移至废纸篓的文件大小";
+"cleanupResult.stat.confirmedTrashMoves" = "已确认移至废纸篓";
+"cleanupResult.stat.confirmedTrashSize" = "已确认的废纸篓文件大小";
+"cleanupResult.stat.apfsNote" = "macOS 可能保留快照或稍后重新计算，因此可用空间的变化可能与此大小不同。";
+"cleanupResult.logicalRemoved" = "已删除的大小";
+"cleanupResult.stat.duration" = "耗时";
+"cleanupResult.reclaimed" = "已回收的空间";
+"cleanupResult.reclaimedPercent" = "已检测垃圾的 %d%%";
+"cleanupResult.reclaimed.a11y" = "已回收已检测垃圾的 %d%%";
+"cleanupResult.errors" = "发生 %d 个错误";
+"cleanupResult.errors.singular" = "发生 %d 个错误";
+"cleanupResult.errors.a11y" = "清理期间发生 %d 个错误";
+"cleanupResult.a11y.filesRemoved" = "已删除 %d 个文件";
+"cleanupResult.a11y.in" = "在 %@ 中";
+"cleanupResult.a11y.errors" = "%d 个错误";
+"errorState.a11y" = "错误：%@";
+"categoryBadge.a11y" = "类别：%@";
+"severityBadge.a11y" = "严重程度：%@";
+"sizeLabel.a11y" = "%1$@ %2$@ 存储";
+"toast.info" = "信息";
+"toast.success" = "成功";
+"toast.error" = "错误";
+"progressRing.progress" = "进度指示器";
+"progressRing.loading" = "加载指示器";
+"progressRing.percent" = "%d%%";
+"progressRing.inProgress" = "进行中";
+"loading.a11y" = "%1$@. 完成 %2$d%%。";
+"scoreGauge.a11yLabel" = "%@ 分数";
+"scoreGauge.a11yValue" = "100 分中的 %1$d 分，%2$@";
+"undo.button" = "撤销";
+"undo.a11y" = "撤销 %@";
+"scanFlow.confirm.title" = "清理 %d 项？";
+"scanFlow.confirm.title.singular" = "清理 %d 项？";
+"scanFlow.confirm.message" = "这将永久删除所选文件。此操作无法撤销。";
+"scanFlow.review.accessRemoved" = "文件夹访问权限已撤销。请重新选择文件夹以继续。";
+"scanFlow.review.rescanAfterAccessChange" = "文件夹访问权限已更改。请重新扫描后再选择文件。";
+
+"scanFlow.scan.cancelled.title" = "扫描已取消";
+"scanFlow.scan.cancelled.detail" = "未更改任何文件。请重新扫描以查看文件。";
+
+"scanFlow.status.idle" = "扫描您的系统以查找要清理的项目";
+"scanFlow.status.scanning" = "正在扫描…";
+"scanFlow.status.reviewing" = "查看结果并选择要清理的项目";
+"scanFlow.status.cleaning" = "正在清理所选项目…";
+"scanFlow.status.completed" = "通过删除 %2$d 项释放 %1$@";
+"scanFlow.status.completed.singular" = "通过删除 %2$d 项释放 %1$@";
+"scanFlow.status.completed.trash" = "已将 %2$d 项移至废纸篓 · 文件大小：%1$@";
+"scanFlow.status.completed.trash.singular" = "已将 %2$d 项移至废纸篓 · 文件大小：%1$@";
+"cleanupResult.remaining.someMoved" = "已移动的文件仍在废纸篓中。请重新扫描以检查剩余项目；不会自动移动其他文件。";
+"cleanupResult.remaining.insufficientSpace" = "由于磁盘空间不足，部分项目无法移到废纸篓。请释放空间，然后重新扫描。";
+"cleanupResult.remaining.noneMoved" = "没有文件被移至废纸篓。请重新扫描以检查剩余项目；不会自动移动其他文件。";
+"scanFlow.status.done" = "清理完成";
+"scanFlow.analyzing" = "正在分析您的系统…";
+"scanFlow.cleanCount" = "清理 %d 项";
+"scanFlow.cleanCount.singular" = "清理 %d 项";
+"scanFlow.cleaningUp" = "正在清理…";
+"menu.aboutEmeraldCore" = "关于 Emerald Core";
+"settings.section.language" = "语言";
+"settings.language.title" = "应用语言";
+"settings.language.system" = "系统默认值";
+"settings.language.footnote" = "默认情况下，Emerald Core 遵循您的 macOS 语言。选择一种语言以仅为此应用覆盖它。";
+"settings.language.relaunch.title" = "需要重启";
+"settings.language.relaunch.message" = "语言更改在 Emerald Core 重启后生效。";
+"settings.language.relaunch.now" = "立即重启";
+"settings.language.relaunch.later" = "稍后";
+"about.tagline" = "由 Rust 驱动的闪电般快速的 Mac 清理。";
+"about.copyright" = "© 2026 Blueberry Bee";
+"about.version" = "版本 %@（测试版）";
+"about.license" = "MIT 许可证";
+"about.notices" = "开源声明";
+"menu.checkForUpdates" = "检查更新…";
+"This action isn’t available in this version of Emerald Core." = "此版本的 Emerald Core 不提供此操作。";
+"This feature isn’t available in this version of Emerald Core." = "此版本的 Emerald Core 不提供此功能。";
+"menu.togglePopover" = "切换菜单栏弹出框";
+
+// MARK: i18n cleanup — missed context menus / titles
+"common.moveToTrash" = "移动到废纸篓";
+"common.ok" = "好的";
+"common.removeFromQueue" = "从队列中移除";
+"recommendation.copyDetails" = "复制详情";
+"speed.info.title" = "检查内容";
+"maintenance.info.title" = "系统维护";
+"startup.title" = "启动项";
+"startup.about.title" = "关于启动项";
+"duplicates.keepBadge" = "保留";
+
+"scan.status.ready" = "已准备好扫描";
+"scan.primary.hint" = "开始扫描。进行任何更改前，您可以查看结果。";
+
+"deletionMode.selector.label" = "删除方式";
+"deletionMode.permanent.title" = "永久删除";
+"deletionMode.trash.title" = "移到废纸篓";
+"deletionMode.secure.title" = "安全删除";
+"deletionMode.quarantine.title" = "隔离";
+"deletionMode.platformManaged.title" = "系统清理";
+"deletionMode.transform.title" = "转换";
+"deletionMode.permanent.warning" = "这会绕过废纸篓，且无法撤销。";
+"deletionMode.trash.warning" = "清空废纸篓之前不会释放空间。";
+"deletionMode.rescanRequired" = "清理预览已失效。请在删除文件前重新扫描。";
+
+// MARK: Review rows and results
+"applications.feedback.uninstallIncomplete" = "%@ 未被移除。请检查各项结果后重试。";
+"uninstaller.error.uninstallIncomplete" = "%@ 未被移除。请检查结果后再重试。";
+"updater.officialHandoff.appStore" = "在 App Store 中更新";
+"updater.officialHandoff.appManaged" = "由此应用管理更新";
+"updater.useInAppUpdate" = "使用应用内更新";
+"updater.refreshRequired" = "继续前请刷新更新。";
+
+/* 存储空间工作区 */
+"storage.title" = "存储空间";
+"storage.chooseFolder" = "选择文件夹";
+"storage.subtitle" = "查看空间占用情况，比较类别，并选择要检查的项目。";
+"storage.workspace" = "并列显示地图和列表";
+"storage.workspace.detail" = "以直观且精确的方式查看同一组结果。";
+"storage.review" = "移到废纸篓前先检查";
+"storage.review.detail" = "不会自动选择任何项目。";
+"storage.workspace.scope.title" = "本次扫描的范围";
+"storage.workspace.scope.selectedFolder.title" = "所选文件夹";
+"storage.workspace.scope.selectedFolder.none" = "未选择文件夹";
+"storage.workspace.scope.inventory.title" = "文件夹清单";
+"storage.workspace.scope.inventory.detail" = "统计所选文件夹中的文件、文件夹、类别和大小。";
+"storage.workspace.scope.workspace.title" = "地图和列表视图";
+"storage.workspace.scope.workspace.detail" = "以可视地图和精确列表查看同一份扫描结果。";
+"storage.workspace.safety.title" = "继续之前";
+"storage.workspace.safety.scan.title" = "仅读取";
+"storage.workspace.safety.scan.detail" = "扫描只读取元数据，不会更改文件。";
+"storage.workspace.safety.selection.title" = "每个项目均由你选择";
+"storage.workspace.safety.selection.detail" = "结果默认不选择任何项目，受保护项目无法选择。";
+"storage.workspace.safety.trash.title" = "可以放回原处";
+"storage.workspace.safety.trash.detail" = "确认的项目会移到废纸篓，以便恢复。";
+"storage.workspace.workflow.title" = "从文件夹到清理";
+"storage.workspace.workflow.choose.title" = "选择文件夹";
+"storage.workspace.workflow.choose.detail" = "使用标准macOS文件夹选择器授予可撤销的访问权限。";
+"storage.workspace.workflow.explore.title" = "浏览存储空间";
+"storage.workspace.workflow.explore.detail" = "比较类别，并通过地图和列表逐层浏览文件夹。";
+"storage.workspace.workflow.review.title" = "检查并移到废纸篓";
+"storage.workspace.workflow.review.detail" = "检查准确的选择内容，然后确认移到废纸篓。";
+"storage.workspace.status.ready" = "可以开始扫描";
+"storage.workspace.status.chooseFolder" = "请选择文件夹";
+"storage.workspace.status.stale" = "请重新选择文件夹";
+"storage.workspace.status.stale.detail" = "此文件夹的访问权限已过期。请重新选择。";
+"storage.workspace.status.denied" = "需要文件夹访问权限";
+"storage.workspace.status.denied.detail" = "未授予文件夹访问权限。";
+"storage.workspace.status.unavailable" = "文件夹访问不可用";
+"storage.workspace.status.unavailable.detail" = "Emerald Core无法恢复文件夹访问权限。";
+"storage.workspace.folderPicker.title" = "扫描位置";
+"storage.workspace.folderPicker.detail" = "选择你允许访问的文件夹，或添加其他文件夹。";
+"storage.scanning" = "正在扫描%@…";
+"storage.progress.reviewed" = "已检查 %llu 项";
+"storage.total" = "总计";
+"storage.items" = "项目";
+"storage.files" = "文件";
+"storage.folders" = "文件夹";
+"storage.count.folders" = "%llu 个文件夹";
+"storage.category.all" = "全部";
+"storage.category.applications" = "应用程序";
+"storage.category.photos" = "照片";
+"storage.category.audio" = "音频";
+"storage.category.video" = "视频";
+"storage.category.documents" = "文稿";
+"storage.category.archives" = "归档";
+"storage.category.developer" = "开发者";
+"storage.category.other" = "其他";
+"storage.action.quickLook" = "快速查看";
+"storage.action.reveal" = "在访达中显示";
+"storage.action.exclude" = "排除";
+"storage.action.completed" = "已打开%@";
+"storage.action.unavailable" = "操作不可用";
+"storage.action.permission" = "文件夹访问权限已不可用";
+"storage.action.changed" = "项目已更改";
+"storage.action.missing" = "项目不可用";
+"storage.action.unsupported" = "不支持此项目类型";
+"storage.action.rejected" = "macOS 无法打开此项目";
+"storage.select" = "选择";
+"storage.deselect" = "取消选择";
+"storage.protected.reason" = "受存储空间安全策略保护";
+"storage.count.filesShort" = "%@ 个文件";
+"storage.count.foldersShort" = "%@ 个文件夹";
+"storage.protected.short" = "受保护";
+"storage.category.caches" = "缓存和日志";
+"storage.category.appData" = "应用数据";
+"storage.entry.accessibility.label" = "%1$@，%2$@，类别%3$@";
+"storage.entry.accessibility.selected" = "已选择";
+"storage.entry.accessibility.notSelected" = "未选择";
+"storage.entry.accessibility.protected" = "受保护：%@";
+"storage.entry.accessibility.protectedHint" = "受保护且不可用。%@。";
+"storage.entry.accessibility.fileHint" = "使用选择控件进行选择或取消选择。操作：快速查看、在访达中显示、排除。";
+"storage.entry.accessibility.folderHint" = "按下以打开文件夹。使用选择控件进行选择或取消选择。操作：在访达中显示、排除。";
+"storage.reviewAndTrash" = "检查并移到废纸篓";
+"storage.selection.count" = "已选择 %lld 项";
+"storage.review.title" = "检查所选项目";
+"storage.review.summary" = "%lld 个项目 · %@";
+"storage.review.summary.singular" = "1 个项目 · %@";
+"storage.review.recovery" = "项目将移到废纸篓，并可恢复。";
+"storage.moveToTrash" = "移到废纸篓";
+"storage.coverage.cancelled" = "扫描已取消 — 正在显示已确认的结果";
+"storage.coverage.partial" = "部分位置无法检查";
+"storage.coverage.unsupported" = "无法检查全部范围";
+"storage.coverage.incomplete" = "检查范围不完整";
+"storage.coverage.reviewed" = "已检查 %llu 项";
+"storage.coverage.unavailable" = "%llu 项不可用";
+"storage.coverage.skipped" = "已跳过 %llu 项";
+"storage.cleanup.completed" = "已移到废纸篓";
+"storage.cleanup.incomplete" = "部分项目未移动";
+"storage.cleanup.summary" = "%llu 个项目 · %@";
+"storage.cleanup.summary.singular" = "1 个项目 · %@";
+"storage.cleanup.recovery" = "可从废纸篓恢复这些项目。";
+"storage.cleanup.item.moved" = "已移到废纸篓";
+"storage.cleanup.item.failed" = "未移动";
+"storage.cleanup.item.changed" = "项目已更改";
+"storage.cleanup.item.notAttempted" = "未尝试";
+"storage.exclude" = "排除";
+"storage.exclude.confirm.title" = "要排除此项目吗？";
+"storage.exclude.confirm.message" = "要在今后的存储空间扫描中排除%@吗？";
+"storage.exclude.completed" = "已排除%@";
+"storage.exclusions.title" = "已排除的项目";
+"storage.exclusions.empty" = "没有已排除的项目";
+"storage.exclusions.revoke" = "重新包含";
+"storage.exclusions.revoked" = "已重新包含%@";
+"storage.exclusions.failed" = "无法更改排除设置";
+
+/* 恶意软件工作区 */
+"malware.workspace.subtitle" = "仅扫描你选择的文件夹，检查每个检测结果，再隔离选中的项目。";
+"malware.workspace.scope.title" = "扫描内容";
+"malware.workspace.scope.selectedFolder.title" = "所选文件夹";
+"malware.workspace.scope.selectedFolder.none" = "选择文件夹以开始";
+"malware.workspace.scope.onDemand.title" = "按需扫描";
+"malware.workspace.scope.onDemand.detail" = "仅在你启动时运行，不会启用后台监控。";
+"malware.workspace.scope.depth.title" = "扫描深度";
+"malware.workspace.safety.title" = "保护控制";
+"malware.workspace.safety.selection.title" = "不会自动选择";
+"malware.workspace.safety.selection.detail" = "检测到的个人文件在你检查前保持未选择状态。";
+"malware.workspace.safety.quarantine.title" = "仅隔离";
+"malware.workspace.safety.quarantine.detail" = "确认的项目会移至隔离区，此流程不会永久删除项目。";
+"malware.workspace.workflow.title" = "从扫描到保护";
+"malware.workspace.workflow.choose.title" = "选择文件夹";
+"malware.workspace.workflow.choose.detail" = "使用标准 macOS 文件夹选择器授予可撤销的访问权限。";
+"malware.workspace.workflow.review.title" = "检查检测结果";
+"malware.workspace.workflow.review.detail" = "检查覆盖范围，并仅选择你要处理的检测结果。";
+"malware.workspace.workflow.quarantine.title" = "确认隔离";
+"malware.workspace.workflow.quarantine.detail" = "在单独的确认步骤中批准选中的检测结果。";
+"malware.workspace.definitions.checking" = "正在检查定义";
+"malware.workspace.status.ready" = "可以扫描";
+"malware.workspace.status.unavailable" = "定义不可用";
+"malware.workspace.status.failed" = "状态检查失败";
+"malware.workspace.definitions.checking.detail" = "正在验证威胁定义是否就绪。";
+"malware.workspace.definitions.builtin" = "正在使用内置定义 · %@ 条规则";
+"malware.workspace.definitions.feed" = "正在使用已签名定义 · 版本 %1$@ · %2$@ 条规则";
+"malware.workspace.definitions.feed.noVersion" = "正在使用已签名定义 · %@ 条规则";
+"malware.workspace.definitions.builtin.title" = "正在使用内置定义";
+"malware.workspace.definitions.feed.title" = "正在使用已签名定义";
+"malware.workspace.definitions.fallback.title" = "使用内置定义扫描";
+"malware.workspace.definitions.fallback.expired" = "已安装的定义已过期。扫描将使用内置定义。";
+"malware.workspace.definitions.fallback.disabled" = "发布者已停用已安装的定义。扫描将使用内置定义。";
+"malware.workspace.definitions.inconsistent.title" = "定义状态不一致";
+"malware.workspace.definitions.inconsistent.detail" = "定义状态不一致。请在扫描前重新检查。";
+"malware.workspace.definitions.updates.unsupported.title" = "在线更新不可用";
+"malware.workspace.definitions.updates.unsupported.detail" = "此版本不提供在线威胁定义更新。";
+"malware.workspace.definitions.updates.offline" = "上次定义更新尝试无法连接到服务器。";
+"malware.workspace.definitions.updates.rejected" = "上次定义更新被拒绝，未应用。";
+"malware.workspace.definitions.unavailable.detail" = "没有可用的威胁定义。请在扫描前重试。";
+"malware.workspace.definitions.failed.detail" = "无法检查定义状态。请在扫描前重试。";
+"malware.workspace.action.retryDefinitions" = "重试定义状态";
+"malware.workspace.action.chooseFolder" = "选择文件夹并扫描";
+
+/* App Store Performance workspace */
+"performance.title" = "性能";
+"performance.subtitle" = "实时查看 CPU、内存、交换空间和资源占用进程";
+"performance.refresh" = "刷新";
+"performance.readOnly.title" = "查看 Mac 的资源使用情况";
+"performance.readOnly.detail" = "仅监控资源使用情况，不清理内存、不刷新 DNS，也不终止应用。";
+"performance.readOnly.badge" = "仅监控";
+"performance.tab.overview" = "概览";
+"performance.tab.consumers" = "占用进程";
+"performance.tab.loginItems" = "登录项";
+"performance.loading" = "正在读取当前性能…";
+"performance.error.title" = "性能数据不可用";
+"performance.result.normal" = "内存压力正常";
+"performance.result.warning" = "内存即将不足";
+"performance.result.critical" = "内存严重不足";
+"performance.result.noReading" = "macOS 尚未报告内存压力";
+"performance.result.seeConsumers" = "查看占用内存的项目";
+"performance.error.system" = "无法读取部分实时系统指标。请刷新。";
+"performance.metric.cpu" = "CPU";
+"performance.metric.cpu.detail" = "%u 个逻辑核心";
+"performance.metric.memory" = "内存";
+"performance.metric.memory.detail" = "共 %@";
+"performance.metric.swap" = "交换空间";
+"performance.metric.swap.detail" = "容量 %@";
+"performance.metric.uptime" = "运行时间";
+"performance.metric.uptime.detail" = "自上次重新启动";
+"performance.metric.uptime.value" = "%1$llu天 %2$llu小时";
+"performance.pressure.title" = "内存压力";
+"performance.pressure.detail" = "尚未连接经验证的公共内存压力来源，因此不会推测状态。";
+"performance.status.unavailable" = "尚不可用";
+"performance.storage.title" = "可用存储空间";
+"performance.storage.detail" = "仅显示容量，不声称提供磁盘健康、SMART 或温度。";
+"performance.safety.title" = "安全设计";
+"performance.safety.status" = "仅观察";
+"performance.safety.detail" = "不提供终止进程或需要特权的维护操作。";
+"performance.consumers.title" = "资源占用进程";
+"performance.consumers.detail" = "当前占用 CPU 和内存最多的你的进程。内存为常驻内存；不包括系统进程。";
+"performance.consumers.cpu" = "CPU 使用量最高";
+"performance.consumers.memory" = "内存使用量最高";
+"performance.consumers.empty" = "无法获取进程详情";
+"performance.process.commandLine" = "命令行程序";
+"performance.consumers.empty.detail" = "Emerald Core 无法读取正在运行的进程的 CPU 和内存使用情况。";
+"performance.loginItems.title" = "控制登录时打开的项目";
+"performance.loginItems.detail" = "登录项和后台项目由 macOS 管理。Emerald Core 会打开官方系统设置页面，确保每项更改都可见且可撤销。";
+"performance.loginItems.open" = "打开登录项设置";
+"performance.loginItems.review.title" = "更改前检查";
+"performance.loginItems.step1.title" = "检查登录时打开";
+"performance.loginItems.step1.detail" = "仅保留登录后立即使用的应用。";
+"performance.loginItems.step2.title" = "检查后台访问";
+"performance.loginItems.step2.detail" = "仅关闭你了解且无需始终运行的服务。";
+"performance.loginItems.step3.title" = "仅在需要时重新启动";
+"performance.loginItems.step3.detail" = "大多数更改无需重新启动；若功能停止，请重新打开应用。";
+
+/* App Store Menu Bar — consent-first read-only monitor */
+"settings.general.showMenuBar.description" = "仅在你选择启用后显示只读监视器。指标只在面板打开时更新；关闭此设置或退出 Emerald Core 即可停止。";
+"menubar.monitoring.whileOpen" = "仅在此面板打开时更新";
+"menubar.monitoring.live" = "实时";
+"menubar.monitoring.paused" = "已暂停";
+"menubar.settings" = "设置";
+"menubar.row.network" = "网络";
+"menubar.value.unavailable" = "不可用";
+"menubar.network.disconnected" = "未连接";
+"menubar.network.wifi" = "已连接 · Wi-Fi";
+"menubar.network.ethernet" = "已连接 · 以太网";
+"menubar.network.cellular" = "已连接 · 蜂窝网络";
+"menubar.network.connected" = "已连接";
+"menubar.recommendations.title" = "建议";
+"menubar.recommendation.memory.title" = "内存使用率较高";
+"menubar.recommendation.memory.detail" = "请在 Performance 中查看占用较高的应用。Emerald Core 不会强制清理内存。";
+"menubar.recommendation.storage.title" = "存储空间即将用尽";
+"menubar.recommendation.storage.detail" = "移到废纸篓前，请在 Storage 中检查大文件。";
+"menubar.recommendation.network.title" = "Mac 已离线";
+"menubar.recommendation.network.detail" = "请在系统设置中检查 Wi-Fi 或以太网。";
+
+/* Trash notes and the Applications inventory */
+"cleanupResult.trashDetail" = "清倒废纸篓后才会释放空间。";
+"review.trashNote" = "将文件移到废纸篓不会立即释放磁盘空间。";
+"applications.inventory.refresh" = "刷新";
+"applications.inventory.partial.title" = "部分应用详情不可用";
+"applications.inventory.partial.detail" = "应用列表仍可使用，但使用情况数据不完整。";
+"applications.inventory.coverage.partial" = "部分应用程序文件夹或应用信息无法读取。这里只显示已确认的应用；列表中没有某项并不代表该应用已被移除。";
+"applications.inventory.changed.title" = "应用清单已更改";
+"applications.inventory.changed.detail" = "创建此列表后，有应用被移动或替换。请先刷新再继续。";
+"applications.inventory.failed.title" = "无法加载应用";
+"applications.inventory.failed.detail" = "请检查访问权限并刷新应用清单。";
+"applications.feedback.inventoryChanged" = "此应用已更改。请刷新应用清单后重试。";
+"applications.feedback.finderUnavailable" = "Finder 无法显示此应用。请刷新后重试。";
+"applications.feedback.revealed" = "已在 Finder 中打开 %@。";
+"applications.feedback.appStoreUnavailable" = "无法打开 App Store。请重试。";
+"applications.running" = "正在运行";
+"applications.leftovers.sharedProtected" = "%d 个共享项目 · 已保护";
+"common.cancel" = "取消";
+"storage.logicalSize" = "大小";
+"storage.scope.logical" = "显示的是文件本身的大小，可能与其在磁盘上实际占用的空间或移走后释放的空间不同。";
+"storage.folder.open" = "打开文件夹：%@";
+"storage.breadcrumb.current" = "当前文件夹";
+"storage.coverage.label" = "扫描范围：%@";
+"scanFlow.cleaning.waitForResult" = "已确认的操作开始后无法停止。请等待处理结果。";
+"scanFlow.cleaning.resultUnavailable" = "未能确认清理结果。部分文件可能已移动。请重新扫描后再进行更改。";
+// Cooperative System Junk cleanup receipt.
+"scanFlow.cleaning.stop" = "停止";
+"scanFlow.cleaning.stopping" = "正在停止…";
+"scanFlow.cleaning.stopping.detail" = "正在完成当前文件的处理并等待验证结果。";
+"cleanupResult.title.cancelled" = "清理已停止";
+"cleanupResult.title.recovery" = "需要检查清理结果";
+"cleanupResult.stat.failed" = "失败";
+"cleanupResult.stat.notAttempted" = "未尝试";
+"cleanupResult.recovery.detail" = "仅显示已确认的移动。其他文件可能也已移动；失败和未尝试的数量未知。请重新扫描后再进行更改。";
+"systemJunk.idle.description" = "检查所选资源库中符合条件的缓存和日志。";
+"systemJunk.idle.details" = "详细信息";
+"malware.quarantine.title" = "隔离区";
+"malware.quarantine.restoring" = "正在恢复…";
+"malware.quarantine.refreshing" = "正在刷新列表…";
+"malware.quarantine.restore" = "恢复";
+"malware.quarantine.restoreAndIgnore" = "恢复并忽略";
+"malware.quarantine.refresh" = "刷新列表";
+"malware.quarantine.inventoryError" = "无法刷新隔离列表。";
+"malware.quarantine.completed.restore" = "已恢复到原始位置";
+"malware.quarantine.completed.restoreAndIgnore" = "已恢复到原始位置并添加到忽略列表";
+"malware.quarantine.partial.ignoreUnsupported" = "文件已恢复，但无法将此项目添加到忽略列表。";
+"malware.quarantine.partial.ignoreStateUnavailable" = "文件已恢复，但无法更新忽略列表。";
+"malware.quarantine.partial.metadataRetained" = "文件已恢复，但无法移除部分隔离元数据。";
+"malware.quarantine.rejected.unavailable" = "此隔离项目已不可用。";
+"malware.quarantine.rejected.identity" = "此隔离项目已发生变化，无法安全恢复。";
+"malware.quarantine.rejected.destination" = "无法在原始位置完成恢复。";
+"malware.quarantine.rejected.generic" = "恢复请求未完成。";
+"malware.quarantine.outcomeUnknown" = "无法确认恢复结果。请先刷新列表再执行其他操作。";
+
+/* Protection scan cancellation and incomplete coverage */
+"malware.scan.stopping" = "正在停止扫描…";
+"malware.scan.cancelled" = "扫描已取消";
+"malware.scan.unsupported" = "不支持此扫描";
+"malware.scan.incomplete" = "扫描未完成";
+"malware.scan.incomplete.detail" = "此文件夹尚未完成检查。请查看扫描范围详情后重新扫描。";
+"malware.scan.cancelled.detail" = "扫描已取消。未更改任何文件。准备好后可以重新扫描。";
+// Large & Old Files: editable result criteria
+"largeOldFiles.criteria.apply" = "应用并重新扫描";
+"largeOldFiles.criteria.pending" = "更改尚未应用。以下结果使用之前的条件。";
+"largeOldFiles.criteria.invalid" = "请输入整数：大小%1$@–%2$@，距上次访问7–730天。";
+"largeOldFiles.criteria.lastAccess" = "距上次访问至少";
+"largeOldFiles.criteria.applied" = "扫描所用条件：%@";
+"largeOldFiles.criteria.ageValue" = "%.0f天";
+
+// Storage shared-file logical accounting
+"storage.sharedFiles" = "共享文件";
+"storage.sharedContribution" = "计入总量：%@";
+"storage.sharedExplanation" = "共享文件在总量中只计算一次。文件夹大小包含共享文件；图块面积表示计入总量的部分。请在列表中查看所有路径。";
+/* Similar Images: explicit keeper review */
+"similarImages.keeper.choose" = "保留这张照片";
+"similarImages.keeper.highestResolution" = "此组中像素最多";
+"similarImages.keeper.largerSameResolution" = "分辨率相同，文件更大";
+"similarImages.keeper.tiedNeedsComparison" = "分辨率和大小相同 — 请比较后选择";
+"similarImages.keeper.chosenByUser" = "由你选择";
+"similarImages.keeper.changing" = "正在更改保留的照片…";
+"similarImages.keeper.changed" = "已更改保留的照片。请重新选择要移到废纸篓的照片。";
+"similarImages.keeper.failed" = "无法更改保留的照片。请检查文件夹访问权限并重新扫描。";
+"similarImages.keeper.caveat" = "推荐依据为像素数量和文件大小，不代表原始版本或视觉质量。";
+/* Similar Images: explicit folder access recovery */
+"similarImages.access.required.title" = "需要文件夹访问权限";
+"similarImages.access.required.detail" = "请选择一个文件夹以重新扫描相似照片。";
+"similarImages.access.chooseAgain" = "重新选择文件夹";
+"similarImages.access.noDeletion" = "选择文件夹不会删除文件。";
+"similarImages.access.stale.title" = "请重新选择文件夹";
+"similarImages.access.stale.detail" = "需要更新已保存的文件夹访问权限。";
+"similarImages.access.unavailable.title" = "文件夹不可用";
+"similarImages.access.unavailable.detail" = "请确认文件夹和存储设备可用，然后重新选择文件夹。";
+/* Quarantine: insufficient disk space guidance */
+"protection.quarantine.insufficientSpace" = "磁盘空间不足，部分项目无法隔离。请释放空间，然后重新扫描。";
+
+// Selected Mail Downloads review
+"mail.folders" = "文件夹";
+"mail.intro" = "仅检查已下载的附件副本，不扫描原始邮件或邮箱。";
+"mail.scope.unscanned" = "请选择用户 Library 或 Mail Downloads 文件夹。";
+"mail.ready" = "检查已下载的副本";
+"mail.safety" = "副本可能包含编辑内容；尚未验证能否从原始邮件恢复。移到废纸篓前，请关闭 Mail 和编辑应用。";
+"mail.scanning" = "正在检查已下载的副本…";
+"mail.cleaning" = "正在将已确认的副本移到废纸篓…";
+"mail.minimum" = "至少 %@ MiB";
+"mail.chooseAndScan" = "选择文件夹并扫描";
+"mail.criteria" = "已扫描至少 %@ MiB 的副本。下方日期为文件修改日期。";
+"mail.empty" = "在已检查的位置未找到符合条件的副本。";
+"mail.modified" = "修改日期：%@";
+"mail.addFolder" = "添加 Mail Downloads 文件夹…";
+"mail.folderHint" = "请选择 Library 文件夹内的 Mail Downloads 文件夹。其他 Mail 文件夹不在范围内。";
+"mail.invalidFolder" = "“%1$@”不是用户 Library 文件夹，也不是其中的 Mail Downloads 文件夹。请选择 %2$@。";
+"mail.invalidDirectFolder" = "“%@”不是 Mail Downloads 文件夹。请选择 Library 文件夹内的 Mail Downloads 文件夹。";
+"mail.location.pending" = "未扫描";
+"mail.location.scanned" = "已扫描";
+"mail.location.missing" = "不存在";
+"mail.location.unavailable" = "无法访问";
+"mail.location.protected" = "受 macOS 保护 — 未检查";
+"mail.location.partial" = "部分扫描";
+"mail.location.cancelled" = "已停止";
+/* Selected Mail failure presentation */
+"mail.error.changed" = "所选 Mail 副本文件夹已更改。请重新选择并扫描。";
+"mail.error.unavailable" = "所选 Mail 副本文件夹不可用。请检查访问权限并重新扫描。";
+"mail.error.denied" = "此 Mail 副本检查结果不可用或访问被拒绝。请选择文件夹并重新扫描。";
+"mail.error.scan" = "无法扫描 Mail 副本。请检查文件夹访问权限后重试。";
+"mail.error.cleanup" = "无法验证 Mail 清理结果。仅显示已确认的移动，其余数量未知。请在进行更改前重新扫描。";
+"mail.error.partial" = "部分选定的 Mail 副本无法移到废纸篓。请在重试前重新扫描。";
+"mail.error.cancelled" = "Mail 清理已停止。仅显示已确认的移动。";
+/* 废纸篓访问预检 */
+"trashAccess.title" = "验证废纸篓访问权限";
+"trashAccess.intro" = "选择当前用户的废纸篓文件夹后，Emerald Core 只读取其直接项目数量，不会移除任何内容。";
+"trashAccess.permissionScope" = "完全磁盘访问是范围广泛的 macOS 权限，并非仅限废纸篓。它是可选的，仅打开设置并不会授予权限。";
+"trashAccess.notAvailable" = "验证访问权限不会在此版本中启用文件检查或永久删除。";
+"trashAccess.action.settings" = "打开完全磁盘访问设置";
+"trashAccess.action.choose" = "选择废纸篓并检查";
+"trashAccess.action.check" = "重新检查已存访问权限";
+"trashAccess.action.forget" = "忘记已存访问权限";
+"trashAccess.panel.choose" = "选择废纸篓";
+"trashAccess.panel.message" = "请选择当前用户的废纸篓文件夹。其他文件夹将被拒绝。";
+"trashAccess.status.idle.title" = "尚未检查访问权限";
+"trashAccess.status.idle.detail" = "使用“选择废纸篓并检查”选择当前的废纸篓文件夹。“完全磁盘访问”为可选权限，不能代替文件夹选择。";
+"trashAccess.status.checking.title" = "正在检查已存访问权限";
+"trashAccess.status.checking.detail" = "正在通过已存的废纸篓授权读取直接项目数量…";
+"trashAccess.status.selecting.title" = "正在等待选择废纸篓";
+"trashAccess.status.selecting.detail" = "请在系统面板中选择当前用户的准确废纸篓文件夹。";
+"trashAccess.status.readable.title" = "已验证废纸篓访问权限";
+"trashAccess.status.readable.detail" = "实际文件夹读取成功。这仅确认访问权限；未检查或移除任何文件。";
+"trashAccess.status.needsSelection.title" = "请重新选择废纸篓";
+"trashAccess.status.needsSelection.detail" = "没有可用的已存授权。请选择废纸篓文件夹以验证访问权限。";
+"trashAccess.status.failed.title" = "无法验证废纸篓访问权限";
+"trashAccess.status.failed.detail" = "请检查 macOS 权限，重新选择废纸篓后重试。读取失败并不表示废纸篓为空。";
+"trashAccess.status.cancelled.title" = "已取消选择";
+"trashAccess.status.cancelled.detail" = "没有读取或保存任何内容。你可以随时重试。";
+"trashAccess.status.settingsFailed.title" = "无法打开系统设置";
+"trashAccess.status.settingsFailed.detail" = "请手动打开系统设置，然后前往“隐私与安全性”>“完全磁盘访问”。打开设置并不代表已授予访问权限。";
+"trashAccess.status.itemCount" = "直接项目数量：%d";
+
+/* Applications：只读关联数据 */
+"applications.related.title" = "关联数据";
+"applications.related.explanation" = "扫描仅仅读取 Library 文件夹。移动文件需要单独审查并确认。";
+"applications.related.scan" = "扫描关联文件";
+"applications.related.allowLibrary" = "允许 Library 文件夹";
+"applications.related.libraryNeeded" = "此应用的相关文件位于你的 Library 文件夹（%@）。允许一次后即可立即扫描。";
+"applications.related.inLibrary" = "扫描你的 Library 文件夹（%@）。";
+"applications.related.savedFolders" = "使用已保存的文件夹";
+"applications.related.pickerCancelled" = "已取消选择文件夹，扫描未开始。";
+"applications.related.scanning" = "正在扫描所选文件夹…";
+"applications.related.cancelScan" = "取消扫描";
+"applications.related.status.completed" = "扫描完成";
+"applications.related.status.partial" = "部分扫描 — 某些位置无法读取";
+"applications.related.status.cancelled" = "扫描已取消 — 保留已确认的结果";
+"applications.related.summary" = "相关文件：%1$ld 个，%2$@";
+"applications.related.size.unknown" = "大小未知";
+"applications.related.size.atLeast" = "至少 %@";
+"applications.related.empty" = "所选文件夹中未发现匹配的关联数据。";
+"applications.related.emptyIncomplete" = "没有已确认的项目。扫描未完成。";
+"applications.related.issues" = "访问问题";
+"applications.related.class.attributable" = "可归属";
+"applications.related.class.shared" = "共享";
+"applications.related.class.userDocument" = "用户文档";
+"applications.related.class.ambiguous" = "归属不明确";
+"applications.related.location.cache" = "缓存";
+"applications.related.location.preferences" = "偏好设置";
+"applications.related.location.support" = "应用程序支持";
+"applications.related.location.container" = "应用容器";
+"applications.related.location.sharedContainer" = "共享容器";
+"applications.related.location.logs" = "日志";
+"applications.related.location.documents" = "文档";
+"applications.related.location.unknown" = "其他位置";
+"applications.related.reason.exact" = "应用专属位置中的捆绑包 ID 完全匹配";
+"applications.related.reason.shared" = "多个应用可能共用此容器";
+"applications.related.reason.document" = "名称相同也不能证明用户创建的内容属于应用";
+"applications.related.reason.duplicate" = "捆绑包 ID 为临时标识，或被多个已安装应用共用";
+"applications.related.reason.name" = "仅凭应用名称匹配不能证明所有权";
+"applications.related.reason.unknown" = "无法确定所有权依据";
+"applications.related.access.readable" = "可读取";
+"applications.related.access.permission" = "需要权限";
+"applications.related.access.inaccessible" = "无法访问";
+"applications.related.access.protected" = "受保护";
+"applications.related.access.skipped" = "已跳过";
+"applications.related.access.partial" = "部分可读";
+"applications.related.access.failed" = "读取失败";
+"applications.related.error.permission" = "需要此文件夹的访问权限。请重新选择或检查 macOS 权限。";
+"applications.related.error.stale" = "已保存的文件夹访问权限已失效。请重新选择文件夹。";
+"applications.related.error.inaccessible" = "所选文件夹或应用无法访问。请重新选择或刷新应用列表。";
+"applications.related.error.failed" = "关联数据扫描失败。文件未发生更改。";
+"applications.related.review.title" = "查看关联数据";
+"applications.related.review.open" = "查看关联数据";
+"applications.related.review.summary" = "已检查 %1$ld 项，%2$@ · 无法读取的位置 %3$ld 处";
+"applications.related.review.selected" = "已选择 %1$ld 项 · %2$@";
+"applications.related.review.noChanges" = "选择项目不会移动文件或释放磁盘空间。";
+"applications.related.review.back" = "取消查看";
+"applications.related.review.prepare" = "核对移入废纸篓";
+"applications.related.review.prepared" = "已固定所选项。移动前请核对文件。";
+"applications.related.trash.selectionChanged" = "所选项、权限或应用状态已变化。请重新扫描；未确认任何移动成功。";
+"applications.related.trash.moving" = "正在将已核对文件移入废纸篓…";
+"applications.related.trash.confirmTitle" = "将相关文件移入废纸篓？";
+"applications.related.trash.summary" = "文件 %1$ld 个 · %2$@";
+"applications.related.trash.explanation" = "仅移动此处列出的明确归属文件。应用本体、共享数据、文稿和归属不明的项目均不包含。移入废纸篓不会立即释放磁盘空间。";
+"applications.related.trash.cancel" = "取消";
+"applications.related.trash.move" = "移入废纸篓";
+"applications.related.trash.resultSummary" = "已移到废纸篓：%1$ld 个，%2$@";
+"applications.related.trash.partial" = "部分项目未移动。重试前请重新扫描。";
+"applications.related.trash.running" = "无法确认应用的运行状态。剩余文件未移动。";
+"applications.related.trash.runningActive" = "应用正在运行。剩余文件未移动。请退出应用后重新扫描。";
+"applications.related.trash.indeterminate" = "无法确认某项移动结果。再次扫描前请检查废纸篓。";
+"applications.related.trash.notFreed" = "移入废纸篓后，这部分空间尚未释放。";
+"applications.related.trash.moved" = "已移动";
+"applications.related.trash.failed" = "失败";
+"applications.related.trash.rejected" = "已变化";
+"applications.related.trash.skipped" = "未尝试";
+"applications.related.trash.unknown" = "结果未知";
+"applications.related.review.search" = "搜索关联数据";
+"applications.related.review.sortName" = "名称";
+"applications.related.review.sortSize" = "大小";
+"applications.related.review.order.nameAscending" = "名称，升序";
+"applications.related.review.order.sizeDescending" = "大小，从大到小";
+"applications.related.review.groupSummary" = "项目 %1$ld 个 · %2$@";
+"applications.related.review.reviewOnly" = "仅供查看";
+"applications.related.review.explainAttributable" = "有明确的应用归属依据。仅可逐一选择可读取文件。";
+"applications.related.review.explainShared" = "可能由其他应用共用。不可选择。";
+"applications.related.review.explainDocument" = "用户创建的内容。不可选择。";
+"applications.related.review.explainAmbiguous" = "归属不明确。不可选择。";
+/* Read-only app observations; never removal or cleanup authority. */
+"applications.observations.title" = "应用观察记录";
+"applications.observations.explanation" = "过去的观察不证明应用已移除或文件归属。历史相关数据仅在您明确授权的文件夹内单独审查。";
+"applications.historical.open" = "审查历史相关数据";
+"applications.historical.explanation" = "这是此应用的早期记录。Emerald Core 无法判断它是否已被移除，或是否安装在其他位置。只有逐个审查且明确属于它的缓存文件可以移到废纸篓；共享数据、文稿和不确定的项目不可以。";
+"applications.observations.search" = "搜索观察记录";
+"applications.observations.count" = "%ld 条观察记录";
+"applications.observations.unavailable" = "无法验证观察记录";
+"applications.observations.empty" = "没有应用观察记录";
+"applications.observations.present" = "在原位置观察到同一应用包";
+"applications.observations.moved" = "在另一已知位置观察到同一应用包";
+"applications.observations.changed" = "应用已更改或重新安装；可能尚未移除";
+"applications.observations.duplicate" = "多个应用使用相同的应用包标识符";
+"applications.observations.uncertain" = "无法验证当前是否存在";
+"applications.observations.notFound" = "在检查的位置未找到；可能安装在其他位置";
+"applications.observations.restored" = "已恢复的记录；当前的应用可能是另一个副本";
+"applications.observations.saved" = "观察记录已保存。刷新时会重新验证已存储的记录。";
+"applications.observations.session" = "仅限当前会话。重新启动后不会保留观察记录。";
+"applications.observations.storeUnavailable" = "无法读取或保存历史记录。显示可用的观察记录。";
+"applications.observations.storeInvalid" = "已保存的历史记录无效，未被覆盖。显示可用的观察记录。";
+"applications.observations.storeVersion" = "已保存的历史记录版本不受支持，未被覆盖。";
+/* Public macOS pressure notifications, separate from RAM usage. */
+"performance.pressure.state.awaiting" = "等待 macOS 信号";
+"performance.pressure.state.normal" = "正常";
+"performance.pressure.state.warning" = "警告";
+"performance.pressure.state.critical" = "严重";
+"performance.pressure.state.unavailable" = "监测已停止";
+"performance.pressure.state.invalidSignal" = "未知信号";
+"performance.pressure.detail.waiting" = "本次监测尚未收到 macOS 内存压力信号。不会根据 RAM 使用率推断状态。";
+"performance.pressure.detail.stopped" = "内存压力监测未启用，无法提供压力状态。";
+"performance.pressure.detail.invalid" = "收到了 macOS 的未知或组合信号。不会推断当前状态。";
+"performance.pressure.detail.observed" = "最近收到的 macOS 内存压力信号，并非 RAM 使用率。接收时间：";
+"applications.layout.grid" = "网格";
+"applications.layout.list" = "列表";
+"storage.cleanup.item.unverified" = "结果未知";
+"storage.cleanup.sizeUnavailable" = "大小不可用";
+"storage.cleanup.unverified" = "部分结果无法验证";
+"installers.review.detail" = "选择文件夹以检查安装文件。不会自动选择任何项目。文件类型或时间不能证明应用已安装或文件可安全移除。";
+"downloads.review.empty.title" = "没有匹配的文件";
+"downloads.review.empty.detail" = "所选文件夹中没有需要查看的项目。";
+/* Selected-root read-only preference inspection. */
+"brokenprefs.review.entryLimit" = "已达到顶层条目数量限制，部分条目未检查。";
+"brokenprefs.review.findingLimit" = "已达到检查项目数量限制，部分 plist 未检查。";
+"brokenprefs.review.byteLimit" = "已达到总读取量限制，部分 plist 未检查。";
+"brokenprefs.review.deadline" = "已达到扫描时间预算，检查不完整。";
+"brokenprefs.review.scope" = "仅检查所选文件夹顶层的 .plist 文件，不检查子文件夹。";
+"brokenprefs.review.summary" = "已检查 %1$ld 个 · 疑似损坏 %2$ld 个 · 结构有效 %3$ld 个 · 问题类型 %4$ld 个";
+"brokenprefs.review.readOnly" = "只读检查。无法在此选择、更改或删除文件。";
+"brokenprefs.review.unknownOwner" = "所属应用未知 · 应用运行状态未知";
+"brokenprefs.review.permission" = "需要文件夹访问权限。请选择文件夹或使用已保存的权限。";
+"brokenprefs.review.stale" = "检查上下文已更改。请重新扫描，不会重用旧结果。";
+"brokenprefs.review.failed" = "未能完成检查。文件未被更改。";
+"brokenprefs.review.scopeTitle" = "检查范围";
+"brokenprefs.review.formats" = "XML 和二进制属性列表";
+"brokenprefs.review.limits" = "限制：1,000 个文件、每个 1 MiB、每次读取 16 MiB、5 秒协作式时间预算。不递归检查。";
+"brokenprefs.review.noEligibility" = "解析失败并不能证明所有权、文件无用或可以删除。";
+"brokenprefs.review.workflow" = "选择文件夹 → 扫描 → 只读检查";
+"brokenprefs.review.ready" = "只读扫描已就绪";
+"brokenprefs.review.empty" = "在此范围的顶层未找到 plist 文件。";
+"brokenprefs.review.incompleteEmpty" = "扫描不完整。结果为空并不表示没有问题。";
+"brokenprefs.review.validXml" = "XML plist 结构有效，未判断所有权。";
+"brokenprefs.review.validBinary" = "二进制 plist 结构有效，未判断所有权。";
+"brokenprefs.review.malformed" = "疑似损坏：结构解析失败。这并非删除建议。";
+"brokenprefs.review.denied" = "访问被拒绝。未检查内容。";
+"brokenprefs.review.unreadable" = "无法读取此文件，结构未知。";
+"brokenprefs.review.noFollow" = "已排除：不跟随符号链接。";
+"brokenprefs.review.notRegular" = "已排除：不是常规文件，未检查内容。";
+"brokenprefs.review.sizeLimit" = "已排除：超过每个文件 1 MiB 的读取限制。";
+"brokenprefs.review.structureLimit" = "不确定：结构、展开、取消或时间预算中止了验证。";
+"brokenprefs.review.unsupported" = "不确定：此 XML/二进制检查不支持该格式。";
+"brokenprefs.review.changed" = "检查期间文件标识已更改，请重新扫描。";
+/* B-3 Storage issue presentation (core diagnostic values remain unchanged). */
+"File size limit reached" = "已达到文件大小限制";
+"Scan byte limit reached" = "已达到扫描字节数限制";
+"File count limit reached" = "已达到文件数量限制";
+"Scan time limit reached" = "已达到扫描时间限制";
+"Archive depth limit reached" = "已达到归档层级限制";
+"Archive entry limit reached" = "已达到归档项目数量限制";
+"Archive inspection unsupported" = "不支持归档检查";
+"Encrypted archive unsupported" = "不支持加密归档";
+"Permission denied" = "访问被拒绝";
+"Input unavailable" = "输入项目不可用";
+"Item changed during scan" = "扫描期间项目已更改";
+"Candidate memory limit reached" = "已达到候选项目内存限制";
+"Finding display limit reached" = "已达到结果显示数量限制";
+"storage.map.selectionHint" = "按下以打开文件夹或突出显示文件。使用文件列表中的复选框或选择操作来选择要查看的项目。";
+
+/* Dev Junk › Projects (adapted from Purge, MIT) */
+"devjunk.mode" = "开发者垃圾视图";
+"devjunk.mode.caches" = "缓存";
+"devjunk.mode.projects" = "项目";
+"devjunk.category.xcode-caches" = "Xcode 缓存";
+"devjunk.category.xcode-documentation-cache" = "Xcode 文档缓存";
+"devjunk.category.xcode-test-devices" = "Xcode 测试设备";
+"devjunk.category.homebrew-cache" = "Homebrew 缓存";
+"devjunk.category.deno-cache" = "Deno 缓存";
+"devjunk.category.vscode-cache" = "VS Code 缓存";
+"devjunk.category.cursor-cache" = "Cursor 缓存";
+"devjunk.category.zed-cache" = "Zed 缓存";
+"devjunk.category.playwright-browsers" = "Playwright 浏览器";
+"devjunk.info.xcode-derived-data" = "Xcode 构建应用时创建的临时文件。可以安全移除，下次构建只是稍慢一些。";
+"devjunk.info.xcode-device-support" = "Xcode 为调试从已连接的 iPhone、Apple Watch、Apple TV 或 Vision Pro 复制的文件。下次连接时会重新复制。";
+"devjunk.info.core-simulator-cache" = "模拟器为每个运行时构建的共享缓存。下次启动设备时会重新构建，那次启动会变慢。";
+"devjunk.info.cocoapods" = "CocoaPods 下载的库文件。运行 pod install 时会重新下载。";
+"devjunk.info.swift-pm" = "Swift Package Manager 在项目之间共享的软件包检出。下次构建时会重新下载。";
+"devjunk.info.npm-cache" = "npm 下载的软件包。运行 npm install 时会重新下载。";
+"devjunk.info.yarn-cache" = "Yarn 下载的软件包。运行 yarn install 时会重新下载。";
+"devjunk.info.pnpm-store" = "pnpm 的共享软件包存储。运行 pnpm install 时会重新下载软件包。";
+"devjunk.info.bun-cache" = "Bun 下载的软件包。下次运行 bun install 时会重新下载。";
+"devjunk.info.cargo-registry" = "Cargo 下载的 Rust crate。构建 Rust 项目时会重新下载。";
+"devjunk.info.go-build-cache" = "已编译的 Go 软件包。下次构建时 Go 会重新生成。";
+"devjunk.info.go-mod-cache" = "为项目下载的 Go 模块。下次构建时会重新下载。";
+"devjunk.info.gradle-cache" = "Gradle 下载的库和构建缓存。不会丢失任何内容，但下次构建会重新下载并重新构建，速度较慢。";
+"devjunk.info.jetbrains-cache" = "JetBrains IDE 会自行重建的索引和缓存。下次打开时每个项目会重新建立索引。";
+"devjunk.info.xcode-caches" = "Xcode 保留的临时文件。下次运行时 Xcode 会重新生成。";
+"devjunk.info.xcode-documentation-cache" = "Xcode 下载的 Apple 文档。浏览文档时会重新下载。";
+"devjunk.info.xcode-test-devices" = "Xcode 为并行运行测试而创建的模拟器副本。只在没有测试运行时移除。";
+"devjunk.info.homebrew-cache" = "Homebrew 下载的安装文件。重新安装软件包时 Homebrew 会重新下载。";
+"devjunk.info.deno-cache" = "Deno 下载的模块。下次运行 Deno 项目时会重新下载。";
+"devjunk.info.vscode-cache" = "Visual Studio Code 保留的临时文件。再次打开 VS Code 时会重新创建。不会列出设置。";
+"devjunk.info.cursor-cache" = "Cursor 编辑器保留的临时文件。再次打开 Cursor 时会重新创建。";
+"devjunk.info.zed-cache" = "Zed 编辑器保留的临时文件。再次打开 Zed 时会重新创建。";
+"devjunk.info.playwright-browsers" = "Playwright 为自动化测试下载的浏览器。在运行 npx playwright install 重新下载之前，测试会失败。";
+"devjunk.search" = "搜索工具或文件";
+"devjunk.filterEmpty" = "没有与此搜索或过滤条件匹配的工具。";
+"devjunk.copyPath" = "拷贝路径";
+"devjunk.a11y.selectTool" = "选择 %@ 中的所有项目";
+"devjunk.history" = "清理记录";
+"history.title" = "Emerald 移到废纸篓的项目";
+"history.detail" = "Emerald 移到废纸篓的项目，以及废纸篓为每个项目给出的位置。只显示记录了该位置的移动。访达可能不会为这些项目提供“放回原处”；此处的恢复会确认仍是同一项目，并且绝不替换任何内容。";
+"history.empty" = "暂无内容。今后 Emerald 移到废纸篓的项目会显示在这里。";
+"history.original" = "原位置：%@";
+"history.trashPath" = "废纸篓中：%@";
+"history.moved" = "移动于 %@";
+"history.kind.folder" = "文件夹";
+"history.kind.file" = "文件";
+"history.status.inTrash" = "仍在废纸篓中";
+"history.status.notInTrash" = "已不在废纸篓中";
+"history.status.different" = "废纸篓中有同名的其他项目";
+"history.status.unreachable" = "macOS 不允许 Emerald 检查废纸篓";
+"history.status.restored" = "已由 Emerald 放回";
+"history.noPermission" = "没有覆盖其原位置的已存文件夹权限";
+"history.restore" = "恢复…";
+"history.confirm.title" = "要放回此项目吗？";
+"history.confirm.message" = "Emerald 会将其从废纸篓移回 %@。不会替换那里的任何内容。";
+"history.confirm.restore" = "恢复";
+"history.outcome.restored" = "已放回原处。";
+"history.outcome.notInTrash" = "未恢复：它已不在废纸篓中。";
+"history.outcome.different" = "未恢复：废纸篓中现在是另一个项目。";
+"history.outcome.occupied" = "未恢复：原位置已存在其他内容。未替换任何内容。";
+"history.outcome.outside" = "未恢复：没有覆盖原位置的已存文件夹权限，或路径中有链接。";
+"history.outcome.unreachable" = "未恢复：macOS 不允许 Emerald 将项目移出废纸篓。请使用“在访达中显示”并将其拖回。";
+"history.outcome.failed" = "未恢复：无法移动。未更改任何内容。";
+"history.done" = "完成";
+"devprojects.intro" = "在你选择的项目文件夹中查找构建文件夹和已下载的依赖项。正在使用或在所选时间内有更改的项目会被排除。";
+"devprojects.noFolder" = "请选择存放项目的文件夹，然后扫描。";
+"devprojects.ready" = "已准备好扫描所选文件夹。";
+"devprojects.scanning" = "正在查找项目…";
+"devprojects.failed" = "无法扫描项目文件夹。请检查访问权限后重试。";
+"devprojects.folder" = "项目文件夹";
+"devprojects.noFolderChosen" = "未选择文件夹";
+"devprojects.chooseFolder" = "选择文件夹…";
+"devprojects.stale" = "未使用时长";
+"devprojects.stale.1m" = "1 个月";
+"devprojects.stale.3m" = "3 个月";
+"devprojects.stale.6m" = "6 个月";
+"devprojects.stale.12m" = "12 个月";
+"devprojects.stale.24m" = "2 年";
+"devprojects.stale.all" = "全部显示";
+"devprojects.scan" = "扫描项目";
+"devprojects.summary" = "%1$d 个项目 · %2$@";
+"devprojects.sizeMeaning" = "此处大小为当前占用的磁盘空间。检查中列出的是文件大小，对于稀疏或克隆文件可能更大。";
+"devprojects.search" = "搜索项目";
+"devprojects.sort.size" = "从大到小";
+"devprojects.sort.name" = "名称";
+"devprojects.sort.leastRecent" = "最久未更改";
+"devprojects.empty" = "在符合此条件的项目中未找到可移除的构建文件夹。";
+"devprojects.review" = "检查";
+"devprojects.partial" = "部分文件夹过大未能遍历，结果可能不完整。";
+"devprojects.processUnavailable" = "无法检查正在运行的应用，仅以 Git 锁判断项目是否正在使用。";
+"devprojects.a11y.selectProject" = "选择 %@ 中的所有文件夹";
+"devprojects.reason.recent" = "最近有更改 — 移除前请先确认";
+"devprojects.reason.tooBig" = "过大，无法检查最近的更改 — 移除前请先确认";
+"devprojects.a11y.none" = "未选择";
+"devprojects.a11y.some" = "部分已选择";
+"devprojects.a11y.all" = "全部已选择";
+"devprojects.modified" = "修改于 %@";
+"devprojects.rebuild" = "重新生成：%@";
+"devprojects.rebuild.guidance" = "可通过项目常用的构建或安装步骤重新生成。";
+"devprojects.atLeast" = "至少 %@";
+"devprojects.safe" = "可安全清理";
+"devprojects.checkFirst" = "请先确认";
+"devprojects.review.title" = "检查项目文件夹";
+"devprojects.review.admitted" = "已选 %2$d 个文件夹中有 %1$d 个可以清理 · %3$@";
+"devprojects.result.partial" = "部分文件夹在检查后发生了更改或正在使用，因此未清理。其他内容均未更改。请重新扫描后再检查。";
+"devprojects.result.recovery" = "部分文件夹无法安全放回，已原样保留在原位置旁边。请查看“为你保留以便恢复的文件夹”。";
+"devprojects.recovery.title" = "为你保留以便恢复的文件夹";
+"devprojects.recovery.detail" = "清理时无法安全地将这些文件夹放回，因此将它们原样保留在原位置旁边的隐藏文件夹中。没有删除任何内容，也没有移到废纸篓。请在访达中显示每个文件夹，准备好后将其移回原处。";
+"devprojects.recovery.original" = "原位置：%@";
+"devprojects.recovery.kept" = "保留位置：%@";
+"devprojects.recovery.show" = "在访达中显示";
+"devprojects.recovery.resolve" = "标记为已恢复";
+"devprojects.review.checking" = "正在检查所选文件夹…";
+"devprojects.reason.sizePartial" = "过大，无法完整计量 — 移除前请检查";
+"devprojects.review.progress" = "已检查 %@ 个项目…";
+"devprojects.review.sizeNote" = "大小为刚刚检查的各文件夹中文件的大小。与其他文件夹共享或克隆的文件可能释放的空间更少。";
+"devprojects.review.deleteNote" = "立即删除的文件夹无法恢复。";
+"devprojects.review.rebuildNote" = "各项目会通过常规的构建或安装步骤重新生成这些文件夹。";
+"devprojects.review.trashNote" = "“请先确认”文件夹以及太大而无法立即删除的文件夹会移到废纸篓；清倒废纸篓后才会释放空间。";
+"devprojects.review.none" = "所选文件夹中目前没有可以清理的项目。";
+"devprojects.review.moveCount" = "将 %d 个移到废纸篓";
+"devprojects.review.deleteCount" = "删除 %d 个";
+"devprojects.review.cleanCount" = "清理 %d 个";
+"devprojects.review.toTrash" = "移到废纸篓";
+"devprojects.review.toTrash.large" = "太大，移到废纸篓";
+"devprojects.review.failed" = "无法检查所选文件夹。请重新扫描后再试。";
+"devprojects.refusal.notAllowed" = "不是 Emerald 能验证的构建文件夹 — 保留";
+"devprojects.refusal.protected" = "包含 Terraform 状态、机密信息或代码仓库 — 保留";
+"devprojects.refusal.inUse" = "项目正在使用 — 保留";
+"devprojects.refusal.changed" = "扫描后已更改 — 请重新扫描";
+"devprojects.refusal.tooLarge" = "超过 200 万个项目，移动前无法验证 — 请用项目自带的工具删除";
+"devprojects.refusal.unverifiable" = "无法检查 — 保留";
+"devprojects.moving" = "正在清理…";
+"devprojects.move.inUse" = "未清理任何内容：有项目正在使用。请退出正在使用它的应用，然后重新检查。";
+"devprojects.move.unverifiable" = "未清理任何内容：无法检查正在运行的应用。";
+"devprojects.move.refused" = "未清理任何内容。";
+
+/* Exclusions in results */
+"exclusions.hidden.count" = "已隐藏你排除的 %lld 个项目。可在“设置 › 排除列表”中管理。";
+"exclusions.badge" = "已排除";
+"exclusions.badge.help" = "此项目已被你排除，因此无法选择。可在“设置 › 排除列表”中管理。";
+"malware.excluded.short" = "已由你排除：仅显示，不隔离";
+"malware.excluded.detail" = "你已排除此文件。它仍会列出以便你知晓，但在“设置 › 排除列表”中移除排除之前无法隔离。";
+"malware.excluded.count" = "已排除 %lld 项：仅显示，不可选择";
+"applications.feedback.excluded" = "此应用已被排除。如需卸载，请先在“设置 › 排除列表”中移除。";
+
+/* Large Files: VM and model summary */
+"largeOldFiles.skipped.virtualMachine" = "这是虚拟机。其磁盘文件构成一台机器，因此不会单独列出其中的文件；请在对应的 App 中管理。";
+"largeOldFiles.skipped.partialSize" = "至少 %@ · 部分内容无法读取";
+"largeOldFiles.skipped.scope" = "仅检查你选择的文件夹。该文件夹之外的模型和虚拟机不包括在内。";
+
+/* Overview */
+"overview.title" = "概览";
+"quickClean.scanning" = "正在检查可以安全清理的项目…";
+"quickClean.result.found" = "可安全清理 %@";
+"quickClean.result.none" = "目前没有可安全清理的项目";
+"quickClean.excluded" = "仅包含应用会重新生成的项目。标记为“请先确认”的项目和个人文件（大文件、重复文件、下载文件、相似图片）不包含在内。";
+"quickClean.category.appCaches" = "应用缓存";
+"quickClean.category.appLogs" = "应用日志";
+"quickClean.category.developer" = "开发者缓存和构建产物";
+"quickClean.items" = "%d 个项目";
+"quickClean.items.one" = "1 个项目";
+"quickClean.total" = "合计";
+"quickClean.skipped" = "因应用正在运行而跳过";
+"quickClean.cleanAll" = "清理安全项目";
+"overview.subtitle" = "查看 Mac 存储空间被什么占用，以及各工具找到了什么";
+"overview.disk.used" = "已用 %1$@";
+"overview.disk.ofTotal" = "共 %1$@";
+"overview.disk.capacity" = "共 %1$@";
+"overview.disk.free" = "可用 %1$@";
+"overview.disk.unavailable" = "macOS 未报告此磁盘的容量。请稍后再试。";
+"overview.disk.bar" = "磁盘使用情况";
+"overview.found.title" = "在你选择的文件夹中找到";
+"overview.badge.review" = "先检查";
+"overview.badge.partial" = "部分结果";
+"overview.row.openHelp" = "打开%1$@";
+"overview.row.scan" = "扫描";
+"overview.row.notScanned" = "尚未扫描";
+"overview.row.items" = "找到 %1$ld 项";
+"overview.everythingElse" = "其他";
+"overview.everythingElse.detail" = "尚未被任何工具归类的已用空间：你的文稿、应用自身的数据、macOS 和系统数据。";
+"overview.free" = "可用";
+"overview.free.detail" = "可用于新文件的空间（以 macOS 为准）";
+"overview.footnote" = "已用和可用空间来自 macOS，与系统设置一致。上方大小来自本次会话中扫描你所选文件夹的结果；两个工具找到同一个文件时只计算一次。点按某一行会打开对应工具；此页面不会移除任何内容。";
+
+/* VoiceOver scan announcements */
+"a11y.scan.started" = "%1$@ 扫描已开始";
+"a11y.scan.finished" = "%1$@ 扫描已完成";
+"a11y.scan.finishedSummary" = "%1$@ 扫描已完成。%2$@";
+"a11y.scan.stopped" = "%1$@ 扫描已停止";
+"a11y.scan.failed" = "%1$@ 扫描未能完成";
+"a11y.clean.started" = "%1$@：正在处理所选项目";
+"a11y.clean.finished" = "%1$@：已完成。请在摘要中查看变化。";
+"a11y.scan.summary" = "找到 %1$ld 项，%2$@";
+
+/* Dev Junk › Projects: developer tool leftovers */
+"devleftovers.title" = "开发工具遗留的项目";
+"devleftovers.explain" = "仅供你检查。Emerald Core 无法判断是否有其他应用正在使用这些文件夹，因此绝不会选择或移除它们。请用“在 Finder 中显示”查看并自行移除。";
+"devleftovers.kind.orphanedWorktree" = "仓库已不再登记的 Git worktree";
+"devleftovers.kind.vsCodeWorkspace" = "VS Code 编辑器数据和聊天";
+"devleftovers.kind.cursorWorkspace" = "Cursor 编辑器数据和聊天";
+"devleftovers.evidence.worktree" = "仓库条目已缺失：%@";
+"devleftovers.evidence.editor" = "为 %@ 打开，该文件夹已不存在";
+"devleftovers.reveal" = "在 Finder 中显示";
+"devleftovers.inUse" = "被 Git 锁定、正在使用而未列出的孤立 worktree：%d 个";
+
+/* Overview: figures from an earlier launch */
+"overview.badge.previous" = "上次会话";
+"overview.row.scanAgain" = "重新扫描以查看";
+"overview.previous.note" = "上次会话的数字来自之前的启动。条形图以淡色显示，重新扫描之前无法从中选择任何内容。";
+
+/* Cleanup History in the View menu */
+"history.menu" = "清理记录…";
+
+/* Duplicates: keeper choice and row accessibility */
+"duplicates.keeper.choose" = "保留此副本";
+"duplicates.keeper.choose.a11y" = "保留此副本：%@";
+"duplicates.a11y.select" = "选择以移到废纸篓";
+"duplicates.a11y.deselect" = "取消选择";
+"duplicates.a11y.role.keeper" = "保留的副本";
+"duplicates.a11y.role.selected" = "已选择移到废纸篓";
+"duplicates.a11y.role.copy" = "重复副本";
+"duplicates.a11y.hint.keeper" = "此副本会保留，无法选择。";
+"duplicates.a11y.hint.toggle" = "将此副本加入或移出废纸篓选择。";
+
+/* Large Files: AI model rows */
+"largeOldFiles.badge.inUse" = "使用中";
+"largeOldFiles.model.inUse.detail" = "要移动此模型，请先退出 %@。";
+"largeOldFiles.model.detail" = "通过 %@ 下载的 AI 模型。整个模型会移到废纸篓，应用可能需要重新下载。";
+
+/* Settings: open at login */
+"settings.general.openAtLogin" = "登录时打开";
+"settings.general.openAtLogin.description" = "登录时打开 Emerald Core。它不会自行扫描或清理。";
+"settings.general.openAtLogin.approval" = "请在“系统设置” › “通用” › “登录项”中允许 Emerald Core。";
+
+/* Dev Junk and App Caches: one item */
+
+/* Large Files: one file to review */
+"largeOldFiles.a11y.deleteSelected.one" = "检查移到废纸篓的1个选定文件，%@";
+
+/* Shortcuts and Spotlight (App Intents) */
+"intent.scanForJunk.title" = "扫描垃圾文件";
+"intent.scanForJunk.description" = "打开 Emerald Core 的系统垃圾并开始扫描。在你检查并确认之前，不会选择或移动任何内容。";
+"intent.reviewApp.title" = "检查 App";
+"intent.reviewApp.description" = "在 Emerald Core 的应用程序中显示此 App。这里不会移除任何内容。";
+"intent.reviewApp.app" = "App";
+
+/* Design system (2026-10-30) */
+"common.moreInfo" = "更多信息";
+"overview.hero.found" = "工具找到的空间：%@";
+"overview.hero.meta" = "本次已扫描 %1$ld/%2$ld 个工具";
+"overview.hero.empty.title" = "尚未扫描";
+"overview.hero.empty.detail" = "“全部扫描”会一次检查系统垃圾和开发垃圾中应用会重新生成的项目。大文件和旧文件、重复副本和应用程序在各自的工具中检查。";
+"common.details" = "详细信息";
+"history.subtitle" = "Emerald 移动的项目及其当前位置";
+"history.empty.title" = "暂无内容";
+"history.empty.detail" = "今后 Emerald 移到废纸篓的项目会显示在这里。";
+"history.result.count" = "已记录的项目：%ld 个";
+"history.result.restoreBelow" = "如有需要，可在下方恢复";
+"malware.reason.contentSignature" = "内容签名匹配";
+"malware.reason.platformTrust" = "平台信任检查拒绝";
+"malware.reason.behavioralRisk" = "行为风险匹配";
+"malware.reason.platformDefinition" = "平台定义匹配";
+"malware.reason.definition" = "定义匹配";
+"malware.confidence.low" = "低";
+"malware.confidence.medium" = "中";
+"malware.confidence.high" = "高";
+"malware.status.clean" = "未发现问题";
+"malware.status.threatsFound" = "发现威胁";
+"malware.status.incomplete" = "不完整";
+"malware.terminal.completed" = "已完成";
+"malware.terminal.partial" = "部分完成";
+"malware.terminal.cancelled" = "已取消";
+"malware.terminal.unsupported" = "不支持";
+"malware.type.adware" = "广告软件";
+"malware.type.malware" = "恶意软件";
+"malware.type.pua" = "可能不需要的应用";
+"malware.type.trojan" = "木马";
+"malware.type.ransomware" = "勒索软件";
+"malware.type.browserHijacker" = "浏览器劫持程序";
+"malware.type.suspiciousAgent" = "可疑代理";
+"malware.type.cryptominer" = "加密货币挖矿程序";
+"malware.signal.behavioralHeuristic" = "行为启发式";
+"malware.signal.emeraldSignature" = "Emerald 签名";
+"malware.action.notAllowed" = "不允许此操作";
+"malware.action.remediationFailed" = "处理失败";
+"malware.action.findingUnavailable" = "检测项不可用";
+"malware.review.itemUnavailable" = "项目不可用";
+"malware.review.identityChanged" = "项目已更改";
+"malware.review.destinationOccupied" = "恢复位置已被占用";
+"malware.review.ignoreUnsupported" = "无法忽略";
+"malware.review.ignoreStateUnavailable" = "无法确认忽略状态";
+"malware.review.metadataRetained" = "已保留恢复信息";
+"malware.review.operationFailed" = "操作失败";
+"malware.label.detected" = "检测到的项目 %d";
+"malware.label.detected.plain" = "检测到的项目";
+"malware.label.quarantined" = "已隔离的项目 %d";
+"malware.label.quarantined.plain" = "已隔离的项目";
+
+/* Project Security */
+"sidebar.item.projectSecurity" = "项目安全";
+"projectSecurity.title" = "项目安全";
+"projectSecurity.subtitle" = "对项目文件夹的只读检查";
+"projectSecurity.info" = "在你选择的文件夹的当前文件中查找泄露的机密、危险的安装脚本和设置；如果你同意，还会检查锁定文件中依赖项版本的已知漏洞。只读取：不更改文件夹中的任何内容，不运行命令，也不读取 Git 历史。";
+"projectSecurity.folder" = "项目文件夹";
+"projectSecurity.noFolderChosen" = "未选择文件夹";
+"projectSecurity.chooseFolder" = "选择文件夹…";
+"projectSecurity.panel" = "选择要检查的项目文件夹。";
+"projectSecurity.noFolder" = "选择要检查的项目文件夹";
+"projectSecurity.ready" = "可以检查此文件夹";
+"projectSecurity.readOnly" = "只读取文件，不更改也不运行任何内容。";
+"projectSecurity.scan" = "安全检查";
+"projectSecurity.scanning" = "正在检查项目…";
+"projectSecurity.progress.listing" = "找到 %@ 个文件";
+"projectSecurity.progress.reading" = "已检查 %1$@ / %2$@ 个文件";
+"projectSecurity.failed" = "无法检查该文件夹。请重新选择或再试一次。";
+"projectSecurity.summary" = "高 %1$d，中 %2$d，低 %3$d，需确认 %4$d";
+"projectSecurity.count" = "%1$@ %2$d";
+"projectSecurity.empty" = "未发现问题";
+"projectSecurity.empty.detail" = "仅针对当前文件。未检查 Git 历史和不支持的锁定文件。";
+"projectSecurity.showIgnored" = "显示已忽略的 %d 项";
+"projectSecurity.testCode" = "测试代码";
+"projectSecurity.testCode.group" = "测试代码（%d）";
+"projectSecurity.testCode.detail" = "位于测试和测试数据中，常为示例值，因此降低一级，且不计入上方数量。";
+"projectSecurity.ignored" = "已忽略";
+"projectSecurity.note.currentFiles" = "仅当前文件 · 不读取 Git 历史";
+"projectSecurity.note.skipped" = "已跳过 %1$d 个大型或二进制文件和 %2$d 个生成的文件夹";
+"projectSecurity.note.truncated" = "仅显示前 2,000 条结果";
+"projectSecurity.deps.none" = "软件包：没有支持的锁定文件";
+"projectSecurity.deps.declined" = "软件包：未检查（未允许发送）";
+"projectSecurity.deps.asking" = "软件包：等待你的确认";
+"projectSecurity.deps.checking" = "软件包：正在 OSV.dev 上检查…";
+"projectSecurity.deps.checked" = "软件包：已检查 %1$d 个 · %2$d 个有漏洞";
+"projectSecurity.deps.partial" = "仅部分检查";
+"projectSecurity.deps.offline" = "软件包：未检查（离线）";
+"projectSecurity.deps.failed" = "软件包：未检查（OSV.dev 无响应）";
+"projectSecurity.deps.allow" = "允许…";
+"projectSecurity.deps.retry" = "重试";
+"projectSecurity.deps.unsupported" = "不支持：%@";
+"projectSecurity.severity.high" = "高";
+"projectSecurity.severity.medium" = "中";
+"projectSecurity.severity.low" = "低";
+"projectSecurity.severity.needsReview" = "需确认";
+"projectSecurity.category.all" = "全部";
+"projectSecurity.category.secret" = "机密";
+"projectSecurity.category.dependency" = "软件包";
+"projectSecurity.category.pattern" = "风险模式";
+"projectSecurity.git.tracked" = "被 Git 跟踪";
+"projectSecurity.git.localOnly" = "仅本地";
+"projectSecurity.git.unknown" = "Git 状态未知";
+"projectSecurity.falsePositive.low" = "低";
+"projectSecurity.falsePositive.medium" = "中";
+"projectSecurity.falsePositive.high" = "高";
+"projectSecurity.detail.location" = "位置";
+"projectSecurity.detail.reason" = "原因";
+"projectSecurity.detail.fix" = "修复方法";
+"projectSecurity.detail.evidence" = "所在行（已遮盖）";
+"projectSecurity.detail.rule" = "规则";
+"projectSecurity.detail.falsePositive" = "误报可能性";
+"projectSecurity.reveal" = "在访达中显示";
+"projectSecurity.open" = "在编辑器中打开";
+"projectSecurity.ignore" = "忽略此项";
+"projectSecurity.unignore" = "重新显示";
+"projectSecurity.spokenLocation" = "%1$@，第 %2$d 行";
+"projectSecurity.consent.title" = "要使用 OSV.dev 检查依赖项吗？";
+"projectSecurity.consent.body" = "仅将每个软件包的生态系统、名称和版本发送到 Google 运营的公开漏洞数据库 OSV.dev。";
+"projectSecurity.consent.note" = "不发送源代码、文件路径或项目名称。你可以随时在“设置 › 权限”中关闭此功能。";
+"projectSecurity.consent.send" = "发送";
+"projectSecurity.consent.dontSend" = "不发送";
+"settings.osv.section" = "在线查询";
+"settings.osv.title" = "在 OSV.dev 上检查依赖项";
+"settings.osv.detail" = "项目安全仅发送软件包的生态系统、名称和版本。在你允许之前保持关闭。";
+"projectSecurity.secret.problem" = "文件中有密钥或令牌";
+"projectSecurity.secret.generic.problem" = "文件中有看起来像机密的字符串";
+"projectSecurity.secret.file.problem" = "项目中有证书或密钥包文件";
+"projectSecurity.secret.reason.tracked" = "Git 会跟踪此文件，因此任何拥有该仓库的人都能读取它。";
+"projectSecurity.secret.reason.localOnly" = "Git 未跟踪此文件；只有能读取这台 Mac 上文件的人和应用才能看到。";
+"projectSecurity.secret.reason.unknown" = "无法检查 Git 状态，因此它可能已被共享。";
+"projectSecurity.secret.generic.reason" = "仅根据值的名称和形式找到。请确认它是否真的是机密。";
+"projectSecurity.secret.fix" = "吊销该值并重新签发，然后保存在环境变量或钥匙串中。";
+"projectSecurity.secret.file.fix" = "将密钥包放在项目文件夹和 Git 之外；如已共享，请更换。";
+"projectSecurity.dependency.problem" = "%1$@ %2$@ 存在已知漏洞";
+"projectSecurity.dependency.reason" = "OSV.dev 公告：%@";
+"projectSecurity.dependency.fix" = "请更新到 %@ 或更高版本。";
+"projectSecurity.dependency.fix.unknown" = "阅读公告并更新到已修复的版本。";
+"projectSecurity.rule.install-script-remote-exec.problem" = "安装脚本会下载并运行代码";
+"projectSecurity.rule.install-script-remote-exec.reason" = "npm 每次安装都会运行此脚本，因此控制该地址的人可以在每台安装该项目的机器上运行代码。";
+"projectSecurity.rule.install-script-remote-exec.fix" = "将脚本放入仓库或用校验和固定，并自行运行，而不是在安装钩子中运行。";
+"projectSecurity.rule.pipe-to-shell.problem" = "下载内容被直接传给 shell 运行";
+"projectSecurity.rule.pipe-to-shell.reason" = "下载的内容未经检查就运行，因此被篡改或拦截的文件也会照样运行。";
+"projectSecurity.rule.pipe-to-shell.fix" = "先下载到文件，验证其校验和或签名后再运行。";
+"projectSecurity.rule.obfuscated-exec.problem" = "编码或下载的文本被当作命令运行";
+"projectSecurity.rule.obfuscated-exec.reason" = "运行前先解码或 eval 会隐藏实际运行的内容，这是混入恶意代码的常见手法。";
+"projectSecurity.rule.obfuscated-exec.fix" = "改成普通命令；如果不清楚来源，请删除。";
+"projectSecurity.rule.js-tls-verification-disabled.problem" = "Node.js 连接的证书检查已关闭";
+"projectSecurity.rule.js-tls-verification-disabled.reason" = "不检查证书时，网络路径上的任何人都能读取或篡改通信。";
+"projectSecurity.rule.js-tls-verification-disabled.fix" = "删除此设置，改为信任所需的证书颁发机构（例如 NODE_EXTRA_CA_CERTS）。";
+"projectSecurity.rule.tls-verification-disabled.problem" = "证书检查已关闭";
+"projectSecurity.rule.tls-verification-disabled.reason" = "不检查证书时，网络路径上的任何人都能读取或篡改通信。";
+"projectSecurity.rule.tls-verification-disabled.fix" = "删除此设置，改为将所需证书添加到受信任的存储中。";
+"projectSecurity.rule.insecure-registry.problem" = "软件包来自未经验证 HTTPS 的注册表";
+"projectSecurity.rule.insecure-registry.reason" = "明文 HTTP、trusted-host 或关闭校验和的设置会让软件包在传输中被替换。";
+"projectSecurity.rule.insecure-registry.fix" = "使用 https:// 注册表，并保持校验和验证开启。";
+"projectSecurity.rule.extra-index-url.problem" = "pip 混用了公共索引和额外索引";
+"projectSecurity.rule.extra-index-url.reason" = "pip 会从任一索引中选取最高版本，因此与私有包同名的公共包可能被装上（依赖混淆）。";
+"projectSecurity.rule.extra-index-url.fix" = "只使用一个代理公共索引的索引，或用 --require-hashes 固定哈希。";
+"projectSecurity.rule.unpinned-git-dependency.problem" = "Git 依赖未固定到某个提交";
+"projectSecurity.rule.unpinned-git-dependency.reason" = "分支或标签可能移动，之后安装时可能得到与你审查过的不同的代码。";
+"projectSecurity.rule.unpinned-git-dependency.fix" = "将依赖固定到完整的提交哈希。";
+"projectSecurity.rule.actions-pr-target-checkout.problem" = "pull_request_target 工作流检出了拉取请求的代码";
+"projectSecurity.rule.actions-pr-target-checkout.reason" = "pull_request_target 会带着仓库的机密和写入令牌运行；在其中运行分叉的代码可能泄露它们。";
+"projectSecurity.rule.actions-pr-target-checkout.fix" = "在 pull_request 工作流中构建贡献者代码，或不要运行检出的代码。";
+"projectSecurity.rule.actions-script-injection.problem" = "工作流把不可信的事件文本放进了脚本";
+"projectSecurity.rule.actions-script-injection.reason" = "标题、正文和分支名可由任何打开议题或拉取请求的人决定，并会作为 shell 脚本的一部分运行。";
+"projectSecurity.rule.actions-script-injection.fix" = "通过环境变量传递该值，并在脚本中加引号。";
+"projectSecurity.rule.actions-unpinned-action.problem" = "第三方 action 未固定到某个提交";
+"projectSecurity.rule.actions-unpinned-action.reason" = "v1 这样的标签可能被移到新代码上，而新代码会带着工作流的机密运行。";
+"projectSecurity.rule.actions-unpinned-action.fix" = "将 action 固定到完整的提交哈希，并在注释中注明版本。";
+"projectSecurity.rule.actions-write-all.problem" = "工作流授予了所有写入权限";
+"projectSecurity.rule.actions-write-all.reason" = "包括第三方 action 在内的每一步都会拿到可以推送代码和更改发布的令牌。";
+"projectSecurity.rule.actions-write-all.fix" = "只授予作业需要的权限，例如 contents: read。";
+"projectSecurity.rule.js-dynamic-exec.problem" = "代码运行了运行时拼接的字符串";
+"projectSecurity.rule.js-dynamic-exec.reason" = "只要字符串的任何部分来自外部，就可能运行任意代码或命令。静态检查无法判断其来源。";
+"projectSecurity.rule.js-dynamic-exec.fix" = "避免使用 eval 和 new Function；以数组形式传递命令参数（execFile 或 spawn），不要拼接字符串。";
+"projectSecurity.rule.python-shell-exec.problem" = "Python 运行了运行时拼接的 shell 命令或代码";
+"projectSecurity.rule.python-shell-exec.reason" = "只要命令的任何部分来自外部，就可能运行其他命令。静态检查无法判断其来源。";
+"projectSecurity.rule.python-shell-exec.fix" = "不使用 shell=True，以列表形式传递参数，并避免使用 eval 和 exec。";
+"projectSecurity.rule.python-unsafe-deserialization.problem" = "Python 以不安全的格式加载对象";
+"projectSecurity.rule.python-unsafe-deserialization.reason" = "pickle、marshal 和没有安全加载器的 yaml.load 在加载不可信数据时可能运行代码。";
+"projectSecurity.rule.python-unsafe-deserialization.fix" = "使用 JSON 或 yaml.safe_load；pickle 只用于你自己创建的数据。";
+"projectSecurity.rule.env-file-tracked.problem" = "环境文件被 Git 跟踪";
+"projectSecurity.rule.env-file-tracked.reason" = ".env 文件通常包含密码和密钥；一旦提交，即使之后删除也会留在历史中。";
+"projectSecurity.rule.env-file-tracked.fix" = "将其从 Git 中移除（git rm --cached），添加到 .gitignore，并更改其中的值。";
+
+/* AI Workspace */
+"sidebar.item.aiWorkspace" = "AI 工作区";
+"aiWorkspace.title" = "AI 工作区";
+"aiWorkspace.subtitle" = "按项目查看 AI 编程工具存放会话的位置。可将所选记录移到废纸篓。";
+"aiWorkspace.info" = "只读取每个会话文件的开头，以获取文件夹、时间、分支和版本。不读取对话、提示词和代码，也不发送任何内容。只有你选择的记录会在确认一次后移到废纸篓；登录和设置文件不会被触碰。";
+"aiWorkspace.folder.none" = "未选择";
+"aiWorkspace.choose" = "选择…";
+"aiWorkspace.hiddenHint" = "如果面板中看不到 .claude、.codex 等隐藏文件夹，请按 ⌘⇧.（句号）。";
+"aiWorkspace.editors.on" = "VS Code、Cursor 和 Windsurf 通过你的资源库访问权限读取。";
+"aiWorkspace.editors.off" = "在系统垃圾或开发垃圾中允许访问资源库后，会显示 VS Code、Cursor 和 Windsurf。";
+"aiWorkspace.noFolder" = "选择 AI 工具的会话文件夹";
+"aiWorkspace.noFolder.detail" = "Claude Code 存放在主文件夹的 .claude 中，Codex 存放在 .codex 中。";
+"aiWorkspace.ready" = "已准备好读取会话文件夹";
+"aiWorkspace.ready.detail" = "只读取每个文件的开头，不发送任何内容。";
+"aiWorkspace.chooseFolder" = "选择文件夹…";
+"aiWorkspace.scan" = "检查";
+"aiWorkspace.scanning" = "正在读取会话文件夹…";
+"aiWorkspace.failed" = "无法读取所选文件夹。";
+"aiWorkspace.empty" = "没有找到会话";
+"aiWorkspace.empty.detail" = "所选文件夹中没有 Claude Code 或 Codex 会话。";
+"aiWorkspace.summary" = "找到 %d 个项目";
+"aiWorkspace.chip" = "%1$@ · %2$@ · %3$@";
+"aiWorkspace.filter.all" = "全部";
+"aiWorkspace.filter.missing" = "项目已不存在";
+"aiWorkspace.filter.unknown" = "无法检查";
+"aiWorkspace.filter.unused" = "6 个月以上未使用";
+"aiWorkspace.unknown.note" = "有 %d 个项目无法检查。允许访问项目所在的上级文件夹即可检查。";
+"aiWorkspace.allowParent" = "允许文件夹…";
+"aiWorkspace.devJunk" = "在开发垃圾中清理构建和临时文件";
+"aiWorkspace.review" = "检查";
+"aiWorkspace.worktrees" = "仓库已不再记录的 Codex worktree：%1$d 个 · %2$@";
+"aiWorkspace.emptyFolder" = "为 %@ 选择的文件夹中没有会话";
+"aiWorkspace.presence.present" = "项目文件夹存在";
+"aiWorkspace.presence.missing" = "项目文件夹已不存在";
+"aiWorkspace.presence.unknown" = "无法检查项目文件夹";
+"aiWorkspace.badge.missing" = "已不存在";
+"aiWorkspace.badge.unknown" = "无法检查";
+"aiWorkspace.detail.location" = "文件夹";
+"aiWorkspace.detail.presence" = "状态";
+"aiWorkspace.detail.branch" = "最近的分支";
+"aiWorkspace.detail.sessions" = "会话";
+"aiWorkspace.usage" = "%1$@ · %2$@ · 最近活动 %3$@";
+"aiWorkspace.session.started" = "开始于 %@";
+"aiWorkspace.session.modified" = "最后使用于 %@";
+"aiWorkspace.inUse" = "可能正在使用";
+"aiWorkspace.editorRunning" = "%@ 正在运行，无法选择";
+"aiWorkspace.moreSessions" = "还有 %d 个会话未列出";
+"aiWorkspace.purpose.sessions" = "用于继续对话。";
+"aiWorkspace.purpose.editor" = "此文件夹的编辑器状态和聊天记录。";
+"folderAccess.panel.hidden" = "请选择 AI 工具的文件夹，例如 .claude 或 .codex。隐藏文件夹已显示。";
+
+/* Result summaries */
+"result.details" = "详细信息";
+"error.plain.scanFailed" = "扫描未能完成。请重试，或重新选择文件夹。";
+"error.plain.cleanupFailed" = "没有再移动任何项目。请重新扫描后再试。";
+"error.plain.notAllowed" = "此处不允许此操作。请重新扫描，查看可以做什么。";
+"error.plain.unavailable" = "无法读取。请确认它仍在原处，然后重新扫描。";
+"error.plain.changed" = "扫描后有内容发生了变化。请重新扫描。";
+"error.plain.notFound" = "它已不在原处。请重新扫描。";
+"error.plain.internal" = "出现了问题。请重试。";
+"result.scanFailed.title" = "扫描未能完成";
+"result.nothingToDo" = "无需操作";
+"result.note.someUnchecked" = "有些文件未能检查";
+"result.uncheckedReasons" = "未能检查的原因";
+"scanIssue.plain.tooLarge" = "文件过大，已跳过";
+"scanIssue.plain.limit" = "检查达到了数量或时间上限";
+"scanIssue.plain.archive" = "无法打开的压缩文件";
+"scanIssue.plain.encrypted" = "受密码保护的压缩文件";
+"scanIssue.plain.permission" = "无权读取的文件";
+"scanIssue.plain.unavailable" = "已移动或无法打开的文件";
+"scanIssue.plain.changed" = "检查期间发生变化的文件";
+"scanIssue.plain.longPath" = "路径过长的文件";
+"malware.subtitle.results" = "所选文件夹的检查结果";
+"malware.result.clean" = "未发现威胁";
+"malware.result.threats" = "发现 %d 个威胁";
+"malware.result.filesScanned" = "已检查的文件";
+"malware.result.duration" = "用时";
+"projectSecurity.result.clean" = "未发现问题";
+"projectSecurity.result.items" = "需要检查的项目：%d 个";
+"projectSecurity.result.testCodeNote" = "测试代码中的 %d 个项目已单独列出";
+"projectSecurity.result.showFirst" = "查看最重要的项目";
+"result.chooseBelow" = "请在下方选择项目";
+"systemJunk.result.found" = "可清理的系统垃圾：%@";
+"duplicates.result.found" = "最多可释放 %@";
+"similarImages.result.found" = "可移走的相似照片：%@";
+"largeOldFiles.result.found" = "符合条件的文件：%lld 个，共 %@";
+"downloads.result.found" = "可查看的下载项目：%@";
+"devjunk.result.found" = "可清理的开发缓存：%@";
+"devjunk.result.none" = "没有可清理的开发缓存";
+"brokenprefs.result.clean" = "未发现损坏的偏好设置文件";
+"brokenprefs.result.suspected" = "看起来已损坏的文件：%ld 个";
+"aiWorkspace.result.total" = "AI 编程工具保存的记录：%@";
+"projectSecurity.secret.fix.localOnly" = "此文件不在 Git 中。如果是真实的密钥，只需妥善保管。";
+"projectSecurity.secret.fix.unknown" = "如果是真实的密钥，请不要分享此文件，并妥善保管密钥。";
+"aiWorkspace.chip.empty" = "%@ · 无记录";
+"aiWorkspace.chip.running" = "正在运行";
+"aiWorkspace.a11y.selectTool" = "全部 %@";
+"aiWorkspace.unit.sessions" = "%d 个会话";
+"aiWorkspace.unit.workspaces" = "%d 个工作区";
+"aiWorkspace.settingsGroup" = "主文件夹和设置文件夹（%d）";
+"aiWorkspace.settingsGroup.detail" = "在项目以外的位置开始的会话。";
+"aiWorkspace.noProject" = "无项目信息";
+"aiWorkspace.noProject.detail" = "开头没有写明工作文件夹的会话，以及压缩的 Codex 会话。";
+"aiWorkspace.reveal" = "在访达中显示";
+"aiWorkspace.confirm.group" = "%1$@ · %2$@";
+"aiWorkspace.confirm.resume" = "这些对话将无法再继续。";
+"aiWorkspace.confirm.left" = "所选记录中有 %d 个正在使用或在扫描后已更改，已排除。";
+"aiWorkspace.review.none" = "所选记录现在无法移动：正在使用或在扫描后已更改。请重新扫描。";
+"aiWorkspace.clean.refused" = "未移动任何内容。请重新扫描后再试。";
+
+/* Menu bar */
+"menubar.disk.free" = "可用 %1$@，共 %2$@";
+"menubar.disk.unavailable" = "无法获取磁盘空间";
+"menubar.cleanable" = "可清理空间：%@（上次检查）";
+"menubar.notChecked" = "尚未检查";
+"menubar.openApp" = "打开 Emerald Core";
+"onboarding.menuBar.toggle" = "在菜单栏中显示";
+"onboarding.menuBar.detail" = "一眼看到可用空间。可随时在设置中关闭。";
+
+/* Purge-style cleaning experience (2026-11-19) */
+"sizeCompare.roomFor" = "可容纳%@";
+"sizeCompare.photo.one" = "一张照片";
+"sizeCompare.photo.many" = "%@ 张照片";
+"sizeCompare.song.one" = "一首歌";
+"sizeCompare.song.many" = "%@ 首歌";
+"sizeCompare.app.one" = "一个大型 App";
+"sizeCompare.app.many" = "%@ 个大型 App";
+"sizeCompare.hdMovie.one" = "一部高清电影";
+"sizeCompare.hdMovie.many" = "%@ 部高清电影";
+"sizeCompare.systemUpdate.one" = "一次系统更新";
+"sizeCompare.systemUpdate.many" = "%@ 次系统更新";
+"sizeCompare.movie4K.one" = "一部 4K 电影";
+"sizeCompare.movie4K.many" = "%@ 部 4K 电影";
+"sizeCompare.game.one" = "一款大型游戏";
+"sizeCompare.game.many" = "%@ 款大型游戏";
+"cleaning.ofTotal" = "共 %@";
+"cleanupResult.hero.deleted" = "已立即删除";
+"cleanupResult.hero.trash" = "已移到废纸篓";
+"cleanupResult.hero.mixed" = "已立即删除并移到废纸篓";
+"cleanupResult.doneIn" = "用时 %@";
+"cleanupConfirm.freed.delete" = "将释放 %@";
+"cleanupConfirm.freed.trash" = "将 %@ 移到废纸篓";
+"cleanupConfirm.freed.mixed" = "将 %1$@ 移到废纸篓，将释放 %2$@";
+
+/* Common result header (2026-11-19) */
+"resultHeader.filter.all" = "全部";
+"resultHeader.filter.safe" = "可安全清理";
+"resultHeader.filter.checkFirst" = "请先确认";
+"resultHeader.selectAllSafe" = "选择所有安全项目";
+"resultHeader.selectCheckFirst" = "选择 %lld 个“请先确认”项目（%@）";
+"resultHeader.selectCheckFirst.one" = "选择 1 个“请先确认”项目（%@）";
+"resultHeader.alsoSelectCheckFirst" = "同时选择 %lld 个“请先确认”项目（%@）";
+"resultHeader.alsoSelectCheckFirst.one" = "同时选择 1 个“请先确认”项目（%@）";
+"resultHeader.checkFirst.help" = "“请先确认”项目可能包含你会想保留的内容。清理前请先查看。";
+"resultHeader.items" = "%lld 个项目";
+"resultHeader.items.one" = "1 个项目";
+"resultHeader.toFree" = "将释放 %@";
+"resultHeader.sort.a11y" = "排序：%@";
+"resultHeader.chip.a11y" = "%@，%lld 个项目";
+
+/* Sidebar sizes (2026-11-19) */
+"sidebar.badge.a11y" = "上次检查发现 %@";
+"sidebar.trashMoved" = "Emerald 移到废纸篓（30 天）：%@";
+"sidebar.trashMoved.help" = "这不是废纸篓的大小，而是过去 30 天 Emerald 移到废纸篓的量。清倒废纸篓后，这部分空间才会释放。";
+
+/* Purge's Overview list (2026-11-19) */
+"overview.scanEverything" = "全部扫描";
+"overview.scanEverything.help" = "扫描可安全清理的缓存、日志和开发者缓存。";
+"overview.cleanSafeItems" = "清理安全项目";
+"overview.cleanSafeItems.help" = "扫描可安全清理的内容，并在清理前确认一次。";
+"overview.row.safeToClean" = "%@ 可安全清理";
+"overview.row.nothingSafe" = "没有可安全清理的项目";
+"overview.rest.everythingElse.detail" = "macOS、App 数据和文稿";
+"overview.rest.purgeable" = "可清除";
+"overview.rest.purgeable.detail" = "需要空间时 macOS 会自动释放";
+"overview.rest.purgeable.info" = "需要空间时 macOS 可自行收回的空间：本地 Time Machine 快照、保留在此 Mac 上的 iCloud 文件以及 macOS 管理的缓存。“系统设置”将其计为已用。";
+"overview.rest.free.detail" = "可用于新文件";
+"resultHeader.chip.a11y.one" = "%@，1 个项目";
+"sizeCompare.roomForAfterTrash" = "清倒废纸篓后可容纳%@";
+"storage.review.leftOut" = "所选的 %d 个项目在显示后发生了变化，已排除。";
+"aiWorkspace.sessions.sort" = "会话";
+"aiWorkspace.sessions.sort.size" = "从大到小";
+"aiWorkspace.sessions.sort.date" = "最近使用优先";
+"aiWorkspace.session.subagent" = "子代理运行";
+"aiWorkspace.session.locked" = "已锁定";
+"aiWorkspace.inUse.leftOut" = "%d 个正在使用，已排除";
+"devprojects.skippedInUse.named" = "正在使用，已跳过（%1$d 个）：%2$@";
+"devprojects.skippedRecent.count" = "最近有改动，已隐藏：%d 个";
+"devprojects.showRecent" = "也显示最近有改动的项目";
+"devprojects.subtitle" = "找出一段时间没动过的项目的构建文件夹。";
+"overview.lastScan.segment" = "%@（上次扫描）";
+"update.available.title" = "Emerald Core %@ 已发布";
+"update.available.message" = "当前版本为 %@。请从 Releases 页面下载新版本。";
+"update.upToDate.title" = "Emerald Core 已是最新版本";
+"update.upToDate.message" = "版本 %@ 是最新发布版本。";
+"update.failed.title" = "无法检查更新";
+"update.failed.message" = "无法连接 GitHub。请检查网络连接，或自行打开 Releases 页面查看。";
+"update.openReleases" = "打开 Releases 页面";
+"update.later" = "稍后";

@@ -1,0 +1,207 @@
+/* App Caches explanations shown on this Mac, translated for Emerald Core. The English text in
+   explanations.json (Purge, MIT, © 2026 Jithin Sabu, commit 7ef6695) is the key and the fallback;
+   matching rules and safety tags stay in explanations.json. */
+
+/* adprivacyd */
+"Apple Ad Privacy" = "Apple 広告プライバシー";
+"This is temporary data used by Apple's privacy-focused advertising system. Deleting it is safe and has no effect on your apps or personal data." = "Apple のプライバシー重視の広告システムが使う一時データです。削除しても安全で、アプリや個人データに影響はありません。";
+
+/* akd */
+"Apple Key Service" = "Apple キーサービス";
+"This is used by the Apple background service that handles authentication and security keys. Deleting it can prompt you to re-authenticate." = "認証とセキュリティキーを扱う Apple のバックグラウンドサービスが使います。削除すると再認証を求められることがあります。";
+
+/* amp-library-agent */
+"Apple Music Library" = "Apple Music ライブラリ";
+"Temporary data for your Apple Music library. Nothing is lost, but Apple Music may take a while to rebuild your library view." = "Apple Music ライブラリの一時データです。失われるものはありませんが、Apple Music がライブラリ表示を作り直すのに時間がかかることがあります。";
+
+/* amsaccountsd */
+"App Store Accounts" = "App Store アカウント";
+"This supports the App Store's sign-in and account system. Deleting it can prompt you to sign in to the App Store again." = "App Store のサインインとアカウントの仕組みを支えます。削除すると App Store に再度サインインを求められることがあります。";
+
+/* amsengagementd */
+"App Store Notifications" = "App Store 通知";
+"This folder stores temporary data related to App Store recommendations and notifications. It is completely safe to delete and will be rebuilt automatically." = "App Store のおすすめと通知に関する一時データを保存するフォルダです。削除してもまったく安全で、自動的に作り直されます。";
+
+/* apple-media-services */
+"Apple Media Services" = "Apple メディアサービス";
+"Temporary data for the App Store, Apple TV and Apple Music. Safe to delete; these services rebuild it as needed." = "App Store、Apple TV、Apple Music の一時データです。削除しても安全で、各サービスが必要に応じて作り直します。";
+
+/* apple-python-cache */
+"Apple Python Cache" = "Apple Python キャッシュ";
+"Compiled files for the Python that comes with the macOS developer tools. Safe to delete; Python recreates them when it next runs." = "macOS の開発者ツールに含まれる Python のコンパイル済みファイルです。削除しても安全で、次回の実行時に Python が作り直します。";
+
+/* appleaccountd */
+"Apple ID Service" = "Apple ID サービス";
+"This is used by the service that manages your Apple ID on your Mac. Deleting it can prompt you to sign in to your Apple ID again." = "Mac で Apple ID を管理するサービスが使います。削除すると Apple ID に再度サインインを求められることがあります。";
+
+/* appstoreagent */
+"App Store Agent" = "App Store エージェント";
+"This contains temporary files used by the App Store to manage downloads and updates in the background. It is safe to delete and will be recreated automatically." = "App Store がバックグラウンドでダウンロードとアップデートを管理するための一時ファイルです。削除しても安全で、自動的に作り直されます。";
+
+/* authentication-services */
+"Sign In with Apple" = "Apple でサインイン";
+"This supports the 'Sign in with Apple' feature used by apps and websites. Deleting it can sign you out and require signing in again." = "アプリや Web サイトの「Apple でサインイン」機能を支えます。削除するとサインアウトされ、再度サインインが必要になることがあります。";
+
+/* businessservicesd */
+"Apple Business Services" = "Apple ビジネスサービス";
+"This holds temporary data for Apple's business and organisation account features. It is safe to delete and will be regenerated automatically." = "Apple のビジネス・組織アカウント機能の一時データです。削除しても安全で、自動的に作り直されます。";
+
+/* cache-delete */
+"System Cache Manager" = "システムキャッシュ管理";
+"This is a folder used by macOS itself to manage and clean up other temporary files. It is safe to delete." = "macOS 自身がほかの一時ファイルを管理・整理するためのフォルダです。削除しても安全です。";
+
+/* chrome */
+"Google Chrome" = "Google Chrome";
+"Google Chrome's temporary browsing data, such as website caches and previews. Websites may load a little slower until Chrome rebuilds it." = "Web サイトのキャッシュやプレビューなど、Google Chrome の一時的な閲覧データです。Chrome が作り直すまで Web サイトの表示が少し遅くなることがあります。";
+
+/* chrono */
+"Widgets Cache" = "ウィジェットキャッシュ";
+"Saved snapshots of your desktop and Notification Center widgets. Safe to delete; widgets draw themselves again and may look blank for a moment until they do." = "デスクトップと通知センターのウィジェットの保存されたスナップショットです。削除しても安全で、ウィジェットが再描画されるまで一瞬空白に見えることがあります。";
+
+/* claude-cli-cache */
+"Claude Code Logs" = "Claude Code のログ";
+"Logs that Claude Code writes for its MCP servers, one folder per project. Safe to delete; new logs are written as you use it." = "Claude Code が MCP サーバ用にプロジェクトごとに書き出すログです。削除しても安全で、使うと新しいログが書き込まれます。";
+
+/* cleanmymac */
+"CleanMyMac" = "CleanMyMac";
+"Temporary files stored by CleanMyMac itself. Safe to delete and CleanMyMac will rebuild them automatically." = "CleanMyMac 自身が保存した一時ファイルです。削除しても安全で、CleanMyMac が自動的に作り直します。";
+
+/* cloud-telemetry */
+"Apple Usage Reports" = "Apple 使用状況レポート";
+"This stores temporary data that Apple uses for anonymous usage analytics. Deleting it is completely safe and causes no issues." = "Apple が匿名の使用状況分析に使う一時データです。削除してもまったく安全で、問題は起きません。";
+
+/* cloudkit */
+"iCloud Data Sync" = "iCloud データ同期";
+"Data your Mac uses to sync with iCloud. Nothing is lost from iCloud, but apps must sync again afterwards, which can take time on a slow connection." = "Mac が iCloud と同期するためのデータです。iCloud から失われるものはありませんが、あとでアプリが再同期する必要があり、回線が遅いと時間がかかります。";
+
+/* container-managerd */
+"App Sandbox Manager" = "App サンドボックス管理";
+"Used by the macOS service that manages each app's private storage. Usually safe to delete, but some apps may need to set their storage up again." = "各アプリ専用の保存領域を管理する macOS のサービスが使います。通常は削除しても安全ですが、一部のアプリは保存領域を設定し直す必要があります。";
+
+/* crashreports */
+"Crash Reports" = "クラッシュレポート";
+"Records of app crashes saved by macOS. Safe to delete. These are only useful if you are reporting a bug to an app developer." = "macOS が保存したアプリのクラッシュ記録です。削除しても安全です。アプリの開発者にバグを報告するときにだけ役立ちます。";
+
+/* dataaccessd */
+"Contacts & Calendar Sync" = "連絡先とカレンダーの同期";
+"Used by the service that syncs your contacts and calendars. Nothing is lost, but your Mac downloads them again and they may be missing briefly." = "連絡先とカレンダーを同期するサービスが使います。失われるものはありませんが、Mac が再ダウンロードするため一時的に表示されないことがあります。";
+
+/* dictionary-services */
+"Dictionary Cache" = "辞書キャッシュ";
+"Temporary data for the macOS Dictionary and Look Up. Safe to delete; it is rebuilt the next time you look up a word." = "macOS の辞書と「調べる」の一時データです。削除しても安全で、次に単語を調べたときに作り直されます。";
+
+/* duetexpertd */
+"Siri Intelligence Engine" = "Siri インテリジェンスエンジン";
+"Apple's on-device intelligence that powers Siri Suggestions and app predictions. Deleting it resets what it has learned about how you use your Mac." = "Siri の提案とアプリの予測を支える Apple のオンデバイスインテリジェンスです。削除すると、Mac の使い方について学習した内容がリセットされます。";
+
+/* e5bundlecache */
+"Apple ML Model Cache" = "Apple ML モデルキャッシュ";
+"Compiled machine learning models that macOS features such as Photos and Live Text use. macOS compiles them again when needed, using some processor time." = "写真や「テキスト認識表示」などの macOS 機能が使うコンパイル済みの機械学習モデルです。必要なときに macOS がプロセッサ時間を使って再コンパイルします。";
+
+/* feature-access-agent */
+"Feature Permissions" = "機能の権限";
+"This temporary folder helps macOS manage which features and capabilities apps are allowed to use. It is safe to delete and will be rebuilt automatically." = "アプリが使える機能と権限を macOS が管理するための一時フォルダです。削除しても安全で、自動的に作り直されます。";
+
+/* feedbacklogger */
+"Apple Feedback Logger" = "Apple フィードバックロガー";
+"This stores temporary logs that are sent to Apple as diagnostic feedback. Deleting it is completely safe." = "診断フィードバックとして Apple に送られる一時ログを保存します。削除してもまったく安全です。";
+
+/* figma-agent */
+"Figma Desktop Agent" = "Figma デスクトップエージェント";
+"This stores temporary data for Figma's background helper that enables font access and desktop features. It is safe to delete." = "フォントへのアクセスとデスクトップ機能を提供する Figma のバックグラウンドヘルパーの一時データです。削除しても安全です。";
+
+/* firefox */
+"Firefox Browser" = "Firefox ブラウザ";
+"Temporary browsing data stored by Firefox. Deleting it is safe but websites may load a little slower until Firefox rebuilds the cache." = "Firefox が保存した一時的な閲覧データです。削除しても安全ですが、Firefox がキャッシュを作り直すまで Web サイトの表示が少し遅くなることがあります。";
+
+/* gamed */
+"Game Center Service" = "Game Center サービス";
+"This stores temporary data for Apple's Game Center, which manages game scores and achievements. It is safe to delete and will be rebuilt automatically." = "ゲームのスコアと達成項目を管理する Apple の Game Center の一時データです。削除しても安全で、自動的に作り直されます。";
+
+/* gamekit */
+"GameKit Framework" = "GameKit フレームワーク";
+"This stores temporary data for Apple's gaming framework used by game apps. It is safe to delete and will be rebuilt when a game app is next opened." = "ゲームアプリが使う Apple のゲームフレームワークの一時データです。削除しても安全で、次にゲームアプリを開いたときに作り直されます。";
+
+/* geoanalyticsd */
+"Location Analytics" = "位置情報の分析";
+"This is temporary data used by Apple's location analytics system. Deleting it is completely safe and has no effect on Maps or other apps." = "Apple の位置情報分析システムが使う一時データです。削除してもまったく安全で、マップやほかのアプリに影響はありません。";
+
+/* helpd */
+"macOS Help System" = "macOS ヘルプシステム";
+"This stores temporary data for the built-in macOS Help viewer. It is safe to delete and the Help system will rebuild it when next opened." = "macOS 内蔵のヘルプビューアの一時データです。削除しても安全で、次に開いたときにヘルプシステムが作り直します。";
+
+/* homed */
+"Apple Home & HomeKit" = "Apple ホームと HomeKit";
+"Temporary data for the Home app and your connected smart home devices. Nothing is unpaired, but the Home app may be slow or incomplete until it re-syncs." = "ホームアプリと接続されたスマートホームデバイスの一時データです。ペアリングは解除されませんが、再同期するまでホームアプリが遅かったり一部が表示されなかったりします。";
+
+/* itunes */
+"iTunes & Apple Music" = "iTunes と Apple Music";
+"Temporary data from iTunes and Apple Music, including artwork and media previews. Nothing is lost, but artwork is re-downloaded as you browse." = "アートワークやメディアのプレビューを含む iTunes と Apple Music の一時データです。失われるものはありませんが、閲覧時にアートワークが再ダウンロードされます。";
+
+/* managedappdistribution */
+"Managed App Service" = "管理対象アプリサービス";
+"This is used by a background service that helps distribute and manage apps, typically in business or school environments. It is safe to delete." = "主に企業や学校の環境でアプリの配布と管理を助けるバックグラウンドサービスが使います。削除しても安全です。";
+
+/* maps-tile-cache */
+"Apple Maps Tile Cache" = "Apple マップのタイルキャッシュ";
+"Map tiles and place data that Apple Maps has downloaded. Nothing is lost, but Maps downloads them again as you browse, which is slower and uses data." = "Apple マップがダウンロードした地図タイルと場所のデータです。失われるものはありませんが、閲覧時に再ダウンロードされるため遅くなり、通信量も使います。";
+
+/* notion */
+"Notion" = "Notion";
+"Temporary files stored by the Notion app. Safe to delete and Notion will rebuild them when you next open it." = "Notion アプリが保存した一時ファイルです。削除しても安全で、次に開いたときに Notion が作り直します。";
+
+/* nsurlsessiond */
+"Background Downloads" = "バックグラウンドダウンロード";
+"This holds state for apps that download content in the background. Deleting it can interrupt downloads in progress, which then have to start over." = "バックグラウンドでコンテンツをダウンロードするアプリの状態を保持します。削除すると進行中のダウンロードが中断され、最初からやり直しになることがあります。";
+
+/* parsecd */
+"Siri Knowledge Engine" = "Siri ナレッジエンジン";
+"Used by a background Apple service that helps Siri and Spotlight understand natural language. Safe to delete; it is rebuilt automatically." = "Siri と Spotlight が自然言語を理解するのを助ける Apple のバックグラウンドサービスが使います。削除しても安全で、自動的に作り直されます。";
+
+/* passd */
+"Apple Wallet Passes" = "Apple ウォレットのパス";
+"Temporary data for passes in Apple Wallet, such as boarding passes and loyalty cards. Safe to delete, but Wallet may need to re-sync them." = "搭乗券やポイントカードなど、Apple ウォレットのパスの一時データです。削除しても安全ですが、ウォレットが再同期する必要があることがあります。";
+
+/* proactive-eventtracker */
+"Siri Suggestions Data" = "Siri の提案データ";
+"This is what Siri Suggestions has learned about your habits and routines. Deleting it resets those personalised suggestions until Siri learns them again." = "Siri の提案があなたの習慣やルーティンについて学習した内容です。削除すると、Siri が再び学習するまで個人に合わせた提案がリセットされます。";
+
+/* remindd */
+"Reminders Service" = "リマインダーサービス";
+"This is temporary data used by the Reminders app in the background. Deleting it is safe but the Reminders app may need a moment to reload when next opened." = "リマインダーアプリがバックグラウンドで使う一時データです。削除しても安全ですが、次に開いたときにリマインダーの読み込みに少し時間がかかることがあります。";
+
+/* safari */
+"Safari Browser" = "Safari ブラウザ";
+"Safari's temporary browsing data, such as website previews and recent page data. Websites may load a little slower until it rebuilds." = "Web サイトのプレビューや最近のページデータなど、Safari の一時的な閲覧データです。作り直されるまで Web サイトの表示が少し遅くなることがあります。";
+
+/* sentry */
+"Sentry Error Reports" = "Sentry エラーレポート";
+"This stores temporary error and crash reports collected by Sentry, a tool used by developers to track app issues. It is safe to delete." = "開発者がアプリの問題を追跡するためのツール Sentry が集めた一時的なエラー・クラッシュレポートです。削除しても安全です。";
+
+/* siri-tts */
+"Siri Voice Data" = "Siri 音声データ";
+"This stores temporary voice and speech data used by Siri to speak responses. It is safe to delete and Siri will rebuild it automatically." = "Siri が応答を話すときに使う一時的な音声データです。削除しても安全で、Siri が自動的に作り直します。";
+
+/* spotlight */
+"Spotlight Search" = "Spotlight 検索";
+"The index Spotlight uses to search your Mac. Nothing is lost, but search is slow or incomplete until macOS rebuilds the index, which can take a while." = "Spotlight が Mac を検索するための索引です。失われるものはありませんが、macOS が索引を作り直すまで検索が遅く不完全になり、時間がかかることがあります。";
+
+/* storekitagent */
+"In-App Purchase Service" = "App 内課金サービス";
+"Temporary data for in-app purchases and App Store transactions. Nothing is lost, but apps may ask you to restore purchases or sign in again." = "App 内課金と App Store の取引の一時データです。失われるものはありませんが、アプリから購入の復元や再サインインを求められることがあります。";
+
+/* tipsd */
+"macOS Tips App" = "macOS ヒント App";
+"This stores temporary data for the Tips app that shows you helpful macOS features. It is completely safe to delete." = "便利な macOS の機能を紹介するヒント App の一時データです。削除してもまったく安全です。";
+
+/* translation */
+"Translation Service" = "翻訳サービス";
+"This stores temporary data used by macOS's built-in translation feature. It is safe to delete and the translation service will rebuild it as needed." = "macOS 内蔵の翻訳機能が使う一時データです。削除しても安全で、翻訳サービスが必要に応じて作り直します。";
+
+/* xcode-app */
+"Xcode" = "Xcode";
+"Temporary files stored by Xcode, Apple's developer tool. Safe to delete and Xcode will rebuild them the next time it runs." = "Apple の開発者ツール Xcode が保存した一時ファイルです。削除しても安全で、次回の起動時に Xcode が作り直します。";
+
+/* zed */
+"Zed Editor Cache" = "Zed エディタのキャッシュ";
+"Temporary files stored by the Zed code editor. Safe to delete and will be recreated when you open Zed again." = "Zed コードエディタが保存した一時ファイルです。削除しても安全で、Zed をもう一度開くと作り直されます。";

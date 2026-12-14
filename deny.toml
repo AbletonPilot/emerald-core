@@ -1,0 +1,63 @@
+[graph]
+targets = [{ triple = "aarch64-apple-darwin" }, { triple = "x86_64-apple-darwin" }]
+
+[advisories]
+db-path = "~/.cargo/advisory-db"
+db-urls = ["https://github.com/rustsec/advisory-db"]
+# Exact, reviewed transitive exceptions; rationale is duplicated in the
+# verification guide so the passing status cannot conceal the accepted risk.
+# RUSTSEC-2023-0071 affects RSA private-key operations; YARA-X only constructs
+# RsaPublicKey values and verifies Authenticode signatures.
+# RUSTSEC-2025-0141 has no patched bincode release. Both occurrences are
+# serialization internals of pinned YARA-X/UniFFI versions, not trust-boundary
+# deserialization performed by Emerald.
+# RUSTSEC-2024-0436 is an unmaintained compile-time proc macro in UniFFI; it has
+# no runtime component. Remove these exceptions when those parents are upgraded.
+ignore = [
+    "RUSTSEC-2023-0071",
+    "RUSTSEC-2025-0141",
+    "RUSTSEC-2024-0436",
+    # cargo-deny 0.19 has no expiry or parent-crate scoping for advisory ignores;
+    # the ID binds basic-toml only, and the review date lives in the reason.
+    { id = "RUSTSEC-2026-0374", reason = "basic-toml is unmaintained (informational, no patched release), not a known vulnerability. Build-time only: uniffi 0.28.3 -> uniffi_bindgen (askama `config` feature, hard-coded) -> askama_derive proc-macro reads askama.toml during UniFFI codegen. Absent from the App Store/Direct runtime graph and binaries (no basic_toml symbols); handles no user input, network or personal files. Remove by moving UniFFI/askama off basic-toml. Re-review by 2027-01-21 (P90D)." },
+    { id = "RUSTSEC-2026-0543", reason = "chrono 0.4.43 is unmaintained (informational, no patched release), not a known vulnerability. Direct dependency, 15 call sites in 6 files (plus 4 in tests): UTC formatting and RFC 3339 for quarantine records shown in the UI and quarantine file names (src/protection/quarantine.rs:591,1454,1774), app last-used dates (src/applications/usage.rs), AI Workspace timestamps (src/ai_workspace/mod.rs:111), Mail and CLI dates, the license quota month. Replacing it with jiff (already in the graph via gix-date) changes the persisted and displayed quarantine timestamp format, so it is a change of its own with its own verification. Re-review by 2027-02-23 (P90D)." },
+]
+# spin 0.9.8 is yanked and constrained by num-bigint-dig through YARA-X. It is
+# reported on every run and remains a warning until the YARA-X line can move.
+yanked = "warn"
+
+[licenses]
+allow = [
+    "MIT",
+    "Apache-2.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Unicode-3.0",
+    "Zlib",
+    "CC0-1.0",
+    # Wasmtime/Cranelift and WebAssembly tooling use the standard LLVM exception.
+    "Apache-2.0 WITH LLVM-exception",
+    # UniFFI and option-ext are MPL file-level dependencies; shipping must retain
+    # their notices and make modifications to those covered files available.
+    "MPL-2.0",
+    # Mozilla's public TLS root data, distributed by webpki-roots.
+    "CDLA-Permissive-2.0",
+]
+confidence-threshold = 0.8
+
+[[licenses.clarify]]
+name = "ring"
+expression = "MIT AND ISC AND OpenSSL"
+license-files = [{ path = "LICENSE", hash = 0xbd0eed23 }]
+
+
+[bans]
+multiple-versions = "warn"
+wildcards = "deny"
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = []

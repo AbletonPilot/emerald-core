@@ -1,0 +1,6 @@
+/* Siri and Spotlight phrases for EmeraldAppShortcuts (ExternalRequests.swift). */
+"Scan for junk with ${applicationName}" = "${applicationName}で不要ファイルをスキャン";
+"Free up space with ${applicationName}" = "${applicationName}で空き容量を増やす";
+"Check my storage with ${applicationName}" = "${applicationName}でストレージを確認";
+"Review an app with ${applicationName}" = "${applicationName}でアプリを確認";
+"Uninstall an app with ${applicationName}" = "${applicationName}でアプリをアンインストール";
