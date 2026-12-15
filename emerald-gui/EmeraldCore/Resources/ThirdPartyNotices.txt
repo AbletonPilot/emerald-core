@@ -54,7 +54,9 @@ License (for the dual-licensed crates, the MIT option is used):
 
 - Gitleaks default rules, config/gitleaks.toml (https://github.com/gitleaks/gitleaks,
   commit 5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c), bundled with four allowlist patterns
-  escaped for Rust's regex engine; its detection steps are adapted in Rust.
+  escaped for Rust's regex engine and 17 literals (16 public example keys and one key
+  prefix) written with a one-character class, so the file holds no text secret scanners
+  report; the meaning is unchanged. Its detection steps are adapted in Rust.
   Copyright (c) 2019 Zachary Rice
 - Cloudflare security-audit-skill (https://github.com/cloudflare/security-audit-skill,
   commit c1c8a8c1471069fb0e188eeaff69b8e8db6564a8): severity and verdict model adapted.
