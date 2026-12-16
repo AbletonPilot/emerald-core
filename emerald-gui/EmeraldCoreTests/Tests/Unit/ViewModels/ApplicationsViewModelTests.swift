@@ -1687,7 +1687,15 @@ final class ApplicationsViewModelTests: XCTestCase {
 
     func testSelectedRelatedBridgeReadsSyntheticFolderOnly() async throws {
         let installed = try await EmeraldBridge.shared.listInstalledApps()
-        let app = try XCTUnwrap(installed.first(where: { $0.bundleId == "com.apple.dt.Xcode" }))
+        // A bundle ID that several installed apps share is never attributable (CI runners carry
+        // several Xcodes), so the fixture is named after an app whose ID is unique on this Mac.
+        let counts = Dictionary(installed.map { ($0.bundleId, 1) }, uniquingKeysWith: +)
+        let unique = installed.filter { app in
+            counts[app.bundleId] == 1 && app.bundleId.contains(".")
+                && !app.bundleId.hasPrefix("com.unknown.")
+                && app.bundleId.allSatisfy { $0.isASCII && ($0.isLetter || $0.isNumber || "._-".contains($0)) }
+        }
+        let app = try XCTUnwrap(unique.first { $0.bundleId == "com.apple.dt.Xcode" } ?? unique.first)
         let fixture = FileManager.default.temporaryDirectory
             .appendingPathComponent("emerald-u3-related-\(UUID().uuidString)", isDirectory: true)
             .resolvingSymlinksInPath()
