@@ -4,8 +4,7 @@
 캐시, 빌드 폴더, 오래된 AI 코딩 세션, 중복 파일, 큰 파일 — 을 찾아 항목마다 무엇인지 설명하고, 사용자가 고른
 것만 정리합니다. 샌드박스 안에서 실행되고, 검사는 Rust 엔진이 합니다.
 
-> **베타(v0.1.0)입니다.** 저희 Mac에서는 잘 동작하지만 다듬어지지 않은 곳이 있을 수 있습니다. 발견하신 문제를
-> 알려 주세요.
+> **베타(v0.1.0)입니다.** 다듬어지지 않은 곳이 있을 수 있습니다. 발견하신 문제를 알려 주세요.
 
 [English README](README.md)
 
@@ -80,7 +79,8 @@ brew install --cask AbletonPilot/tap/emerald-core
    `shasum -a 256 -c EmeraldCore-0.1.0.dmg.sha256`을 실행합니다.
 2. DMG를 열고 **Emerald Core**를 **응용 프로그램** 폴더로 끌어 놓습니다.
 
-**macOS 14 Sonoma 이상**, Apple 실리콘과 Intel Mac에서 동작합니다.
+**macOS 14 Sonoma 이상**이 필요합니다. 유니버설 빌드이지만 Intel Mac에서는 아직 실행 확인이 안 됐습니다.
+지금까지 macOS 26에서만 실행해 보았습니다.
 
 ### 처음 실행: '그래도 열기'
 
@@ -93,14 +93,11 @@ Emerald Core는 무료이고 Apple의 공증을 받지 않았습니다. 그래�
    **그래도 열기**를 누릅니다. 이 버튼은 1단계 뒤 약 1시간 동안 보입니다.
 3. 로그인 암호를 넣고, macOS가 한 번 더 물으면 **열기**를 누릅니다.
 
-macOS 14 Sonoma에서는 응용 프로그램 폴더에서 앱을 Control-클릭하고 **열기**를 고른 뒤 **열기**를 눌러도
-됩니다. 업데이트 뒤 다시 물을 수 있고, 방법은 같습니다.
-
 ### 업데이트
 
 - 앱에서: **Emerald Core › 업데이트 확인…**(정보 창, 설정 › 정보에도 있음)이 지금 버전과 최신 릴리스를 비교하고,
   새 버전이 있으면 Releases 페이지를 엽니다.
-- Homebrew로: `brew upgrade --cask emerald-core`
+- Homebrew로: `brew upgrade --cask emerald-core`(아직 확인 안 됨: 업데이트할 새 버전이 아직 없음)
 - 직접: 새 DMG를 받아 응용 프로그램 폴더의 앱을 바꿉니다.
 
 설정, 저장한 폴더, 정리 기록은 그대로 남습니다. 모든 릴리스가 같은 인증서로 서명되므로, 앱에 준 폴더 허용도
@@ -112,7 +109,7 @@ macOS가 그대로 기억합니다.
 
 ## 소스에서 빌드
 
-macOS 14 이상, **Xcode 26**(26.5에서 확인), [rustup](https://rustup.rs)으로 설치한 **Rust**
+**Xcode 26**(macOS 26의 26.5에서 확인), [rustup](https://rustup.rs)으로 설치한 **Rust**
 (`rust-toolchain.toml`에 고정된 stable 툴체인이 자동으로 설치됩니다), 그리고 생성된 Swift 바인딩을
 정리하는 **[SwiftFormat 0.64.8](https://github.com/nicklockwood/SwiftFormat/releases/tag/0.64.8)**이
 필요합니다. 이 버전을 `PATH` 맨 앞에 두거나 `SWIFTFORMAT`에 그 경로를 지정합니다.
@@ -129,7 +126,7 @@ xcodebuild -project emerald-gui/EmeraldCore.xcodeproj -scheme EmeraldCore \
   -configuration Debug -destination 'platform=macOS,arch=arm64' build
 ```
 
-Intel Mac에서는 `--x86_64`와 `arch=x86_64`를 씁니다. Debug 빌드에는 아직 개발 중인 도구도 보입니다.
+Intel Mac에서는 `--x86_64`와 `arch=x86_64`를 씁니다(Intel Mac에서는 아직 확인 안 됨). Debug 빌드에는 아직 개발 중인 도구도 보입니다.
 
 테스트:
 

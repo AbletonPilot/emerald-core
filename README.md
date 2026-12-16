@@ -4,7 +4,7 @@
 taking your disk — caches, build folders, old AI coding sessions, duplicates, large files — explains
 each item, and removes only what you pick. It runs sandboxed, and a Rust engine does the scanning.
 
-> **Beta (v0.1.0).** It works on our Macs, but expect rough edges. Please report what you find.
+> **Beta (v0.1.0).** Expect rough edges, and please report what you find.
 
 [한국어 README](README.ko.md)
 
@@ -87,7 +87,8 @@ brew install --cask AbletonPilot/tap/emerald-core
    `shasum -a 256 -c EmeraldCore-0.1.0.dmg.sha256`.
 2. Open the DMG and drag **Emerald Core** to **Applications**.
 
-Requires **macOS 14 Sonoma or later**, on Apple silicon or Intel.
+Requires **macOS 14 Sonoma or later**. It is a universal build, but it has not been run on an Intel
+Mac yet. So far it has been run only on macOS 26.
 
 ### First launch: Open Anyway
 
@@ -100,14 +101,12 @@ could not verify the app. Open it once like this:
    about Emerald Core, click **Open Anyway**. The button is there for about an hour after step 1.
 3. Enter your login password, then click **Open** when macOS asks once more.
 
-On macOS 14 Sonoma you can instead Control-click the app in Applications, choose **Open**, then
-click **Open**. macOS may ask again after an update; the steps are the same.
-
 ### Updating
 
 - In the app: **Emerald Core › Check for Updates…** (also in the About window and Settings › About)
   compares your version with the latest release and opens the Releases page when there is a newer one.
-- With Homebrew: `brew upgrade --cask emerald-core`.
+- With Homebrew: `brew upgrade --cask emerald-core` (not checked yet: there is no newer version to
+  update to).
 - By hand: download the new DMG and replace the app in Applications.
 
 Your settings, saved folders and cleanup history stay. Every release is signed with the same
@@ -119,7 +118,7 @@ remembers that choice. It doesn't need Full Disk Access.
 
 ## Build from source
 
-You need macOS 14 or later, **Xcode 26** (tested with 26.5), **Rust** through
+You need **Xcode 26** (checked with 26.5 on macOS 26), **Rust** through
 [rustup](https://rustup.rs) (the pinned stable toolchain from `rust-toolchain.toml` installs itself)
 and **[SwiftFormat 0.64.8](https://github.com/nicklockwood/SwiftFormat/releases/tag/0.64.8)**, which
 formats the generated Swift bindings: put that version first on `PATH` or set `SWIFTFORMAT` to it.
@@ -136,8 +135,8 @@ xcodebuild -project emerald-gui/EmeraldCore.xcodeproj -scheme EmeraldCore \
   -configuration Debug -destination 'platform=macOS,arch=arm64' build
 ```
 
-On an Intel Mac use `--x86_64` and `arch=x86_64`. A Debug build also shows tools that are still in
-development.
+On an Intel Mac use `--x86_64` and `arch=x86_64` (not checked on an Intel Mac yet). A Debug build
+also shows tools that are still in development.
 
 Tests:
 
