@@ -700,17 +700,15 @@ mod tests {
     fn test_reset_stats_reanchors_running_uptime() {
         let (mut monitor, _rx) = RealtimeProtection::new();
         // Simulate a running monitor that has been up for a while
-        monitor.started_at = Some(
-            Instant::now()
-                .checked_sub(Duration::from_secs(60))
-                .expect("monotonic clock should be at least 60s past epoch in tests"),
-        );
+        let anchor = Instant::now()
+            .checked_sub(Duration::from_secs(60))
+            .expect("monotonic clock should be at least 60s past epoch in tests");
+        monitor.started_at = Some(anchor);
         assert!(monitor.stats().uptime >= Duration::from_secs(60));
 
         monitor.reset_stats();
 
-        // After reset, uptime should be near zero — much less than the
-        // original 60s window.
-        assert!(monitor.stats().uptime < Duration::from_secs(5));
+        // After reset, uptime counts from the reset, not from the original 60 s anchor.
+        assert!(monitor.started_at.expect("still running") >= anchor + Duration::from_secs(60));
     }
 }

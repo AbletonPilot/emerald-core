@@ -45,6 +45,13 @@ thread_local! {
     static HOLDS_STORE_LOCK: std::cell::Cell<bool> = const { std::cell::Cell::new(false) };
 }
 
+#[cfg(test)]
+thread_local! {
+    /// A test's own wait on this thread, for a writer that must outlast another holder.
+    static STORE_LOCK_WAIT_FOR_TEST: std::cell::Cell<Option<std::time::Duration>> =
+        const { std::cell::Cell::new(None) };
+}
+
 #[derive(Debug, Clone, PartialEq, Eq, Serialize, Deserialize)]
 #[serde(deny_unknown_fields)]
 pub(crate) struct StoredStorageExclusion {
@@ -1275,7 +1282,13 @@ impl StoreMutationLock {
         if HOLDS_STORE_LOCK.with(std::cell::Cell::get) {
             return Err(StorageExclusionError::Busy);
         }
-        let deadline = std::time::Instant::now() + STORE_LOCK_WAIT;
+        #[cfg(test)]
+        let wait = STORE_LOCK_WAIT_FOR_TEST
+            .with(std::cell::Cell::get)
+            .unwrap_or(STORE_LOCK_WAIT);
+        #[cfg(not(test))]
+        let wait = STORE_LOCK_WAIT;
+        let deadline = std::time::Instant::now() + wait;
         let parent_path = path
             .parent()
             .filter(|parent| !parent.as_os_str().is_empty())
@@ -1918,7 +1931,7 @@ mod tests {
                 return;
             }
             std::fs::write(&ready, b"locked").unwrap();
-            let deadline = std::time::Instant::now() + std::time::Duration::from_secs(10);
+            let deadline = std::time::Instant::now() + std::time::Duration::from_secs(60);
             while !release.exists() {
                 assert!(
                     std::time::Instant::now() < deadline,
@@ -1952,7 +1965,7 @@ mod tests {
             .env("EMERALD_EXCLUSION_LOCK_TEST_RELEASE", &release)
             .spawn()
             .unwrap();
-        let deadline = std::time::Instant::now() + std::time::Duration::from_secs(10);
+        let deadline = std::time::Instant::now() + std::time::Duration::from_secs(60);
         while !ready.exists() {
             assert!(
                 std::time::Instant::now() < deadline,
@@ -1964,6 +1977,9 @@ mod tests {
         let (sent, received) = std::sync::mpsc::channel();
         let add_path = path.clone();
         let add = std::thread::spawn(move || {
+            // This writer waits for as long as the child holds the lock, however slow the machine.
+            STORE_LOCK_WAIT_FOR_TEST
+                .with(|wait| wait.set(Some(std::time::Duration::from_secs(600))));
             let result = StorageExclusionStore::with_path(add_path).create(
                 [0x22; 32],
                 [0x44; 32],
@@ -1979,7 +1995,7 @@ mod tests {
         );
         std::fs::write(&release, b"release").unwrap();
         let added = received
-            .recv_timeout(std::time::Duration::from_secs(10))
+            .recv_timeout(std::time::Duration::from_secs(60))
             .unwrap();
         assert!(added.is_ok());
         add.join().unwrap();
@@ -2005,7 +2021,7 @@ mod tests {
             .env("EMERALD_EXCLUSION_LOCK_TEST_RELEASE", &release)
             .spawn()
             .unwrap();
-        let deadline = std::time::Instant::now() + std::time::Duration::from_secs(10);
+        let deadline = std::time::Instant::now() + std::time::Duration::from_secs(60);
         while !ready.exists() {
             assert!(
                 std::time::Instant::now() < deadline,
@@ -2016,17 +2032,15 @@ mod tests {
         (child, release)
     }
 
-    /// Runs `work` on its own thread, so a wait that never ends fails the test instead of hanging it.
-    fn within<T: Send + 'static>(
-        limit: std::time::Duration,
-        work: impl FnOnce() -> T + Send + 'static,
-    ) -> T {
+    /// Runs `work` on its own thread, so a wait that never ends fails the test instead of hanging
+    /// it. Only a hang fails it (one minute), never a slow machine.
+    fn within<T: Send + 'static>(work: impl FnOnce() -> T + Send + 'static) -> T {
         let (sent, received) = std::sync::mpsc::channel();
         std::thread::spawn(move || {
             let _ = sent.send(work());
         });
         received
-            .recv_timeout(limit)
+            .recv_timeout(std::time::Duration::from_secs(60))
             .expect("the exclusion store waited instead of answering")
     }
 
@@ -2038,7 +2052,7 @@ mod tests {
         let path = temp.path().join("storage-exclusions-v1.json");
         let folder = File::open(temp.path()).unwrap();
         assert_eq!(unsafe { libc::flock(folder.as_raw_fd(), libc::LOCK_EX) }, 0);
-        let read = within(std::time::Duration::from_secs(5), move || {
+        let read = within(move || {
             StorageExclusionStore::with_path(path)
                 .path_snapshot()
                 .is_ok()
@@ -2050,16 +2064,17 @@ mod tests {
     fn a_nested_store_lock_on_one_thread_fails_at_once() {
         let temp = tempfile::TempDir::new().unwrap();
         let path = temp.path().join("storage-exclusions-v1.json");
-        let (nested, waited) = within(std::time::Duration::from_secs(5), move || {
+        // This thread would wait ten minutes for a lock, so only a refusal that never waits
+        // answers within the minute `within` allows.
+        let nested = within(move || {
+            STORE_LOCK_WAIT_FOR_TEST
+                .with(|wait| wait.set(Some(std::time::Duration::from_secs(600))));
             let _held = StoreMutationLock::acquire(&path).unwrap();
-            let started = std::time::Instant::now();
-            let nested = StorageExclusionStore::with_path(path.clone())
+            StorageExclusionStore::with_path(path.clone())
                 .path_snapshot()
-                .err();
-            (nested, started.elapsed())
+                .err()
         });
         assert_eq!(nested, Some(StorageExclusionError::Busy));
-        assert!(waited < std::time::Duration::from_millis(200), "{waited:?}");
     }
 
     #[test]
@@ -2071,16 +2086,15 @@ mod tests {
         let path = temp.path().join("storage-exclusions-v1.json");
         let (mut child, release) = hold_store_lock_in_child(&path, temp.path());
 
+        // The child holds the lock until released below, so the read returns only by giving up.
         let reader = path.clone();
-        let (read_failed, waited) = within(std::time::Duration::from_secs(5), move || {
-            let started = std::time::Instant::now();
-            let failed = StorageExclusionStore::with_path(reader)
+        let read_failed = within(move || {
+            StorageExclusionStore::with_path(reader)
                 .path_snapshot()
-                .is_err();
-            (failed, started.elapsed())
+                .is_err()
         });
         let source = path.clone();
-        let (stamp, refused) = within(std::time::Duration::from_secs(5), move || {
+        let (stamp, refused) = within(move || {
             install_for_this_thread(Some(Arc::new(StoreExclusionSource::new(source))));
             let stamp = stamp_now();
             (
@@ -2092,7 +2106,6 @@ mod tests {
         assert!(child.wait().unwrap().success());
 
         assert!(read_failed, "a busy list is an error, never an empty list");
-        assert!(waited < std::time::Duration::from_secs(4), "{waited:?}");
         assert_eq!(stamp, ExclusionStamp::Unreadable);
         assert!(refused, "cleanup fails closed while the list can't be read");
         assert!(StorageExclusionStore::with_path(path)
@@ -2107,7 +2120,7 @@ mod tests {
         let path = temp.path().join("storage-exclusions-v1.json");
         let (mut child, release) = hold_store_lock_in_child(&path, temp.path());
         let engine_path = path.clone();
-        let listed = within(std::time::Duration::from_secs(5), move || {
+        let listed = within(move || {
             crate::ffi::EmeraldEngine::with_exclusion_store_for_tests(engine_path)
                 .list_exclusions()
                 .is_err()

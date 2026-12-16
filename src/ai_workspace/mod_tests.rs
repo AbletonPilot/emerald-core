@@ -199,11 +199,26 @@ fn a_large_session_is_read_only_at_its_head() {
     );
     let file = fs::OpenOptions::new().append(true).open(&path).unwrap();
     file.set_len(64 * 1024 * 1024).unwrap();
-    let started = std::time::Instant::now();
+    // The same first line behind spaces that run past the head: a reader that went on would
+    // find its folder.
+    write(
+        dir.path(),
+        "sessions/2026/11/03/rollout-far.jsonl",
+        " ".repeat(HEAD_BYTES as usize + 1) + &codex_meta("far", "/work/far"),
+    );
     let scan = run(dir.path(), Tool::Codex);
-    assert!(started.elapsed() < std::time::Duration::from_secs(2));
-    assert_eq!(scan.sessions[0].project.as_deref(), Some("/work/big"));
-    assert_eq!(scan.sessions[0].bytes, 64 * 1024 * 1024);
+    let session = |name: &str| {
+        scan.sessions
+            .iter()
+            .find(|s| s.file.ends_with(name))
+            .unwrap()
+    };
+    assert_eq!(
+        session("rollout-big.jsonl").project.as_deref(),
+        Some("/work/big")
+    );
+    assert_eq!(session("rollout-big.jsonl").bytes, 64 * 1024 * 1024);
+    assert_eq!(session("rollout-far.jsonl").project, None);
 }
 
 #[test]

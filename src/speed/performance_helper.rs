@@ -1936,6 +1936,7 @@ mod tests {
             active_sessions: std::sync::atomic::AtomicUsize,
             cancellations: std::sync::atomic::AtomicUsize,
             invalidations: std::sync::atomic::AtomicUsize,
+            waited_nanos: std::sync::atomic::AtomicU64,
         }
 
         struct NonReplyingTransport {
@@ -1961,6 +1962,9 @@ mod tests {
 
         impl HelperTransportSession for NonReplyingSession {
             fn receive(&mut self, wait: Duration) -> std::io::Result<Option<HelperResponse>> {
+                self.state
+                    .waited_nanos
+                    .fetch_add(wait.as_nanos() as u64, Ordering::SeqCst);
                 std::thread::sleep(wait);
                 Ok(None)
             }
@@ -1985,7 +1989,6 @@ mod tests {
         }
 
         let state = std::sync::Arc::new(TransportState::default());
-        let started = Instant::now();
 
         let error = execute_over_transport(
             HelperOperation::FreeUpMemory,
@@ -1998,7 +2001,9 @@ mod tests {
         .expect_err("missing terminal acknowledgement must time out");
 
         assert_eq!(error.kind(), std::io::ErrorKind::TimedOut);
-        assert!(started.elapsed() < Duration::from_millis(200));
+        // The waits the transport was asked for, not the clock: they never pass the 40 ms timeout.
+        let waited = Duration::from_nanos(state.waited_nanos.load(Ordering::SeqCst));
+        assert!(waited <= Duration::from_millis(40), "{waited:?}");
         assert_eq!(state.cancellations.load(Ordering::SeqCst), 1);
         assert_eq!(state.invalidations.load(Ordering::SeqCst), 1);
         assert_eq!(state.active_sessions.load(Ordering::SeqCst), 0);
@@ -2006,19 +2011,20 @@ mod tests {
 
     #[test]
     fn backward_wall_clock_jump_cannot_extend_the_caller_monotonic_deadline() {
-        struct DeadlineTransport;
-        struct DeadlineSession;
+        struct DeadlineTransport(std::sync::Arc<std::sync::atomic::AtomicU64>);
+        struct DeadlineSession(std::sync::Arc<std::sync::atomic::AtomicU64>);
 
         impl HelperTransport for DeadlineTransport {
             type Session = DeadlineSession;
 
             fn start(&self, _request: &HelperRequest) -> std::io::Result<Self::Session> {
-                Ok(DeadlineSession)
+                Ok(DeadlineSession(std::sync::Arc::clone(&self.0)))
             }
         }
 
         impl HelperTransportSession for DeadlineSession {
             fn receive(&mut self, wait: Duration) -> std::io::Result<Option<HelperResponse>> {
+                self.0.fetch_add(wait.as_nanos() as u64, Ordering::SeqCst);
                 std::thread::sleep(wait);
                 Ok(None)
             }
@@ -2030,19 +2036,21 @@ mod tests {
         let mut request = request(HelperOperation::FreeUpMemory);
         request.timeout_ms = 5_000;
         request.expires_at_unix_ms = request.issued_at_unix_ms + 5_000;
+        let waited_nanos = std::sync::Arc::new(std::sync::atomic::AtomicU64::new(0));
         let caller_deadline = Instant::now() + Duration::from_millis(40);
-        let started = Instant::now();
 
         let error = execute_request_over_transport_until(
             request,
             &AtomicBool::new(false),
-            DeadlineTransport,
+            DeadlineTransport(std::sync::Arc::clone(&waited_nanos)),
             caller_deadline,
         )
         .expect_err("wall-clock expiry must not lengthen the caller deadline");
 
         assert_eq!(error.kind(), std::io::ErrorKind::TimedOut);
-        assert!(started.elapsed() < Duration::from_millis(80));
+        // The waits asked of the transport stay inside the caller's 40 ms, not the request's 5 s.
+        let waited = Duration::from_nanos(waited_nanos.load(Ordering::SeqCst));
+        assert!(waited <= Duration::from_millis(40), "{waited:?}");
     }
 
     #[test]

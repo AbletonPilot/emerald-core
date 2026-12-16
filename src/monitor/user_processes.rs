@@ -278,24 +278,47 @@ mod tests {
 
     #[test]
     fn a_busy_thread_reads_as_roughly_one_core() {
-        // Validates the Mach tick conversion: ~0.3 s of spinning on one thread.
+        // Validates the Mach tick conversion with bounds no load can move: the process's CPU time
+        // holds this thread's (unconverted ticks read 41.7 times too little on Apple silicon) and
+        // is at most every core's share of the wall time. Other tests' threads count too.
+        fn thread_cpu_ns() -> u64 {
+            let mut now = libc::timespec {
+                tv_sec: 0,
+                tv_nsec: 0,
+            };
+            // SAFETY: `now` is a valid writable timespec.
+            let status = unsafe { libc::clock_gettime(libc::CLOCK_THREAD_CPUTIME_ID, &mut now) };
+            assert_eq!(status, 0);
+            now.tv_sec as u64 * 1_000_000_000 + now.tv_nsec as u64
+        }
         let own = std::process::id();
+        let cpu = |samples: &[TaskSample]| {
+            samples
+                .iter()
+                .find(|s| s.pid == own)
+                .expect("own process")
+                .cpu_ns
+        };
+        let wall = Instant::now();
         let before = snapshot();
+        let thread_before = thread_cpu_ns();
         let started = Instant::now();
         let mut x = 0u64;
         while started.elapsed() < Duration::from_millis(300) {
             x = std::hint::black_box(x.wrapping_add(1));
         }
+        let thread_spent = thread_cpu_ns() - thread_before;
         let after = snapshot();
-        let elapsed = u64::try_from(started.elapsed().as_nanos()).unwrap_or(u64::MAX);
-        let me = usage_between(&before, &after, elapsed)
-            .into_iter()
-            .find(|u| u.pid == own)
-            .expect("own process");
+        let wall_ns = u64::try_from(wall.elapsed().as_nanos()).unwrap_or(u64::MAX);
+        let spent = cpu(&after).saturating_sub(cpu(&before));
+        let cores = std::thread::available_parallelism().map_or(1, |n| n.get()) as u64;
         assert!(
-            (50.0..400.0).contains(&me.cpu_usage),
-            "cpu {}",
-            me.cpu_usage
+            spent >= thread_spent / 2,
+            "process {spent} ns, this thread {thread_spent} ns"
+        );
+        assert!(
+            spent <= wall_ns * cores * 2,
+            "process {spent} ns in {wall_ns} ns on {cores} cores"
         );
     }
 }

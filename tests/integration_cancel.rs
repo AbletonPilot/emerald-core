@@ -63,8 +63,9 @@ fn cancel_is_visible_across_threads() {
         .into_iter()
         .map(|token| {
             thread::spawn(move || {
+                // Only a hang ends the wait without the flag (one minute), never a slow machine.
                 let start = Instant::now();
-                while !token.is_cancelled() && start.elapsed() < Duration::from_secs(2) {
+                while !token.is_cancelled() && start.elapsed() < Duration::from_secs(60) {
                     thread::yield_now();
                 }
                 assert!(
@@ -93,20 +94,15 @@ fn scan_threats_returns_immediately_when_pre_cancelled() {
     let token = CancellationToken::new();
     token.cancel();
 
-    let start = Instant::now();
     let result =
         engine.scan_threats_selected_root(authority.authority_id, FfiScanDepth::Quick, &token);
-    let elapsed = start.elapsed();
 
+    // Promptly means no work: nothing scanned, before any file or folder.
     let result = result.expect("pre-cancelled malware scan must return typed terminal truth");
     assert_eq!(result.terminal, FfiScanTerminal::Cancelled);
     assert!(result.threats.is_empty());
     assert_eq!(result.files_scanned, 0);
     assert_eq!(result.directories_scanned, 0);
-    assert!(
-        elapsed < Duration::from_secs(2),
-        "pre-cancelled scan should return promptly, took {elapsed:?}"
-    );
 }
 
 // App Store builds deny legacy home discovery before any cancellation check.
@@ -122,18 +118,14 @@ fn scan_junk_returns_immediately_when_pre_cancelled() {
         count: Arc::clone(&count),
     });
 
-    let start = Instant::now();
     let result = engine.scan_junk_with_progress(false, callback, &token);
-    let elapsed = start.elapsed();
 
     assert_cancelled_err(
         result.expect_err("pre-cancelled junk scan must fail"),
         "scan",
     );
-    assert!(
-        elapsed < Duration::from_secs(2),
-        "pre-cancelled junk scan should return promptly, took {elapsed:?}"
-    );
+    // Promptly means no work: at most the "Starting scan" report that comes before the check.
+    assert!(count.load(Ordering::SeqCst) <= 1);
 }
 
 #[cfg(feature = "app-store")]

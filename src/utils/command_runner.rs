@@ -793,52 +793,82 @@ mod tests {
         assert_eq!(out.stdout_str().trim(), "hello");
     }
 
+    /// A shell that would write `done` after a minute; a command killed before then never does.
+    const WRITES_DONE_AFTER_A_MINUTE: &str = "sleep 60; : > \"$0\"";
+
     #[test]
     fn run_with_timeout_kills_and_errors_on_slow_command() {
         let runner = SystemCommandRunner::new();
-        // `sleep 5` would block far past the 100ms deadline; it must be reaped.
-        let started = Instant::now();
+        let dir = tempfile::tempdir().unwrap();
+        let done = dir.path().join("done");
         let err = runner
-            .run_with_timeout("sleep", &["5"], Duration::from_millis(100))
+            .run_with_timeout(
+                "/bin/sh",
+                &["-c", WRITES_DONE_AFTER_A_MINUTE, done.to_str().unwrap()],
+                Duration::from_millis(100),
+            )
             .expect_err("slow command should time out");
         assert_eq!(err.kind(), io::ErrorKind::TimedOut);
-        // We must not have actually waited the full 5 seconds.
-        assert!(started.elapsed() < Duration::from_secs(2));
+        // Killed at the deadline, not waited for.
+        assert!(!done.exists());
     }
 
     #[test]
     fn controlled_process_kills_and_reaps_on_cancellation() {
+        let dir = tempfile::tempdir().unwrap();
+        let (running, done) = (dir.path().join("running"), dir.path().join("done"));
         let cancelled = std::sync::Arc::new(AtomicBool::new(false));
-        let cancellation = std::sync::Arc::clone(&cancelled);
+        let returned = std::sync::Arc::new(AtomicBool::new(false));
+        let (cancellation, finished, seen) = (
+            std::sync::Arc::clone(&cancelled),
+            std::sync::Arc::clone(&returned),
+            running.clone(),
+        );
+        // Cancel once the command runs, not after a fixed delay.
         let canceller = std::thread::spawn(move || {
-            std::thread::sleep(Duration::from_millis(100));
+            while !seen.exists() && !finished.load(Ordering::SeqCst) {
+                std::thread::sleep(Duration::from_millis(5));
+            }
             cancellation.store(true, Ordering::SeqCst);
         });
-        let started = Instant::now();
-
-        let error =
-            run_process_controlled("/bin/sleep", &["5"], Duration::from_secs(10), &cancelled)
-                .expect_err("cancelled process should not run to completion");
+        let script = format!(": > \"$1\"; {WRITES_DONE_AFTER_A_MINUTE}");
+        let result = run_process_controlled(
+            "/bin/sh",
+            &[
+                "-c",
+                &script,
+                done.to_str().unwrap(),
+                running.to_str().unwrap(),
+            ],
+            Duration::from_secs(600),
+            &cancelled,
+        );
+        returned.store(true, Ordering::SeqCst);
         canceller.join().unwrap();
 
+        let error = result.expect_err("cancelled process should not run to completion");
         assert_eq!(error.kind(), io::ErrorKind::Interrupted);
-        assert!(started.elapsed() < Duration::from_secs(2));
+        assert!(running.exists() && !done.exists());
     }
 
     #[test]
     fn public_controlled_runner_kills_and_reaps_on_cancellation() {
         let runner = super::SystemCommandRunner::new();
-        let started = Instant::now();
+        let dir = tempfile::tempdir().unwrap();
+        let done = dir.path().join("done");
         let polls = std::sync::atomic::AtomicUsize::new(0);
 
         let error = runner
-            .run_controlled("/bin/sleep", &["5"], Duration::from_secs(10), &|| {
-                polls.fetch_add(1, Ordering::SeqCst) >= 2
-            })
+            .run_controlled(
+                "/bin/sh",
+                &["-c", WRITES_DONE_AFTER_A_MINUTE, done.to_str().unwrap()],
+                Duration::from_secs(600),
+                &|| polls.fetch_add(1, Ordering::SeqCst) >= 2,
+            )
             .expect_err("cooperative cancellation must stop the child");
 
         assert_eq!(error.kind(), io::ErrorKind::Interrupted);
-        assert!(started.elapsed() < Duration::from_secs(2));
+        assert!(!done.exists());
         assert!(polls.load(Ordering::SeqCst) <= 4);
     }
 

@@ -119,8 +119,10 @@ remembers that choice. It doesn't need Full Disk Access.
 
 ## Build from source
 
-You need macOS 14 or later, **Xcode 26** (tested with 26.5) and **Rust** through
-[rustup](https://rustup.rs) (the pinned stable toolchain from `rust-toolchain.toml` installs itself).
+You need macOS 14 or later, **Xcode 26** (tested with 26.5), **Rust** through
+[rustup](https://rustup.rs) (the pinned stable toolchain from `rust-toolchain.toml` installs itself)
+and **[SwiftFormat 0.64.8](https://github.com/nicklockwood/SwiftFormat/releases/tag/0.64.8)**, which
+formats the generated Swift bindings: put that version first on `PATH` or set `SWIFTFORMAT` to it.
 
 ```sh
 git clone https://github.com/AbletonPilot/emerald-core.git

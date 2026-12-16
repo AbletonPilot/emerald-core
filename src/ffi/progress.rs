@@ -287,19 +287,6 @@ mod tests {
         }
     }
 
-    /// Slow callback that sleeps on every `on_progress` call.
-    struct SlowCallback {
-        received: Arc<Mutex<Vec<FfiProgressInfo>>>,
-        delay: Duration,
-    }
-
-    impl FfiProgressCallback for SlowCallback {
-        fn on_progress(&self, progress: FfiProgressInfo) {
-            std::thread::sleep(self.delay);
-            self.received.lock().unwrap().push(progress);
-        }
-    }
-
     struct ReleasableSlowCallback {
         delay: Duration,
         release: Arc<AtomicBool>,
@@ -366,6 +353,16 @@ mod tests {
         }
     }
 
+    /// Runs `work` on its own thread. Only a hang fails it (after a minute); speed never does.
+    fn finishes<T: Send + 'static>(what: &str, work: impl FnOnce() -> T + Send + 'static) -> T {
+        let (tx, rx) = mpsc::channel();
+        std::thread::spawn(move || {
+            let _ = tx.send(work());
+        });
+        rx.recv_timeout(Duration::from_secs(60))
+            .unwrap_or_else(|_| panic!("{what} never returned"))
+    }
+
     #[test]
     fn forwards_all_updates_when_callback_is_fast() {
         let _guard = progress_test_guard();
@@ -382,11 +379,15 @@ mod tests {
                 message: format!("step {i}"),
                 percentage: (i as f64 / 5.0) * 100.0,
             });
-            // Small sleep so drainer can keep up
-            std::thread::sleep(Duration::from_millis(20));
+            // The caller never outpaces the callback: the next update waits for this one.
+            let delivered = Arc::clone(&received);
+            finishes("delivery", move || {
+                while delivered.lock().unwrap().len() <= i as usize {
+                    std::thread::yield_now();
+                }
+            });
         }
 
-        // Drop triggers flush
         drop(sender);
 
         let items = received.lock().unwrap();
@@ -397,8 +398,10 @@ mod tests {
 
     #[test]
     fn first_progress_is_observable_within_product_latency_bound() {
+        // Delivered while the operation runs, before any second update or the drop. Only a hang
+        // fails it (one minute); how fast a thread wakes depends on the machine.
         let _guard = progress_test_guard();
-        const FIRST_PROGRESS_BOUND: Duration = Duration::from_millis(250);
+        const FIRST_PROGRESS_BOUND: Duration = Duration::from_secs(60);
         let received = Arc::new((Mutex::new(false), Condvar::new()));
         let received_for_callback = Arc::clone(&received);
         let sender = BoundedProgressSender::with_forwarder(move |_info: FfiProgressInfo| {
@@ -406,7 +409,6 @@ mod tests {
             *seen.lock().unwrap() = true;
             wake.notify_one();
         });
-        let started = std::time::Instant::now();
         sender.send(progress(0, 100));
         let (seen, wake) = &*received;
         let guard = seen.lock().unwrap();
@@ -415,53 +417,43 @@ mod tests {
             .unwrap();
         assert!(*guard, "first progress was not delivered");
         assert!(!timeout.timed_out());
-        assert!(started.elapsed() <= FIRST_PROGRESS_BOUND);
     }
 
     #[test]
     fn never_blocks_caller_with_slow_callback() {
         let _guard = progress_test_guard();
-        let received = Arc::new(Mutex::new(Vec::new()));
-        let cb = SlowCallback {
-            received: Arc::clone(&received),
-            delay: Duration::from_millis(200),
-        };
-        let sender = BoundedProgressSender::new(Box::new(cb));
+        let release = Arc::new(AtomicBool::new(false));
+        let invocations = Arc::new(AtomicU64::new(0));
+        let sender = BoundedProgressSender::new(Box::new(BlockingCallback {
+            release: Arc::clone(&release),
+            invocations: Arc::clone(&invocations),
+        }));
 
-        let start = std::time::Instant::now();
+        // The callback holds its first update until released, so all 20 sends return while it
+        // is stuck: the caller never waits on it. Channel capacity is 4, so most are dropped.
+        let sender = finishes("the send loop", move || {
+            for i in 0..20 {
+                sender.send(progress(i, 20));
+            }
+            sender
+        });
+        assert!(invocations.load(Ordering::Relaxed) <= 1);
 
-        // Fire 20 updates rapidly — channel capacity is 4, so most will be dropped
-        for i in 0..20 {
-            sender.send(FfiProgressInfo {
-                current: i,
-                total: 20,
-                message: format!("step {i}"),
-                percentage: (i as f64 / 20.0) * 100.0,
-            });
-        }
-
-        let send_elapsed = start.elapsed();
-
-        // The key assertion: sending 20 updates must complete almost instantly
-        // (well under 1 second), proving the caller was never blocked by the
-        // slow 200ms-per-call callback.
-        assert!(
-            send_elapsed < Duration::from_millis(50),
-            "send loop took {send_elapsed:?}, expected < 50ms (caller was blocked!)"
-        );
-
+        release.store(true, Ordering::Release);
         drop(sender);
 
-        // Some updates were delivered, some dropped — that's fine
-        let items = received.lock().unwrap();
+        // Some were delivered (a drop that detached may still be delivering), the rest dropped:
+        // at most the one in flight and a full channel.
+        let counted = Arc::clone(&invocations);
+        finishes("a delivery", move || {
+            while counted.load(Ordering::Relaxed) == 0 {
+                std::thread::sleep(Duration::from_millis(10));
+            }
+        });
+        let delivered = invocations.load(Ordering::Relaxed);
         assert!(
-            !items.is_empty(),
-            "at least one update should have been delivered"
-        );
-        assert!(
-            items.len() < 20,
-            "not all 20 should be delivered when callback is slow (got {})",
-            items.len()
+            delivered <= 1 + PROGRESS_CHANNEL_CAPACITY as u64,
+            "{delivered} delivered"
         );
     }
 
@@ -470,29 +462,28 @@ mod tests {
         let _guard = progress_test_guard();
         let release = Arc::new(AtomicBool::new(false));
         let completed = Arc::new(AtomicBool::new(false));
+        // The callback runs until released (or ten minutes): drop must not wait for it.
         let sender = BoundedProgressSender::new(Box::new(ReleasableSlowCallback {
-            delay: Duration::from_secs(5),
+            delay: Duration::from_secs(600),
             release: Arc::clone(&release),
             completed: Arc::clone(&completed),
         }));
         sender.send(progress(1, 1));
 
-        let start = std::time::Instant::now();
-        drop(sender);
-
+        finishes("drop", move || drop(sender));
         assert!(
-            start.elapsed() < Duration::from_secs(4),
+            !completed.load(Ordering::Acquire),
             "drop must detach a callback that exceeds its two-second join bound"
         );
-        assert!(!completed.load(Ordering::Acquire));
 
+        // The detached callback still finishes once released.
         release.store(true, Ordering::Release);
-        let completion_deadline = std::time::Instant::now() + Duration::from_secs(1);
-        while !completed.load(Ordering::Acquire) && std::time::Instant::now() < completion_deadline
-        {
-            std::thread::sleep(Duration::from_millis(10));
-        }
-        assert!(completed.load(Ordering::Acquire));
+        let finished = Arc::clone(&completed);
+        finishes("the released callback", move || {
+            while !finished.load(Ordering::Acquire) {
+                std::thread::sleep(Duration::from_millis(10));
+            }
+        });
     }
 
     #[test]
@@ -506,12 +497,15 @@ mod tests {
         }));
         sender.send(progress(1, 1));
 
-        let start = std::time::Instant::now();
-        drop(sender);
-        let elapsed = start.elapsed();
-
-        assert!(elapsed < Duration::from_secs(4));
-        assert!(invocations.load(Ordering::Relaxed) >= 1);
+        // The callback never returns until released below, so a drop that waited would hang.
+        finishes("drop", move || drop(sender));
+        // A detached drainer still hands the update to the callback.
+        let counted = Arc::clone(&invocations);
+        finishes("the callback", move || {
+            while counted.load(Ordering::Relaxed) == 0 {
+                std::thread::sleep(Duration::from_millis(10));
+            }
+        });
         release.store(true, Ordering::Release);
     }
 

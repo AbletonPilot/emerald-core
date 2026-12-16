@@ -39,6 +39,15 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
       - uses: Swatinem/rust-cache@6323deb102c322ba6fcbdcafc7e3dddab59af2b6 # v2.9.2
       - run: xcodebuild -version
+      # The committed Swift bindings are this version's output (build_rust.sh checks it).
+      - name: SwiftFormat 0.64.8
+        run: |
+          curl -fsSL -o "$RUNNER_TEMP/swiftformat.zip" \
+            https://github.com/nicklockwood/SwiftFormat/releases/download/0.64.8/swiftformat.zip
+          echo "0e72c4bbd35c795723fcb1d9baf672eecac1a9569fed1bd8afc2f79f0c0ce67b  $RUNNER_TEMP/swiftformat.zip" \
+            | shasum -a 256 -c -
+          unzip -q "$RUNNER_TEMP/swiftformat.zip" -d "$RUNNER_TEMP/swiftformat"
+          echo "SWIFTFORMAT=$RUNNER_TEMP/swiftformat/swiftformat" >> "$GITHUB_ENV"
       - name: Rust engine and Swift bindings
         run: emerald-gui/Scripts/build_rust.sh --debug --arm64 --app-store
       - name: Bindings match the committed copies

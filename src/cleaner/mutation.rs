@@ -5604,12 +5604,14 @@ mod tests {
         let fifo = CString::new(fifo_path.as_os_str().as_bytes()).unwrap();
         assert_eq!(unsafe { libc::mkfifo(fifo.as_ptr(), 0o600) }, 0);
 
-        let started = std::time::Instant::now();
-        assert!(TransformTreeIdentity::capture(&fifo_path).is_err());
-        assert!(
-            started.elapsed() < std::time::Duration::from_secs(1),
-            "FIFO rejection must not wait for a writer"
-        );
+        // No writer ever comes, so a capture that waited for one would never return.
+        let (sent, received) = std::sync::mpsc::channel();
+        std::thread::spawn(move || {
+            let _ = sent.send(TransformTreeIdentity::capture(&fifo_path).is_err());
+        });
+        assert!(received
+            .recv_timeout(std::time::Duration::from_secs(60))
+            .expect("FIFO rejection must not wait for a writer"));
     }
 
     #[cfg(unix)]
@@ -5622,28 +5624,30 @@ mod tests {
         std::fs::write(&child, b"regular-before-stat").unwrap();
         let mut raced = false;
 
-        let started = std::time::Instant::now();
-        let result = TransformTreeIdentity::capture_with_hook(
-            &root,
-            TransformCaptureLimits::default(),
-            |event, relative| {
-                if !raced
-                    && matches!(event, TransformCaptureEvent::AfterEntryStat)
-                    && relative == Path::new("payload")
-                {
-                    raced = true;
-                    std::fs::remove_file(&child).unwrap();
-                    let fifo = CString::new(child.as_os_str().as_bytes()).unwrap();
-                    assert_eq!(unsafe { libc::mkfifo(fifo.as_ptr(), 0o600) }, 0);
-                }
-            },
-        );
+        // No writer ever comes, so a capture that waited for one would never return.
+        let (sent, received) = std::sync::mpsc::channel();
+        std::thread::spawn(move || {
+            let result = TransformTreeIdentity::capture_with_hook(
+                &root,
+                TransformCaptureLimits::default(),
+                |event, relative| {
+                    if !raced
+                        && matches!(event, TransformCaptureEvent::AfterEntryStat)
+                        && relative == Path::new("payload")
+                    {
+                        raced = true;
+                        std::fs::remove_file(&child).unwrap();
+                        let fifo = CString::new(child.as_os_str().as_bytes()).unwrap();
+                        assert_eq!(unsafe { libc::mkfifo(fifo.as_ptr(), 0o600) }, 0);
+                    }
+                },
+            );
+            let _ = sent.send(result.is_err());
+        });
 
-        assert!(result.is_err());
-        assert!(
-            started.elapsed() < std::time::Duration::from_secs(1),
-            "raced FIFO rejection must not wait for a writer"
-        );
+        assert!(received
+            .recv_timeout(std::time::Duration::from_secs(60))
+            .expect("raced FIFO rejection must not wait for a writer"));
     }
 
     #[cfg(unix)]

@@ -67,18 +67,19 @@ fn smart_scan_pre_cancelled_returns_error_immediately() {
     let rt = build_runtime(8);
     let scanner = SmartScanner::new();
     let cancelled = Arc::new(AtomicBool::new(true)); // cancelled from the start
+    let stages = Arc::new(std::sync::Mutex::new(Vec::new()));
+    let reported = Arc::clone(&stages);
+    let progress: emerald_core::smart_scan::SmartScanProgressCallback =
+        Arc::new(move |stage| reported.lock().unwrap().push(stage));
 
-    let start = Instant::now();
-    let result = rt.block_on(scanner.smart_scan(Arc::clone(&cancelled), None));
-    let elapsed = start.elapsed();
+    let result = rt.block_on(scanner.smart_scan(Arc::clone(&cancelled), Some(progress)));
 
+    let error = result.expect_err("pre-cancelled smart_scan must return an error");
+    assert!(error.to_string().contains("before start"), "{error}");
+    // Each axis reports its stage just before it is spawned: none was.
     assert!(
-        result.is_err(),
-        "pre-cancelled smart_scan must return an error"
-    );
-    assert!(
-        elapsed < Duration::from_secs(2),
-        "pre-cancelled smart_scan took {elapsed:?} — should return before axes fan out"
+        stages.lock().unwrap().is_empty(),
+        "pre-cancelled smart_scan must return before axes fan out"
     );
 }
 

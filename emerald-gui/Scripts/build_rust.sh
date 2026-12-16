@@ -51,6 +51,11 @@ PROFILE="release"
 ARCH="universal"
 DISTRIBUTION="app-store"
 
+# The committed Swift bindings are SwiftFormat's output. One pinned version formats them on every
+# host (CI downloads the same one); another version, or none, would write a different file.
+readonly SWIFTFORMAT_VERSION="0.64.8"
+SWIFTFORMAT="${SWIFTFORMAT:-$(command -v swiftformat || true)}"
+
 # ─── Argument Parsing ───────────────────────────────────────────────────────
 
 while [[ $# -gt 0 ]]; do
@@ -85,6 +90,13 @@ if [[ "$DISTRIBUTION" == "app-store" ]]; then
     CARGO_FEATURE_FLAGS=(--no-default-features --features app-store)
 else
     CARGO_FEATURE_FLAGS=(--no-default-features --features direct-distribution)
+fi
+
+if [[ -z "$SWIFTFORMAT" || "$("$SWIFTFORMAT" --version 2>/dev/null)" != "$SWIFTFORMAT_VERSION" ]]; then
+    echo "Error: SwiftFormat $SWIFTFORMAT_VERSION formats the Swift bindings; found: ${SWIFTFORMAT:-none}"
+    echo "  Download swiftformat.zip from https://github.com/nicklockwood/SwiftFormat/releases/tag/$SWIFTFORMAT_VERSION"
+    echo "  and set SWIFTFORMAT=/path/to/swiftformat (or put that version first on PATH)."
+    exit 1
 fi
 
 echo "╔══════════════════════════════════════════════════════════════╗"
@@ -191,20 +203,26 @@ fi
 # ─── Step 3: Regenerate UniFFI Swift Bindings ──────────────────────────────
 
 echo "[3/4] Regenerating UniFFI Swift bindings..."
+# UniFFI would run whichever swiftformat is on PATH and ignore its failures; the pinned one runs
+# below instead, and its failure stops the build.
 if ! "$RUST_ROOT/target/$PROFILE_DIR/uniffi-bindgen" generate \
     --library "$DYLIB" \
     --language swift \
-    --out-dir "$RUST_ROOT/bindings/swift" 2>&1 | grep -v "^$"; then
+    --no-format \
+    --out-dir "$RUST_ROOT/bindings/swift"; then
     echo "Error: UniFFI bindgen failed."
     echo "  Ensure the dylib exists: $DYLIB"
     echo "  And that #[uniffi::export] attributes are valid."
     exit 1
 fi
+if ! "$SWIFTFORMAT" --quiet "$RUST_ROOT/bindings/swift/emerald_core.swift"; then
+    echo "Error: SwiftFormat $SWIFTFORMAT_VERSION failed on the generated Swift bindings."
+    exit 1
+fi
 echo "   OK: Bindings regenerated"
 
-# UniFFI attempts SwiftFormat when available, but its raw Swift and C outputs
-# otherwise contain trailing spaces. Normalize only line endings/whitespace so
-# every checked-in generated copy is deterministic on clean build hosts.
+# The C header is not formatted and carries trailing spaces. Normalize only
+# trailing whitespace so every checked-in generated copy is deterministic.
 perl -pi -e 's/[ \t]+$//' \
     "$RUST_ROOT/bindings/swift/emerald_core.swift" \
     "$RUST_ROOT/bindings/swift/emerald_coreFFI.h"

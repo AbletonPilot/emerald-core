@@ -112,8 +112,10 @@ macOS가 그대로 기억합니다.
 
 ## 소스에서 빌드
 
-macOS 14 이상, **Xcode 26**(26.5에서 확인), [rustup](https://rustup.rs)으로 설치한 **Rust**가 필요합니다
-(`rust-toolchain.toml`에 고정된 stable 툴체인이 자동으로 설치됩니다).
+macOS 14 이상, **Xcode 26**(26.5에서 확인), [rustup](https://rustup.rs)으로 설치한 **Rust**
+(`rust-toolchain.toml`에 고정된 stable 툴체인이 자동으로 설치됩니다), 그리고 생성된 Swift 바인딩을
+정리하는 **[SwiftFormat 0.64.8](https://github.com/nicklockwood/SwiftFormat/releases/tag/0.64.8)**이
+필요합니다. 이 버전을 `PATH` 맨 앞에 두거나 `SWIFTFORMAT`에 그 경로를 지정합니다.
 
 ```sh
 git clone https://github.com/AbletonPilot/emerald-core.git

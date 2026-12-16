@@ -11,7 +11,7 @@ change so we can agree on the approach first.
 | `tests/`, `benches/` | Rust integration tests and benchmarks |
 | `emerald-gui/EmeraldCore/` | The SwiftUI app; strings for 7 languages in `Resources/*.lproj` |
 | `emerald-gui/EmeraldCoreTests/`, `EmeraldCoreUITests/` | Swift unit tests and UI tests |
-| `emerald-gui/Packages/EmeraldRustFFI/`, `bindings/` | Generated Swift bindings (made by `build_rust.sh`; commit them with the Rust change) |
+| `emerald-gui/Packages/EmeraldRustFFI/`, `bindings/` | Generated Swift bindings (made by `build_rust.sh` and formatted by SwiftFormat 0.64.8; commit them with the Rust change) |
 | `verification/` | Feature and scope manifests that tests compare with the code |
 
 ## Build and test
