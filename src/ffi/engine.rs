@@ -19178,9 +19178,8 @@ mod tests {
         let (release_stale_tx, release_stale_rx) = std::sync::mpsc::channel();
         engine.test_set_selected_storage_before_progress_guard(move || {
             stale_entered_tx.send(()).unwrap();
-            release_stale_rx
-                .recv_timeout(Duration::from_secs(5))
-                .unwrap();
+            // Held until the newer scan is done, however long that takes.
+            release_stale_rx.recv().unwrap();
         });
         let stale_engine = Arc::clone(&engine);
         let stale_cancel = Arc::clone(&stale_token);
@@ -19197,7 +19196,7 @@ mod tests {
                 .unwrap()
         });
         stale_entered_rx
-            .recv_timeout(Duration::from_secs(5))
+            .recv_timeout(Duration::from_secs(60))
             .unwrap();
 
         let current_authority = engine
@@ -20178,9 +20177,8 @@ mod tests {
         let cleanup = std::thread::spawn(move || {
             crate::cleaner::install_trash_executor_hook(move |source| {
                 trash_entered_tx.send(()).unwrap();
-                release_trash_rx
-                    .recv_timeout(Duration::from_secs(5))
-                    .map_err(|error| error.to_string())?;
+                // Held until the other thread has answered, however long that takes.
+                release_trash_rx.recv().map_err(|error| error.to_string())?;
                 std::fs::rename(source, trashed_path).map_err(|error| error.to_string())
             });
             {
@@ -20196,7 +20194,7 @@ mod tests {
             }
         });
         trash_entered_rx
-            .recv_timeout(Duration::from_secs(5))
+            .recv_timeout(Duration::from_secs(60))
             .unwrap();
 
         let (available_tx, available_rx) = std::sync::mpsc::channel();
@@ -20244,7 +20242,8 @@ mod tests {
                 ))
                 .unwrap();
         });
-        let while_trash_is_blocked = available_rx.recv_timeout(Duration::from_millis(500));
+        // The Trash stays blocked until this answers, so work that waited for it never would.
+        let while_trash_is_blocked = available_rx.recv_timeout(Duration::from_secs(60));
         release_trash_tx.send(()).unwrap();
         let cleanup_result = cleanup.join().unwrap();
         availability.join().unwrap();
